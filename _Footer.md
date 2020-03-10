@@ -1,3 +1,1 @@
-**LeoCorpLibrary par Léo Corporation** + contributeurs
-
-© 2020
+© 2020 Léo Corporation et contributeurs 
