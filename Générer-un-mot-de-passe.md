@@ -39,3 +39,4 @@ VB
 Dim password As New Password
 Console.WriteLine(password.Generate(10, "a,b,c,d", ","))
 ~~~
+[Retour en haut](#table-des-matières)
