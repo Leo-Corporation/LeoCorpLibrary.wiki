@@ -34,7 +34,7 @@ if (networkConnection) { // Si true
 ~~~
 VB
 ~~~ vb
-Dim networkConnection As Boolean = New NetworkConnection.IsAvailable()
+Dim networkConnection As Boolean = New NetworkConnection().IsAvailable()
 If (networkConnection) Then ' Si true
     Console.WriteLine("Internet est disponible")
 Else
@@ -63,7 +63,7 @@ if (networkConnection) { // Si true
 ~~~
 VB
 ~~~ vb
-Dim networkConnection As Boolean = New NetworkConnection.IsAvailableTestSite("https://example.com")
+Dim networkConnection As Boolean = New NetworkConnection().IsAvailableTestSite("https://example.com")
 If (networkConnection) Then ' Si true
     Console.WriteLine("Internet est disponible")
 Else
