@@ -14,7 +14,7 @@ Pour générer un mot de passe, vous devez appeler la fonction ``Generate()`` (s
 ``` cs
 LeoCorpLibrary.Password.Generate()
 ```
-> Note : Si vous avez insérez dans votre code la ligne présente dans l'introduction, vous n'avez pas besoin de mettre "LeoCorpLibrary"
+> Note : Si vous avez inséré dans votre code la ligne présente dans l'introduction, vous n'avez pas besoin de mettre "LeoCorpLibrary"
 
 Cette fonction dispose de paramètres **obligatoires** pour fonctionner correctement. Les voici dans l'ordre :
 | Type | Paramètre | Description | Exemple |
