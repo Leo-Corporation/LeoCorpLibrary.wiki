@@ -5,7 +5,7 @@
 ## 1. Ajouter la bibliothèque dans un projet
 Si vous souhaiter ajouter la bibliothèque dans un projet, suivez ces étapes :
 
-**1. Dans l'explorateur de solutions, faites un clic droit sur le projet auquel ous voulez ajouter la bibliothèque.**
+**1. Dans l'explorateur de solutions, faites un clic droit sur le projet auquel vous voulez ajouter la bibliothèque.**
 
 **2. Cliquez dans le menu sur "Ajouter"**
 
