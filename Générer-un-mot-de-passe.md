@@ -1,3 +1,7 @@
+## Table des matières
+- [Introduction](#introduction)
+- [Fonction](#fonction)
+****
 ## Introduction
 Pour générer un mot de passe en utilisant LeoCorpLib, vous devez obligatoirement avoir ajouté la référence dans votre projet. N'oubliez pas d'inclure tout en haut du fichier où vous travaillez ceci :
 
