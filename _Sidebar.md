@@ -1,4 +1,7 @@
 ### Documentation
+**Commencer**
+- [1. Ajouter la bibliothèque dans un projet](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/installer-LeoCorpLibrary#1-ajouter-la-bibliothèque-dans-un-projet)
+- [2. Utiliser le code](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/installer-LeoCorpLibrary#2-utiliser-le-code)
 
 **Fonctions**
 * [Générer un mot de passe](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/G%C3%A9n%C3%A9rer-un-mot-de-passe)
