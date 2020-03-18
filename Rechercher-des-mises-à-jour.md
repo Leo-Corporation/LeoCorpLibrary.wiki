@@ -1,7 +1,7 @@
 ## Table des matières
 - [Introduction](#introduction)
 - [Fonctions](#fonctions)
-- [a. IsAvailable](#a-isavailable)
+  * [a. IsAvailable](#a-isavailable)
 ****
 ## Introduction
 Lors du développement d'un logiciel, vous aurez probablement besoin d'un système de mise à jour. C'est pour cela que LeoCorpLibrary comporte des fonctions à ce sujet. Le système de recherche de mises à jour va vous permettre de savoir au programme, s'il est à jour ou non.
