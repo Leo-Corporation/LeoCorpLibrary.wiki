@@ -1,8 +1,8 @@
 ## Table des matières
 - [Introduction](#introduction)
 - [Fonctions](#fonctions)
-- [a. IsAvailable()](#a-isavailable)
-- [b. IsAvailableTestSite](#b-isavailabletestsite)
+  * [a. IsAvailable()](#a-isavailable)
+  * [b. IsAvailableTestSite](#b-isavailabletestsite)
 ****
 ## Introduction
 Pour vérifier si une connexion internet est disponible en utilisant LeoCorpLib, vous devez obligatoirement avoir ajouté la référence dans votre projet. N'oubliez pas d'inclure tout en haut du fichier où vous travaillez ceci :
