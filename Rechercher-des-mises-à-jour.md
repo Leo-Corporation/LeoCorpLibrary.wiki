@@ -30,8 +30,9 @@ LeoCorpLibrary.Update.IsAvailable()
 Cette fonction a besoin des paramètres suivants dans l'ordre :
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| string | version | Version actuelle du logiciel | "1.0.0.0"
-| string | lastVersion | Dernière version du logiciel | "1.1.0.0"
+| string | version | Version actuelle du logiciel | "1.0.0.0" |
+| string | lastVersion | Dernière version du logiciel | "1.1.0.0" |
+
 Voici un exemple de l'emploi de cette fonction qui utilise la fonction [GetLastVersion](#c-getlastversion) :
 
 C#
@@ -65,10 +66,11 @@ Cette fonction a le même objectif que [la première](#a-isavailable), à l'exce
 Cette fonction a besoin des paramètres suivants dans l'ordre :
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| string | version | Version actuelle du logiciel | "1.0.0.0"
-| string | lastVersion | Dernière version du logiciel | "1.1.0.0"
-| Form | availableUpdateForm | Fenêtre qui s'affiche si des mises à jour sont disponibles | Form1
-| Form | noUpdateForm | Fenêtre qui s'affiche lorsqu'aucune mises à jour n'est disponibles | Form2
+| string | version | Version actuelle du logiciel | "1.0.0.0" |
+| string | lastVersion | Dernière version du logiciel | "1.1.0.0" |
+| Form | availableUpdateForm | Fenêtre qui s'affiche si des mises à jour sont disponibles | Form1 |
+| Form | noUpdateForm | Fenêtre qui s'affiche lorsqu'aucune mises à jour n'est disponibles | Form2 |
+
 Voici un exemple d'utilisation qui utilise la fonction [GetLastVersion](#c-getlastversion) :
 
 C#
@@ -90,7 +92,8 @@ La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logici
 Cette fonction ne prend qu'un paramètre :
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| string | lastVersionLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)"
+| string | lastVersionLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
+
 Voici un exmple d'utilisation cette fonction :
 
 C#
