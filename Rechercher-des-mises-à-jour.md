@@ -2,6 +2,8 @@
 - [Introduction](#introduction)
 - [Fonctions](#fonctions)
   * [a. IsAvailable](#a-isavailable)
+  * [b. Check](#b-check)
+  * [c. GetLastVersion](#c-getlastversion)
 ****
 ## Introduction
 Lors du développement d'un logiciel, vous aurez probablement besoin d'un système de mise à jour. C'est pour cela que LeoCorpLibrary comporte des fonctions à ce sujet. Le système de recherche de mises à jour va vous permettre de savoir au programme, s'il est à jour ou non.
@@ -21,7 +23,7 @@ Imports LeoCorpLibrary
 ## Fonctions
 **Attention :** Avant de commencer, veuillez à ce que la référence `LeoCorpLibrary` soit bien présente dans votre projet.
 ### a. IsAvailable
-La fonction ``IsAvailable()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel. Elle se situe dans :
+La fonction ``IsAvailable()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel en retournant une valeur `bool`. Elle se situe dans :
 ~~~ cs
 LeoCorpLibrary.Update.IsAvailable()
 ~~~
@@ -30,3 +32,79 @@ Cette fonction a besoin des paramètres suivants dans l'ordre :
 | :--: | :-------: | :---------: | :-----: |
 | string | version | Version actuelle du logiciel | "1.0.0.0"
 | string | lastVersion | Dernière version du logiciel | "1.1.0.0"
+Voici un exemple de l'emploi de cette fonction qui utilise la fonction [GetLastVersion](#c-getlastversion) :
+
+C#
+~~~ cs
+string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+if (new Update().IsAvailable("1.0.0.0", lastVersion)) // Si MAJs disponibles
+{
+    MessageBox.Show("Update dispo");
+}
+else
+{
+    MessageBox.Show("Pas d'update dispo");
+}
+~~~
+VB
+~~~ vb
+Dim lastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+If (New Update().IsAvailable("1.0.0.0", lastVersion)) Then ' Si MAJs disponibles
+    MsgBox("Update dispo")
+Else
+    MsgBox("Update non dispo")
+End If
+~~~
+### b. Check
+La fonction ``Check()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel. Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Update.Check()
+~~~
+Cette fonction a le même objectif que [la première](#a-isavailable), à l'exception qu'elle ne retourne pas de valeur ``bool``. A la place, cette fonction vous propose d'ouvrir une fenêtre si des mises à jour sont disponibles ou non.
+
+Cette fonction a besoin des paramètres suivants dans l'ordre :
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| string | version | Version actuelle du logiciel | "1.0.0.0"
+| string | lastVersion | Dernière version du logiciel | "1.1.0.0"
+| Form | availableUpdateForm | Fenêtre qui s'affiche si des mises à jour sont disponibles | Form1
+| Form | noUpdateForm | Fenêtre qui s'affiche lorsqu'aucune mises à jour n'est disponibles | Form2
+Voici un exemple d'utilisation qui utilise la fonction [GetLastVersion](#c-getlastversion) :
+
+C#
+~~~ cs
+string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+new Update().Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
+// Une fenêtre s'ouvrira en fonction du résultat
+~~~
+VB
+~~~ vb
+Dim LastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+Dim Updates = New Update()
+Updates.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
+' Une fenêtre s'ouvrira en fonction du résultat
+~~~
+### c. GetLastVersion
+La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt). Son utilisation a été pensée pour les fichiers situés dans Dropbox, mais vous pouvez utiliser une alternative qui propose de voir un fichier en "**raw**", c'est à dire qu'il n'y est que le texte de la page ([exemple](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)). Cette fonction retourne la dernière version sous forme de `string`.
+
+Cette fonction ne prend qu'un paramètre :
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| string | lastVersionLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)"
+Voici un exmple d'utilisation cette fonction :
+
+C#
+~~~ cs
+string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+// Vous pouvez utiliser la variable "lastVersion" dans la fonction 
+// 'IsAvailable()'
+// ou dans la fonction 'Check()'
+~~~
+VB
+~~~ vb
+Dim LastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+' Vous pouvez utiliser la variable "LastVersion" dans la fonction 
+' 'IsAvailable()'
+' ou dans la fonction 'Check()'
+~~~
+[Retour en haut](#table-des-matières)
