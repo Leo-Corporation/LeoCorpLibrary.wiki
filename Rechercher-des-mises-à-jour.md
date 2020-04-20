@@ -4,6 +4,7 @@
   * [a. IsAvailable](#a-isavailable)
   * [b. Check](#b-check)
   * [c. GetLastVersion](#c-getlastversion)
+  * [d. Install](#d-install)
 ****
 ## Introduction
 Lors du développement d'un logiciel, vous aurez probablement besoin d'un système de mise à jour. C'est pour cela que LeoCorpLibrary comporte des fonctions à ce sujet. Le système de recherche de mises à jour va vous permettre de savoir au programme, s'il est à jour ou non.
@@ -56,6 +57,7 @@ Else
     MsgBox("Update non dispo")
 End If
 ~~~
+[Retour en haut](#table-des-matières)
 ### b. Check
 La fonction ``Check()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel. Elle se situe dans :
 ~~~ cs
@@ -86,13 +88,14 @@ Dim Updates = New Update()
 Updates.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 ' Une fenêtre s'ouvrira en fonction du résultat
 ~~~
+[Retour en haut](#table-des-matières)
 ### c. GetLastVersion
 La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt). Son utilisation a été pensée pour les fichiers situés dans Dropbox, mais vous pouvez utiliser une alternative qui propose de voir un fichier en "**raw**", c'est à dire qu'il n'y est que le texte de la page ([exemple](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)). Cette fonction retourne la dernière version sous forme de `string`.
 
 Cette fonction ne prend qu'un paramètre :
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| string | lastVersionLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
+| string | lastVersionFileLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
 
 Voici un exmple d'utilisation cette fonction :
 
@@ -109,5 +112,40 @@ Dim LastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com
 ' Vous pouvez utiliser la variable "LastVersion" dans la fonction 
 ' 'IsAvailable()'
 ' ou dans la fonction 'Check()'
+~~~
+[Retour en haut](#table-des-matières)
+### d. Install
+La fonction `Install()` permet d'installer une mise à jour. Si vous souhaitez mettre à jour votre logiciel en utilisant cette fonction, nous vous recommandons de créer un second programme (Updater) pour utiliser cette fonction. Ce programme doit avoir les privilège d'administrateur pour pouvoir modifier le fichier. Vous pouvez activer cette fonction dans le fichier `app.manifest`. [Vous pouvez le créer dans Visual Studio](https://stackoverflow.com/questions/8141795/how-to-add-an-assembly-manifest-to-a-net-executable). Modifiez ceci :
+~~~ diff
+- <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
++ <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+~~~
+
+Cette fonction a trois paramètres dont 1 facultatif :
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| string | filePath| Emplacement du fichier | "C:/Programme/Program.exe" |
+| string | lastVersionLink | Lien du nouveau fichier  | "[https://example.com/Program.exe](https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe)" |
+| bool | fromAppStartupPath | (facultatif) Ouvrir le fichier depuis l'emplacement du programme| ``true`` |
+
+Le dernier paramètre est facultatif, ce qui signifie que vous n'avez pas besoin de spécifier une valeur. Si vous spécifiez la valeur ``true``, vous devez seulement spécifier l'emplacement du fichier à partir de l'emplacement actuel. Exemple :
+
+C#
+~~~ cs
+string link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe";
+
+new Update().Install("C:/Programme/Programme.exe", link);
+// Partons du principe que le programme se situe dans 'C:\Programme\", alors :
+
+new Update().Install("/Programme.exe", link, true)
+~~~
+VB
+~~~ vb
+Dim link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe"
+
+New Update().Install("C:/Programme/Programme.exe", link)
+' Partons du principe que le programme se situe dans 'C:\Programme\', alors :
+
+New Update().Install("/Programme.exe", link, True)
 ~~~
 [Retour en haut](#table-des-matières)
