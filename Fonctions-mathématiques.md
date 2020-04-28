@@ -7,6 +7,7 @@
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctions mathématiques (calcul de l'air d'un cercle, etc...) de LeoCorpLibrary, vous devez avoir importé la bibliothèque dans votre projet (soit le ``.dll``, soit le package NuGet)
+Vous devez avoir au moins la version **1.3.0.2005**.
 
 C#
 ~~~ cs
@@ -43,6 +44,7 @@ Cette fonction possède un seul argument :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | double | radius | Rayon du cercle | 15.12 |
+
 Voici un exmple d'utilisation :
 
 C#
@@ -60,6 +62,7 @@ Cette fonction possède un seul argument :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | double | radius | Rayon du cercle | 14.1 |
+
 Voici un exmple d'utilisation :
 
 C#
