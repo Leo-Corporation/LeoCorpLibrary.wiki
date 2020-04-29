@@ -10,6 +10,7 @@
 - [Triangle](#triangle)
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
+  - [c. IsBuildable](#c-isbuildable)
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctions mathématiques (calcul de l'air d'un cercle, etc...) de LeoCorpLibrary, vous devez avoir importé la bibliothèque dans votre projet (soit le ``.dll``, soit le package NuGet)
@@ -145,7 +146,6 @@ Elle se situe dans :
 LeoCorpLibrary.Maths.Triangle.GetPerimeter()
 ~~~
 Cette fonction possède trois arguments :
-Cette fonction possède deux arguments :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | double | a | Côté du triangle | 5.48 |
@@ -161,5 +161,30 @@ double trianglePerimeter = new Maths.Triangle().GetPerimeter(5.48, 4.12, 6);
 VB
 ~~~ vb
 Dim trianglePerimeter As Double = New Maths.Triangle().GetPerimeter(5.48, 4.12, 6)
+~~~
+[Retour en haut](#table-des-matières)
+### c. IsBuildable
+La fonction `IsBuildable()` permet de connaître si un triangle est construisable ou non à partir des dimentions de ce triangle. Elle retourne une valeur de type `bool`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Triangle.IsBuildable()
+~~~
+Cete fonction possède tois arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | side1 | Côté du triangle | 4.5 |
+| double | side2 | Côté du triangle | 9.1 |
+| double | side3 | Côté du triangle | 12.45 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+bool isBuildable = new Maths.Triangle().IsBuildable(4.5, 9.1, 12.45);
+~~~
+VB
+~~~ vb
+Dim isBuildable As Bool = New Maths.Triangle().IsBuildable(4.5, 9.1, 12.45)
 ~~~
 [Retour en haut](#table-des-matières)
