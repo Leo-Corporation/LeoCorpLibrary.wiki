@@ -35,6 +35,8 @@ LeoCorpLibrary.Maths.Sum()
 ~~~
 Vous devez sépcifier en tant qu'argument les nombres dont vous voulez obtenir la somme, en séparant ces derniers par une virgule.
 
+> Note : Vous pouvez également spécifier des nombres négatifs
+
 Voici un exemple d'utilisation :
 
 C#
@@ -53,6 +55,8 @@ Elle se situe dans :
 LeoCorpLibrary.Maths.GetBiggestNumber()
 ~~~
 Vous devez spécifier en tant qu'argument, les nombres dont vous voulez obtenir le plus grans d'entre-eux.
+
+> Note : Vous pouvez également spécifier des nombres négatifs
 
 Voici un exemple d'utilisation :
 
@@ -148,9 +152,9 @@ LeoCorpLibrary.Maths.Triangle.GetPerimeter()
 Cette fonction possède trois arguments :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
-| double | a | Côté du triangle | 5.48 |
-| double | b | Côté du triangle | 4.12 |
-| double | c | Côté du triangle | 6 |
+| double | side1 | Côté du triangle | 5.48 |
+| double | side2 | Côté du triangle | 4.12 |
+| double | side3 | Côté du triangle | 6 |
 
 Voici un exmple d'utilisation :
 
