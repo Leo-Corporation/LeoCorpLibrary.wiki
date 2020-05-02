@@ -4,6 +4,7 @@
 - [Maths](#maths)
   - [a. Sum](#a-sum)
   - [b. GetBiggestNumber](#b-getbiggestnumber)
+  - [c. GetLowestNumber](#c-getlowestnumber)
 - [Circle](#circle)
   - [a. GetArea](#a-getarea)
   - [b. GetPerimeter](#b-getperimeter)
@@ -47,6 +48,7 @@ VB
 ~~~ vb
 Dim numberSum As Double = New Math().Sum(0, 2, 5, 6, 4)
 ~~~
+[Retour en haut](#table-des-matières)
 ### b. GetBiggestNumber
 La fonction `GetBiggestNumber()` permet d'obtenir à partir d'une liste de nombre de type `double`, le plus grand d'entre eux. Elle retourne également une valeur de type `double`.
 
@@ -68,7 +70,28 @@ VB
 ~~~ vb
 Dim biggestNumber As Double = New Maths().GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
 ~~~
+[Retour en haut](#table-des-matières)
+### c. GetLowestNumber
+La fonction `GetLowestNumber()` permet d'obtneir à partir d'une liste de nombre de type `double`, le plus petit d'entre eux. Elle retourne également une valeur de type `double`.
 
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.GetLowestNumber()
+~~~
+Vous devez spécifier en tant qu'argument, les nombres dont vous voulez obtenir le plus grans d'entre-eux.
+
+> Note : Vous pouvez également spécifier des nombres négatifs
+
+Voici un exmple d'utilisation :
+
+C#
+~~~ cs
+double lowestNumber = new Maths().GetLowestNumber(0, 2, -1, 2.32);
+~~~
+VB
+~~~ vb
+Dim lowestNumber As Double = New Maths().GetLowestNumber(0, 2, -1, 2.32)
+~~~
 [Retour en haut](#table-des-matières)
 ## Circle
 ### a. GetArea
