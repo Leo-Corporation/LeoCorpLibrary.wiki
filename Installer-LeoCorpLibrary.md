@@ -5,15 +5,20 @@
 ## 1. Ajouter la bibliothèque dans un projet
 Si vous souhaiter ajouter la bibliothèque dans un projet, suivez ces étapes :
 
-**1. Dans l'explorateur de solutions, faites un clic droit sur le projet auquel vous voulez ajouter la bibliothèque.**
+1. Dans l'explorateur de solutions, faites un clic droit sur le projet auquel vous voulez ajouter la bibliothèque.
 
-**2. Cliquez dans le menu sur "Ajouter"**
+2. Cliquez dans le menu sur "Gérer les packages NuGet"
+![Package Nuget](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/Annotation%202020-05-08%20135109.png)
 
-**3. Dans la fenêtre qui vient de s'ouvrir, sur la gauche, cliquez sur "Parcourir", puis cliquez sur le bouton en bas à droite "Parcourir..."**
 
-**4. Naviguez jusqu'à l'emplacement où se situe le fichier `LeoCorpLibrary.dll` et sélectionnez-le (double clic)**
+3. Une nouvelle page s'est ouverte, assurez-vous de bien être dans l'onglet "Parcourir". Recherchez "LeoCorpLibrary" et sélectionnez le résultat "LeoCorpLibrary" (généralement le premier)
+![Rechercher le package NuGet](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/Annotation%202020-05-08%20135455.png)
 
-**5. Assurez-vous que `LeoCorpLibrary.dll` soit bien sélectionné (case cochée), puis cliquez sur "OK".**
+4. Sur la droite, un panneau s'est ouvert : Il affiche les informations sur le package. Vous pouvez cliquez sur le bouton "Installer"
+![Installer](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/Annotation%202020-05-08%20135606.png)
+
+5. Une nouvelle fenêtre s'est ouverte : Cliquez sur le bouton "OK". Le package va être installé dans votre projet.
+![OK](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/Annotation%202020-05-08%20135839.png)
 
 La référence `LeoCorpLibrary` a été ajoutée au projet. Pour vérifier si c'est bien le cas, allez dans l"explorateur de solutions, "déroulez" votre projet. Déroulez "Références", normalement, en dessous de "Références", se situe un élément nommé `LeoCorpLibrary`.
 
@@ -28,3 +33,4 @@ VB
 ~~~ vb
 Imports LeoCorpLibrary
 ~~~
+> Note : dans les versions les plus récentes de Visual Studio 2019, IntelliSense importe automatiquement la référence à votre code si vous tapez le nom d'une classe ou d'un espace de nom appartenant à la bibliothèque.
