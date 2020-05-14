@@ -31,12 +31,10 @@ Voici un exemple d'utilisation de cette fonction :
 
 C#
 ~~~ cs
-string password = new Password().Generate(10, "a,b,c,d", ",");
-Console.WriteLine(password);
+Console.WriteLine(Password.Generate(10, "a,b,c,d", ","));
 ~~~
 VB
 ~~~ vb
-Dim password As New Password
-Console.WriteLine(password.Generate(10, "a,b,c,d", ","))
+Console.WriteLine(Password.Generate(10, "a,b,c,d", ","))
 ~~~
 [Retour en haut](#table-des-matières)
