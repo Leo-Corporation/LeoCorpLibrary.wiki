@@ -28,6 +28,9 @@ La fonction ``IsAvailable()`` vous permet de vérifier si des mises à jour sont
 ~~~ cs
 LeoCorpLibrary.Update.IsAvailable()
 ~~~
+> Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.IsAvailable()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
+A la palce, utilisez `LeoCorpLibrary.Update.IsAvailable()`. 
+
 Cette fonction a besoin des paramètres suivants dans l'ordre :
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
@@ -38,8 +41,8 @@ Voici un exemple de l'emploi de cette fonction qui utilise la fonction [GetLastV
 
 C#
 ~~~ cs
-string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
-if (Update.IsAvailable("1.0.0.0", lastVersion)) // Si MAJs disponibles
+string lastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+if (LeoCorpLibrary.Update.IsAvailable("1.0.0.0", lastVersion)) // Si MAJs disponibles
 {
     MessageBox.Show("Update dispo");
 }
@@ -50,8 +53,8 @@ else
 ~~~
 VB
 ~~~ vb
-Dim lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
-If (Update.IsAvailable("1.0.0.0", lastVersion)) Then ' Si MAJs disponibles
+Dim lastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+If (LeoCorpLibrary.Update.IsAvailable("1.0.0.0", lastVersion)) Then ' Si MAJs disponibles
     MsgBox("Update dispo")
 Else
     MsgBox("Update non dispo")
@@ -63,6 +66,9 @@ La fonction ``Check()`` vous permet de vérifier si des mises à jour sont dispo
 ~~~ cs
 LeoCorpLibrary.Update.Check()
 ~~~
+> Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.Check()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
+A la palce, utilisez `LeoCorpLibrary.Update.Check()`. 
+
 Cette fonction a le même objectif que [la première](#a-isavailable), à l'exception qu'elle ne retourne pas de valeur ``bool``. A la place, cette fonction vous propose d'ouvrir une fenêtre si des mises à jour sont disponibles ou non.
 
 Cette fonction a besoin des paramètres suivants dans l'ordre :
@@ -77,14 +83,14 @@ Voici un exemple d'utilisation qui utilise la fonction [GetLastVersion](#c-getla
 
 C#
 ~~~ cs
-string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
-Update.Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
+string lastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+LeoCorpLibrary.Update.Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
 // Une fenêtre s'ouvrira en fonction du résultat
 ~~~
 VB
 ~~~ vb
-Dim LastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
-Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
+Dim LastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 ' Une fenêtre s'ouvrira en fonction du résultat
 ~~~
 [Retour en haut](#table-des-matières)
@@ -96,18 +102,22 @@ Cette fonction ne prend qu'un paramètre :
 | :--: | :-------: | :---------: | :-----: |
 | string | lastVersionFileLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
 
+> Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.GetLastVersion()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
+A la palce, utilisez `LeoCorpLibrary.Update.GetLastVersion()`. 
+
+
 Voici un exmple d'utilisation cette fonction :
 
 C#
 ~~~ cs
-string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+string lastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
 // Vous pouvez utiliser la variable "lastVersion" dans la fonction 
 // 'IsAvailable()'
 // ou dans la fonction 'Check()'
 ~~~
 VB
 ~~~ vb
-Dim LastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+Dim LastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
 ' Vous pouvez utiliser la variable "LastVersion" dans la fonction 
 ' 'IsAvailable()'
 ' ou dans la fonction 'Check()'
@@ -127,24 +137,29 @@ Cette fonction a trois paramètres dont 1 facultatif :
 | string | lastVersionLink | Lien du nouveau fichier  | "[https://example.com/Program.exe](https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe)" |
 | bool | fromAppStartupPath | (facultatif) Ouvrir le fichier depuis l'emplacement du programme| ``true`` |
 
-Le dernier paramètre est facultatif, ce qui signifie que vous n'avez pas besoin de spécifier une valeur. Si vous spécifiez la valeur ``true``, vous devez seulement spécifier l'emplacement du fichier à partir de l'emplacement actuel. Exemple :
+Le dernier paramètre est facultatif, ce qui signifie que vous n'avez pas besoin de spécifier une valeur. Si vous spécifiez la valeur ``true``, vous devez seulement spécifier l'emplacement du fichier à partir de l'emplacement actuel. 
+
+> Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.Install()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
+A la place, utilisez `LeoCorpLibrary.Update.Install()`. 
+
+Exemple :
 
 C#
 ~~~ cs
 string link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe";
 
-Update.Install("C:/Programme/Programme.exe", link);
+LeoCorpLibrary.Update.Install("C:/Programme/Programme.exe", link);
 // Partons du principe que le programme se situe dans 'C:\Programme\", alors :
 
-Update.Install("/Programme.exe", link, true)
+LeoCorpLibrary.Update.Install("/Programme.exe", link, true)
 ~~~
 VB
 ~~~ vb
 Dim link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe"
 
-Update.Install("C:/Programme/Programme.exe", link)
+LeoCorpLibrary.Update.Install("C:/Programme/Programme.exe", link)
 ' Partons du principe que le programme se situe dans 'C:\Programme\', alors :
 
-Update.Install("/Programme.exe", link, True)
+LeoCorpLibrary.Update.Install("/Programme.exe", link, True)
 ~~~
 [Retour en haut](#table-des-matières)
