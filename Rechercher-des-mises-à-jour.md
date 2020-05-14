@@ -29,7 +29,7 @@ La fonction ``IsAvailable()`` vous permet de vérifier si des mises à jour sont
 LeoCorpLibrary.Update.IsAvailable()
 ~~~
 > Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.IsAvailable()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
-A la palce, utilisez `LeoCorpLibrary.Update.IsAvailable()`. 
+A la place, utilisez `LeoCorpLibrary.Update.IsAvailable()`. 
 
 Cette fonction a besoin des paramètres suivants dans l'ordre :
 | Type | Paramètre | Description | Exemple |
@@ -67,7 +67,7 @@ La fonction ``Check()`` vous permet de vérifier si des mises à jour sont dispo
 LeoCorpLibrary.Update.Check()
 ~~~
 > Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.Check()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
-A la palce, utilisez `LeoCorpLibrary.Update.Check()`. 
+A la place, utilisez `LeoCorpLibrary.Update.Check()`. 
 
 Cette fonction a le même objectif que [la première](#a-isavailable), à l'exception qu'elle ne retourne pas de valeur ``bool``. A la place, cette fonction vous propose d'ouvrir une fenêtre si des mises à jour sont disponibles ou non.
 
@@ -103,7 +103,7 @@ Cette fonction ne prend qu'un paramètre :
 | string | lastVersionFileLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
 
 > Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.GetLastVersion()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
-A la palce, utilisez `LeoCorpLibrary.Update.GetLastVersion()`. 
+A la place, utilisez `LeoCorpLibrary.Update.GetLastVersion()`. 
 
 
 Voici un exmple d'utilisation cette fonction :
