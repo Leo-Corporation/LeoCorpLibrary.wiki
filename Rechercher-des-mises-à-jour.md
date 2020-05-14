@@ -38,8 +38,8 @@ Voici un exemple de l'emploi de cette fonction qui utilise la fonction [GetLastV
 
 C#
 ~~~ cs
-string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
-if (new Update().IsAvailable("1.0.0.0", lastVersion)) // Si MAJs disponibles
+string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+if (Update.IsAvailable("1.0.0.0", lastVersion)) // Si MAJs disponibles
 {
     MessageBox.Show("Update dispo");
 }
@@ -50,8 +50,8 @@ else
 ~~~
 VB
 ~~~ vb
-Dim lastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
-If (New Update().IsAvailable("1.0.0.0", lastVersion)) Then ' Si MAJs disponibles
+Dim lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+If (Update.IsAvailable("1.0.0.0", lastVersion)) Then ' Si MAJs disponibles
     MsgBox("Update dispo")
 Else
     MsgBox("Update non dispo")
@@ -77,15 +77,14 @@ Voici un exemple d'utilisation qui utilise la fonction [GetLastVersion](#c-getla
 
 C#
 ~~~ cs
-string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
-new Update().Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
+string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+Update.Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
 // Une fenêtre s'ouvrira en fonction du résultat
 ~~~
 VB
 ~~~ vb
-Dim LastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
-Dim Updates = New Update()
-Updates.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
+Dim LastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 ' Une fenêtre s'ouvrira en fonction du résultat
 ~~~
 [Retour en haut](#table-des-matières)
@@ -101,14 +100,14 @@ Voici un exmple d'utilisation cette fonction :
 
 C#
 ~~~ cs
-string lastVersion = new Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+string lastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
 // Vous pouvez utiliser la variable "lastVersion" dans la fonction 
 // 'IsAvailable()'
 // ou dans la fonction 'Check()'
 ~~~
 VB
 ~~~ vb
-Dim LastVersion = New Update().GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+Dim LastVersion = Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
 ' Vous pouvez utiliser la variable "LastVersion" dans la fonction 
 ' 'IsAvailable()'
 ' ou dans la fonction 'Check()'
@@ -134,18 +133,18 @@ C#
 ~~~ cs
 string link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe";
 
-new Update().Install("C:/Programme/Programme.exe", link);
+Update.Install("C:/Programme/Programme.exe", link);
 // Partons du principe que le programme se situe dans 'C:\Programme\", alors :
 
-new Update().Install("/Programme.exe", link, true)
+Update.Install("/Programme.exe", link, true)
 ~~~
 VB
 ~~~ vb
 Dim link = "https://dl.dropboxusercontent.com/s/tlekj6j834tgi3r/GestionPersoX.exe"
 
-New Update().Install("C:/Programme/Programme.exe", link)
+Update.Install("C:/Programme/Programme.exe", link)
 ' Partons du principe que le programme se situe dans 'C:\Programme\', alors :
 
-New Update().Install("/Programme.exe", link, True)
+Update.Install("/Programme.exe", link, True)
 ~~~
 [Retour en haut](#table-des-matières)
