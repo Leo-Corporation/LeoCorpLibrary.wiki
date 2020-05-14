@@ -31,8 +31,7 @@ Exemple d'utilisation :
 
 C#
 ~~~ cs
-bool networkConnection = new NetworkConnection().IsAvailable();
-if (networkConnection) { // Si true
+if (NetworkConnection.IsAvailable()) { // Si true
     Console.WriteLine("Internet est disponible");
 }else{
     Console.WriteLine("Internet n'est pas disponible");
@@ -40,8 +39,7 @@ if (networkConnection) { // Si true
 ~~~
 VB
 ~~~ vb
-Dim networkConnection As Boolean = New NetworkConnection().IsAvailable()
-If (networkConnection) Then ' Si true
+If (NetworkConnection.IsAvailable()) Then ' Si true
     Console.WriteLine("Internet est disponible")
 Else
     Console.WriteLine("Internet n'est pas disponible")
@@ -60,8 +58,7 @@ Exemple d'utilisation :
 
 C#
 ~~~ cs
-bool networkConnection = new NetworkConnection().IsAvailableTestSite("https://example.com");
-if (networkConnection) { // Si true
+if (NetworkConnection.IsAvailableTestSite("https://example.com")) { // Si true
     Console.WriteLine("Internet est disponible");
 }else{
     Console.WriteLine("Internet n'est pas disponible");
@@ -69,8 +66,7 @@ if (networkConnection) { // Si true
 ~~~
 VB
 ~~~ vb
-Dim networkConnection As Boolean = New NetworkConnection().IsAvailableTestSite("https://example.com")
-If (networkConnection) Then ' Si true
+If (NetworkConnection.IsAvailableTestSite("https://example.com")) Then ' Si true
     Console.WriteLine("Internet est disponible")
 Else
     Console.WriteLine("Internet n'est pas disponible")
