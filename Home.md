@@ -1,8 +1,8 @@
 ## Bienvenue
 Bienvenue sur le wiki de LeoCorpLib. Vous trouverez dans ce wiki la documentation pour utiliser la librairie.
 
-## Work In Progress
-**Attention, ce wiki est toujours en cours de rédaction et n'est pas encore terminé !**
+## Version 1.4
+**Attention : dans la version 1.4, la bibliothèque a été complètement repensée et réorganisée. Cela signifie que tout le code utilisé avec LeoCorpLibrary devra être reécrit.**
 
 ## Liens utiles
 **Commencer**
