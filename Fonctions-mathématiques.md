@@ -42,11 +42,11 @@ Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
-double numberSum = new Maths().Sum(0, 2, 5, 6, 4);
+double numberSum = Maths.Sum(0, 2, 5, 6, 4);
 ~~~
 VB
 ~~~ vb
-Dim numberSum As Double = New Math().Sum(0, 2, 5, 6, 4)
+Dim numberSum As Double = Maths.Sum(0, 2, 5, 6, 4)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetBiggestNumber
@@ -64,11 +64,11 @@ Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
-double biggestNumber = new Maths().GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1);
+double biggestNumber = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1);
 ~~~
 VB
 ~~~ vb
-Dim biggestNumber As Double = New Maths().GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
+Dim biggestNumber As Double = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. GetLowestNumber
@@ -86,11 +86,11 @@ Voici un exmple d'utilisation :
 
 C#
 ~~~ cs
-double lowestNumber = new Maths().GetLowestNumber(0, 2, -1, 2.32);
+double lowestNumber = Maths.GetLowestNumber(0, 2, -1, 2.32);
 ~~~
 VB
 ~~~ vb
-Dim lowestNumber As Double = New Maths().GetLowestNumber(0, 2, -1, 2.32)
+Dim lowestNumber As Double = Maths.GetLowestNumber(0, 2, -1, 2.32)
 ~~~
 [Retour en haut](#table-des-matières)
 ## Circle
@@ -110,11 +110,11 @@ Voici un exmple d'utilisation :
 
 C#
 ~~~ cs
-double circleArea = new Maths.Circle().GetCircleArea(12.458);
+double circleArea = Maths.Circle.GetCircleArea(12.458);
 ~~~
 VB
 ~~~ vb
-Dim circleArea As Double = New Maths.Circle().GetCircleArea(12.458)
+Dim circleArea As Double = Maths.Circle.GetCircleArea(12.458)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
@@ -133,11 +133,11 @@ Voici un exmple d'utilisation :
 
 C#
 ~~~ cs
-double circlePerimeter = new Maths.Circle().GetPerimeter(11.2);
+double circlePerimeter = Maths.Circle.GetPerimeter(11.2);
 ~~~
 VB
 ~~~ vb
-Dim circlePerimeter As Double = New Maths.Circle().GetPerimeter(11.2)
+Dim circlePerimeter As Double = Maths.Circle.GetPerimeter(11.2)
 ~~~
 [Retour en haut](#table-des-matières)
 ## Triangle
@@ -158,11 +158,11 @@ Voici un exmple d'utilisation :
 
 C#
 ~~~ cs
-double triangleArea = new Maths.Triangle().GetArea(5.48, 4.12);
+double triangleArea = Maths.Triangle.GetArea(5.48, 4.12);
 ~~~
 VB
 ~~~ vb
-Dim triangleArea As Double = New Maths.Triangle().GetArea(5.48, 4.12)
+Dim triangleArea As Double = Maths.Triangle.GetArea(5.48, 4.12)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
@@ -183,11 +183,11 @@ Voici un exmple d'utilisation :
 
 C#
 ~~~ cs
-double trianglePerimeter = new Maths.Triangle().GetPerimeter(5.48, 4.12, 6);
+double trianglePerimeter = Maths.Triangle.GetPerimeter(5.48, 4.12, 6);
 ~~~
 VB
 ~~~ vb
-Dim trianglePerimeter As Double = New Maths.Triangle().GetPerimeter(5.48, 4.12, 6)
+Dim trianglePerimeter As Double = Maths.Triangle.GetPerimeter(5.48, 4.12, 6)
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. IsBuildable
@@ -208,10 +208,10 @@ Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
-bool isBuildable = new Maths.Triangle().IsBuildable(4.5, 9.1, 12.45);
+bool isBuildable = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45);
 ~~~
 VB
 ~~~ vb
-Dim isBuildable As Bool = New Maths.Triangle().IsBuildable(4.5, 9.1, 12.45)
+Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
 ~~~
 [Retour en haut](#table-des-matières)
