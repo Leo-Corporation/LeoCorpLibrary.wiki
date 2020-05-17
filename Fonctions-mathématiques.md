@@ -82,7 +82,7 @@ Vous devez spécifier en tant qu'argument, les nombres dont vous voulez obtenir 
 
 > Note : Vous pouvez également spécifier des nombres négatifs
 
-Voici un exmple d'utilisation :
+Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
@@ -106,7 +106,7 @@ Cette fonction possède un seul argument :
 | :----: | :-------: | :---------: | :-----: |
 | double | radius | Rayon du cercle | 15.12 |
 
-Voici un exmple d'utilisation :
+Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
@@ -129,7 +129,7 @@ Cette fonction possède un seul argument :
 | :----: | :-------: | :---------: | :-----: |
 | double | radius | Rayon du cercle | 14.1 |
 
-Voici un exmple d'utilisation :
+Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
@@ -154,7 +154,7 @@ Cette fonction possède deux arguments :
 | double | height | Hauteur du triangle | 5.48 |
 | double | weight | Largeur/base du triangle | 4.12 |
 
-Voici un exmple d'utilisation :
+Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
@@ -179,7 +179,7 @@ Cette fonction possède trois arguments :
 | double | side2 | Côté du triangle | 4.12 |
 | double | side3 | Côté du triangle | 6 |
 
-Voici un exmple d'utilisation :
+Voici un exemple d'utilisation :
 
 C#
 ~~~ cs
