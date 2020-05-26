@@ -56,4 +56,4 @@ VB
 ~~~ vb
 Throw New HEXInvalidValueException("Message ici")
 ~~~
-[Retour en haut](#table-des-matières)s
+[Retour en haut](#table-des-matières)
