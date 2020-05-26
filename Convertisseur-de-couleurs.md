@@ -53,7 +53,7 @@ ColorsConverter.RGBtoHEX(int red, int green, int blue) {...}
 | int | blue | Bleu | 255 |
 
 Vous pouvez donc utiliser la structure `System.Drawing.Color` ou mettre les trois valeurs directement.
-> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](#) sera levée.
+> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#rgbinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
@@ -90,7 +90,7 @@ LeoCorpLibrary.ColorsConverter.RGBtoHEX()
 | Valeur | Paramètre | Description |
 | :----: | :-------: | :---------: |
 | [HEXColor](#hexcolor) | hexColor | Couleur HEX |
-> Note : Si vous mettez une valeur inccorecte pour `hexColor`, l'exception [`HEXInvalidValueException`](#) sera levée.
+> Note : Si vous mettez une valeur inccorecte pour `hexColor`, l'exception [`HEXInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#hexinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
@@ -135,7 +135,7 @@ ColorsConverter.RGBtoHSV(int red, int green, int blue) {...}
 | int | blue | Bleu | 255 |
 
 Vous pouvez donc utiliser la structure `System.Drawing.Color` ou mettre les trois valeurs directement.
-> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](#) sera levée.
+> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#rgbinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
@@ -169,7 +169,7 @@ Elle ne possède qu'un seul paramètre :
 | :----: | :-------: | :---------: |
 | [HEXColor](#hexcolor) | hexColor | Couleur HEX |
 
-> Note : Si vous mettez une valeur inccorecte pour `hexColor`, l'exception [`HEXInvalidValueException`](#) sera levée.
+> Note : Si vous mettez une valeur inccorecte pour `hexColor`, l'exception [`HEXInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#hexinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
@@ -221,7 +221,7 @@ HEXColor.FromRGB(Color color) {...}
 HEXColor.FromRGB(int red, int green, int blue) {...}
 ~~~
 Vous pouvez donc utiliser la structure `System.Drawing.Color` ou mettre les trois valeurs directement.
-> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](#) sera levée.
+> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#rgbinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
@@ -281,7 +281,7 @@ HSVColor.FromRGB(Color color) {...}
 HSVColor.FromRGB(int red, int green, int blue) {...}
 ~~~
 Vous pouvez donc utiliser la structure `System.Drawing.Color` ou mettre les trois valeurs directement.
-> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](#) sera levée.
+> Note : Si, dans la seconde variante, vous mettez une valeur inccorecte, l'exception [`RGBInvalidValueException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#rgbinvalidvalueexception) sera levée.
 
 Exemple d'utilisation :
 
