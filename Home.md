@@ -14,7 +14,7 @@ Bienvenue sur le wiki de LeoCorpLib. Vous trouverez dans ce wiki la documentatio
 * [Vérifier une connexion Internet](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/V%C3%A9rifier-une-connexion-internet)
 * [Rechercher des mises à jour](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Rechercher-des-mises-%C3%A0-jour)
 * [Fonctions mathématiques](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Fonctions-math%C3%A9matiques)
-* [Convertiseur de couleurs](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Convertisseur-de-couleurs)
+* [Convertisseur de couleurs](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Convertisseur-de-couleurs)
 
 **Divers**
 * [Exceptions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions)
