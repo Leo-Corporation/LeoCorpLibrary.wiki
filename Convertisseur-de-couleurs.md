@@ -38,9 +38,9 @@ Il existe deux variantes de cette fonction :
 ~~~ cs
 ColorsConverter.RGBtoHEX(Color color) {...}
 ~~~
-| Valeur | Paramètre | Description | Exemple |
-| :----: | :-------: | :---------: | :-----: |
-| Color | color | Couleur | 125 |
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| Color | color | Couleur |
 
 **Variante 2 :**
 ~~~ cs
@@ -120,9 +120,9 @@ Il existe deux variantes de cette fonction :
 ~~~ cs
 ColorsConverter.RGBtoHSV(Color color) {...}
 ~~~
-| Valeur | Paramètre | Description | Exemple |
-| :----: | :-------: | :---------: | :-----: |
-| Color | color | Couleur | 125 |
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| Color | color | Couleur |
 
 **Variante 2 :**
 ~~~ cs
