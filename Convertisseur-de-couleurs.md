@@ -2,14 +2,14 @@
 - [Introduction](#introduction)
 - [Classes et structures](#classes-et-structures)
   - [ColorsConverter](#ColorsConverter)
-    - [RGBtoHEX](#rgbtohex)
-    - [HEXtoRGB](#hextorgb)
-    - [RGBtoHSV](#rgbtohsv)
-    - [HEXtoHSV](#hextohsv)
+    - [a. RGBtoHEX](#a-rgbtohex)
+    - [b. HEXtoRGB](#b-hextorgb)
+    - [c. RGBtoHSV](#c-rgbtohsv)
+    - [d. HEXtoHSV](#d-hextohsv)
   - [HEXColor](#hexcolor)
-    - [FromRGB](#fromrgb)
+    - [a. FromRGB](#a-fromrgb)
   - [HSVColor](#hsvcolor)
-    - [FromRGB](#fromrgb-1)
+    - [a. FromRGB](#a-fromrgb-1)
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.5.x de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
@@ -26,7 +26,7 @@ Imports LeoCorpLibrary
 Pour convertir des couleurs, LeoCorpLibrary utilise des classes/Structures personnalisées.
 ### ColorsConverter
 `ColorsConverter` est une classe qui regroupe toutes les fonctions qui permettent de convertir des types de couleurs, comme le RGB, le HEX, etc...
-#### RGBtoHEX
+#### a. RGBtoHEX
 Cette fonction permet de convertir une couleur RGB en couleur HEX. Elle retourne une valeur [`HEXColor`](#hexcolor). 
 Elle se situe dans : 
 ~~~ cs
@@ -78,7 +78,7 @@ HEXColor hexColor As HEXColor = ColorsConverter.RGBtoHEX(color)
 Console.WriteLine(hexColor.Value) ' Ecrire la valeur
 ~~~
 [Retour en haut](#table-des-matières)
-#### HEXtoRGB
+#### b. HEXtoRGB
 Cette fonction permet de convertir une couleur HEX en couleur RGB. Elle retourne une valeur `Color`.
 
 Elle se situe dans : 
@@ -107,7 +107,7 @@ hexColor.Value = "ffffff"
 Dim color As Color = ColorsConverter.HEXtoRGB(hexColor)
 ~~~
 [Retour en haut](#table-des-matières)
-#### RGBtoHSV
+#### c. RGBtoHSV
 Cette fonction permet de convertir une couleur RGB en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor).
 
 Elle se situe dans :
@@ -156,7 +156,7 @@ Dim color As Color = Color.FromArgb(125, 45, 255)
 HSVColor hsvColor As HSVColor = ColorsConverter.RGBtoHSV(color)
 ~~~
 [Retour en haut](#table-des-matières)
-#### HEXtoHSV
+#### d. HEXtoHSV
 Cette focntion permet de convertir une couleur HEX en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor)
 
 Elle se situe dans :
@@ -201,7 +201,7 @@ VB
 Dim hexColor As HEXColor = ColorsConverter.RGBtoHEX(125, 12, 255)
 Console.WriteLine(hexColor.Value)
 ~~~
-#### FromRGB
+#### a. FromRGB
 Cette fonction permet de créer une couleur HEX à partir d'une couleur RGB.
 Elle retourne une valeur HEXColor.
 
@@ -261,7 +261,7 @@ Dim hsvColor As HSVColor = ColorsConverter.RGBtoHSV(125, 12, 255)
 Console.WriteLine(hsvColor.Hue.ToString() + vbNewLine + hsvColor.Saturation.ToString() + vbNewLine + hsvColor.Value.ToString())
 ~~~
 [Retour en haut](#table-des-matières)
-#### FromRGB
+#### a. FromRGB
 Cette fonction permet de créer une couleur HSV à partir d'une couleur RGB.
 Elle retourne une valeur HSVColor.
 
