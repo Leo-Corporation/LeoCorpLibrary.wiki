@@ -12,7 +12,7 @@
     - [a. FromRGB](#a-fromrgb-1)
 ****
 ## Introduction
-Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.5.x de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
+Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.5.x (ou ultrieure) de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
 
 C#
 ~~~ cs
