@@ -6,6 +6,7 @@
   - [b. GetDirectoriesCount](#b-getdirectoriescount)
   - [c. GetTotalDriveSpace](#c-gettotaldrivespace)
   - [d. GetDriveAvailableFreeSpace](#d-getdriveavailablefreespace)
+  - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.6.x (ou ulterieure) de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
@@ -40,6 +41,7 @@ Env.GetFilesCount(string directory, bool includeSubDirectories) {...}
 | :----: | :-------: | :---------: |
 | string | directory | Répertoire où compter le nombre de fichiers |
 | bool | includeSubDirectories | Compter aussi les fichiers se situant dans les sous répertoires |
+
 Voici un exemple d'utilisation :
 
 C#
@@ -78,6 +80,7 @@ Env.GetDirectoriesCount(string directory, bool includeSubDirectories) {...}
 | :----: | :-------: | :---------: |
 | string | directory | Répertoire où compter le nombre de répertoires |
 | bool | includeSubDirectories | Compter aussi les répertoires se situant dans les sous répertoires |
+
 Voici un exemple d'utilisation :
 
 C#
@@ -108,7 +111,7 @@ Elle possède deux arguments :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | string | drive | Répertoire du lecteur | C:\ |
-| LeoCorpLibrary.UnitType | unitType | Type d'unite à retourner (MB, GB) | LeoCorpLibrary.UnitType.Gigabyte|
+| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
 
 Voici un exemple d'utilisation :
 
@@ -132,7 +135,7 @@ Elle possède deux arguments :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | string | drive | Répertoire du lecteur | C:\ |
-| LeoCorpLibrary.UnitType | unitType | Type d'unite à retourner (MB, GB) | LeoCorpLibrary.UnitType.Gigabyte|
+| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
 
 Voici un exemple d'utilisation :
 
@@ -143,5 +146,29 @@ double freeSpace = Env.GetDriveAvailableFreeSpace(@"C:\", UnitType.Gigabyte);
 VB
 ~~~ vb
 Dim freeSpace As Double = Env.GetDriveAvailableFreeSpace("C:/", UnitType.Gigabyte)
+~~~
+[Retour en haut](#table-des-matières)
+### e. GetOccupiedDriveSpace
+La fonction `GetOccupiedDriveSpace()` vous permet d'obtenir l'espace occupé sur un lecteur/disque dur. Elle retourne une valeur `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Env.GetOccupiedDriveSpace()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| string | drive | Répertoire du lecteur | C:\ |
+| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double occupiedSpace = GetOccupiedDriveSpace(@"C:\", UnitType.Gigabyte);
+~~~
+VB
+~~~ vb
+Dim occupiedSpace As Double = GetOccupiedDriveSpace("C:/", UnitType.Gigabyte)
 ~~~
 [Retour en haut](#table-des-matières)
