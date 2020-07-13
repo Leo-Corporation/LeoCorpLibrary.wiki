@@ -8,6 +8,12 @@
 - [Circle](#circle)
   - [a. GetArea](#a-getarea)
   - [b. GetPerimeter](#b-getperimeter)
+- [Cube](#cube)
+  - [a. GetVolume](#a-getvolume)
+- [Cylinder](#cylinder)
+  - [a. GetVolume](#a-getvolume-1)
+- [Pyramid](#pyramid)
+  - [a. GetVolume](#a-getvolume-2)
 - [Triangle](#triangle)
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
@@ -213,5 +219,107 @@ bool isBuildable = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45);
 VB
 ~~~ vb
 Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
+~~~
+[Retour en haut](#table-des-matières)
+## Cube
+### a. GetVolume
+La fonction `GetVolume()` permet de calculer le volume d'un cube ou d'une forme cubique, tel un pavé droit par exemple. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Cube.GetVolume()
+~~~
+
+Cette fonction possède deux variantes :
+
+**Variante 1**
+~~~ cs
+GetVolume(double side, double height) {...}
+~~~
+Voici les arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Côté du cube | 7.1 |
+| double | height | Hauteur du cube | 3.8 |
+
+**Variante 2**
+~~~ cs
+GetVolume(double side) {...}
+~~~
+Voici les arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Côté du cube | 8 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+// Dans le cas d'un pavé droit
+double volume = Maths.Cube.GetVolume(12, 14);
+
+// Dans le cas d'un cube
+double volumeCube = Maths.Cube.GetVolume(12);
+~~~
+VB
+~~~ vb
+' Dans le cas d'un pavé droit
+Dim volume As Double = Maths.Cube.GetVolume(12, 14)
+
+' Dans le cas d'un pavé droit
+Dim volumeCube As Double = Maths.Cube.GetVolume(12)
+~~~
+[Retour en haut](#table-des-matières)
+## Cylinder
+### a. GetVolume
+La fonction `GetVolume()` permet de calculer le volume d'un cylindre. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetVolume()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Rayon du cylindre | 4.5 |
+| double | height | Hauteur du cylindre | 7 |
+
+Voici un exemple d'utilisation :
+C#
+~~~ cs
+// Obtenir le volume d'un cylindre
+double volume = Maths.Cylinder.GetVolume(13, 5);
+~~~
+VB
+~~~ vb
+' Obtenir le volume d'un cylindre
+Dim volume As Double = Maths.Cylinder.GetVolume(13, 5)
+~~~
+[Retour en haut](#table-des-matières)
+## Pyramid
+### a. GetVolume
+La fonction `GetVolume()` permet de calculer le volume d'une pyramide. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetVolume()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | lenght | Longeur de la pyramide | 4.5 |
+| double | width | Largeur de la pyramide | 7 |
+| double | height | Hauteur de la pyramide | 8.9 |
+
+Voici un exemple d'utilisation :
+C#
+~~~ cs
+// Obtenir le volume d'une pyramide
+double volume = Maths.Pyramid.GetVolume(13, 5, 15);
+~~~
+VB
+~~~ vb
+' Obtenir le volume d'une pyramide
+Dim volume As Double = Maths.Pyramid.GetVolume(13, 5, 15)
 ~~~
 [Retour en haut](#table-des-matières)
