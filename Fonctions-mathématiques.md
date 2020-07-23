@@ -35,6 +35,8 @@ Imports LeoCorpLibrary
 Il existe plusieurs fonctions dans la partie "Mathématiques" de LéoCorpLibrary.
 ## Maths
 ### a. Sum
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `Sum()`, comme son nom l'indique, permet de faire une somme de nombres de type `double`.
 Elle se situe dans :
 ~~~ cs
@@ -56,6 +58,8 @@ Dim numberSum As Double = Maths.Sum(0, 2, 5, 6, 4)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetBiggestNumber
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `GetBiggestNumber()` permet d'obtenir à partir d'une liste de nombre de type `double`, le plus grand d'entre eux. Elle retourne également une valeur de type `double`.
 
 Elle se situe dans :
@@ -78,6 +82,8 @@ Dim biggestNumber As Double = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. GetLowestNumber
+**Cette fonction est disponible dans les versions 1.3.1 et +.**
+
 La fonction `GetLowestNumber()` permet d'obtneir à partir d'une liste de nombre de type `double`, le plus petit d'entre eux. Elle retourne également une valeur de type `double`.
 
 Elle se situe dans :
@@ -101,6 +107,8 @@ Dim lowestNumber As Double = Maths.GetLowestNumber(0, 2, -1, 2.32)
 [Retour en haut](#table-des-matières)
 ## Circle
 ### a. GetArea
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `GetArea()` permet d'obtenir l'aire d'un cercle à partir d'un rayon donné. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -124,6 +132,8 @@ Dim circleArea As Double = Maths.Circle.GetCircleArea(12.458)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `GetPerimeter()` permet d'obtenir le périmètre d'un cercle à partir d'un rayon donné. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -148,6 +158,8 @@ Dim circlePerimeter As Double = Maths.Circle.GetPerimeter(11.2)
 [Retour en haut](#table-des-matières)
 ## Triangle
 ### a. GetArea
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `GetArea()` permet d'obtenir l'aire d'un triangle à partir de la hauteur et de la base de ce dernier. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -172,6 +184,8 @@ Dim triangleArea As Double = Maths.Triangle.GetArea(5.48, 4.12)
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `GetPerimeter()` permet d'obtenir le prérimètre d'un triangle, à partir de la longueur de ses côtés. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -197,6 +211,8 @@ Dim trianglePerimeter As Double = Maths.Triangle.GetPerimeter(5.48, 4.12, 6)
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. IsBuildable
+**Cette fonction est disponible dans les versions 1.3 et +.**
+
 La fonction `IsBuildable()` permet de connaître si un triangle est construisable ou non à partir des dimentions de ce triangle. Elle retourne une valeur de type `bool`.
 
 Elle se situe dans :
@@ -223,6 +239,8 @@ Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
 [Retour en haut](#table-des-matières)
 ## Cube
 ### a. GetVolume
+**Cette fonction est disponible dans les versions 1.8 et +.**
+
 La fonction `GetVolume()` permet de calculer le volume d'un cube ou d'une forme cubique, tel un pavé droit par exemple. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -272,6 +290,8 @@ Dim volumeCube As Double = Maths.Cube.GetVolume(12)
 [Retour en haut](#table-des-matières)
 ## Cylinder
 ### a. GetVolume
+**Cette fonction est disponible dans les versions 1.8 et +.**
+
 La fonction `GetVolume()` permet de calculer le volume d'un cylindre. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -298,6 +318,8 @@ Dim volume As Double = Maths.Cylinder.GetVolume(13, 5)
 [Retour en haut](#table-des-matières)
 ## Pyramid
 ### a. GetVolume
+**Cette fonction est disponible dans les versions 1.8 et +.**
+
 La fonction `GetVolume()` permet de calculer le volume d'une pyramide. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :

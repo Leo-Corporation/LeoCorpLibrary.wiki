@@ -31,6 +31,8 @@ Test1(*C*)Test2(*C*)Test3(*E*)Test4(*C*)Test5(*C*)Test6(*E*)Test7(*C*)Test7(*C*)
 > Note : Vous pouvez enregistrer le fichier au format que vous voulez, si vous souhaitez utiliser un format traditionnel, comme le .txt ou un format personnalisé, le système fonctionnera.
 ## Fonctions
 ### a. ListViewContent
+**Cette fonction est disponible dans les versions 1.7 et +.**
+
 La fonction `ListViewContent()` vous permet de sauvegarder dans un fichier spécifié le contenu d'une `ListView`. Nous recommandons les paramètres suivants pour votre ListView :
 
 - Mode de vue ``Details``

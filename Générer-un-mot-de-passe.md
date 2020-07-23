@@ -14,6 +14,8 @@ VB
 Imports LeoCorpLibrary
 ~~~
 ## Fonction
+**Cette fonction est disponible dans les versions 1.4 et +.**
+
 Pour générer un mot de passe, vous devez appeler la fonction ``Generate()`` (string) située dans :
 ``` cs
 LeoCorpLibrary.Password.Generate()

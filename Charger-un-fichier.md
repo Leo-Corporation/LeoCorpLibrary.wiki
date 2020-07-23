@@ -27,6 +27,8 @@ Pour comprendre le fonctionnement, lisez [système de sauvegarde](https://github
 5. Il charge le ListViewItem dans la ListView spécifiée.
 ## Fonctions
 ### a. ListViewContent
+**Cette fonction est disponible dans les versions 1.7 et +.**
+
 La fonction `ListViewContent()` vous permet de charger à partir d'un fichier de sauvegarde, le contenu d'une `ListView`.
 Nous recommandons les paramètres suivants pour votre ListView :
 

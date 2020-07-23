@@ -23,6 +23,8 @@ Imports LeoCorpLibrary
 Il existe de plusieurs fonctions dans la partie "Environnement" de LeoCorpLibrary. Ces fonctions permettent d'obtenir des informations sur l'envrionnement de l'utilisateur, comme par exemple l'espace de stockage disponible sur un lecteur.
 ## Env
 ### a. GetFilesCount
+**Cette fonction est disponible dans les versions 1.6 et +.**
+
 La fonction `GetFilesCount()` vous permet d'obtenir le nombre de fichiers présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
 
 **Variante 1**
@@ -62,6 +64,8 @@ Dim fileNumberWithSubDirectories As Integer = Env.GetFilesCount("C:/Users", True
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. GetDirectoriesCount
+**Cette fonction est disponible dans les versions 1.6 et +.**
+
 La fonction `GetDirectoriesCount()` vous permet d'obtenir le nombre de répertoires présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
 
 **Variante 1**
@@ -101,6 +105,8 @@ Dim directoryNumberWithSubDirectories As Integer = Env.GetDirectoriesCount("C:/U
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. GetTotalDriveSpace
+**Cette fonction est disponible dans les versions 1.6 et +.**
+
 La fonction `GetTotalDriveSpace()` vous permet d'obtenir l'espace total d'un lecteur/disque dur. Elle retourne une valeur `double`.
 
 Elle se situe dans :
@@ -125,6 +131,8 @@ Dim totalSpace As Double = Env.GetTotalDriveSpace("C:/", UnitType.Gigabyte)
 ~~~
 [Retour en haut](#table-des-matières)
 ### d. GetDriveAvailableFreeSpace
+**Cette fonction est disponible dans les versions 1.6 et +.**
+
 La fonction `GetDriveAvailableFreeSpace()` vous permet d'obtenir l'espace disponible sur un lecteur/disque dur. Elle retourne une valeur `double`.
 
 Elle se situe dans :
@@ -149,6 +157,8 @@ Dim freeSpace As Double = Env.GetDriveAvailableFreeSpace("C:/", UnitType.Gigabyt
 ~~~
 [Retour en haut](#table-des-matières)
 ### e. GetOccupiedDriveSpace
+**Cette fonction est disponible dans les versions 1.6 et +.**
+
 La fonction `GetOccupiedDriveSpace()` vous permet d'obtenir l'espace occupé sur un lecteur/disque dur. Elle retourne une valeur `double`.
 
 Elle se situe dans :

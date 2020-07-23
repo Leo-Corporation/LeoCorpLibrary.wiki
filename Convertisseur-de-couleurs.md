@@ -27,6 +27,8 @@ Pour convertir des couleurs, LeoCorpLibrary utilise des classes/Structures perso
 ### ColorsConverter
 `ColorsConverter` est une classe qui regroupe toutes les fonctions qui permettent de convertir des types de couleurs, comme le RGB, le HEX, etc...
 #### a. RGBtoHEX
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette fonction permet de convertir une couleur RGB en couleur HEX. Elle retourne une valeur [`HEXColor`](#hexcolor). 
 Elle se situe dans : 
 ~~~ cs
@@ -79,6 +81,8 @@ Console.WriteLine(hexColor.Value) ' Ecrire la valeur
 ~~~
 [Retour en haut](#table-des-matières)
 #### b. HEXtoRGB
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette fonction permet de convertir une couleur HEX en couleur RGB. Elle retourne une valeur `Color`.
 
 Elle se situe dans : 
@@ -108,6 +112,8 @@ Dim color As Color = ColorsConverter.HEXtoRGB(hexColor)
 ~~~
 [Retour en haut](#table-des-matières)
 #### c. RGBtoHSV
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette fonction permet de convertir une couleur RGB en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor).
 
 Elle se situe dans :
@@ -157,6 +163,8 @@ HSVColor hsvColor As HSVColor = ColorsConverter.RGBtoHSV(color)
 ~~~
 [Retour en haut](#table-des-matières)
 #### d. HEXtoHSV
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette focntion permet de convertir une couleur HEX en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor)
 
 Elle se situe dans :
@@ -202,6 +210,8 @@ Dim hexColor As HEXColor = ColorsConverter.RGBtoHEX(125, 12, 255)
 Console.WriteLine(hexColor.Value)
 ~~~
 #### a. FromRGB
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette fonction permet de créer une couleur HEX à partir d'une couleur RGB.
 Elle retourne une valeur HEXColor.
 
@@ -243,6 +253,8 @@ Dim hexColor As HEXColor = HEXColor.FromRGB(125, 12, 255)
 ~~~
 [Retour en haut](#table-des-matières)
 ### HSVColor
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 La structure HSVColor permet à certaines méthodes de fonctionner correctment et de stocker les informations d'une couleur HSV :
 - **H**ue
 - **S**aturation
@@ -262,6 +274,8 @@ Console.WriteLine(hsvColor.Hue.ToString() + vbNewLine + hsvColor.Saturation.ToSt
 ~~~
 [Retour en haut](#table-des-matières)
 #### a. FromRGB
+**Cette fonction est disponible dans les versions 1.5 et +.**
+
 Cette fonction permet de créer une couleur HSV à partir d'une couleur RGB.
 Elle retourne une valeur HSVColor.
 
