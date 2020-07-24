@@ -18,6 +18,8 @@
 - [Pyramid](#pyramid)
   - [a. GetVolume](#a-getvolume-2)
   - [b. GetHeight](#b-getheight-1)
+  - [c. GetLengthBase](#c-getlenghtbase)
+  - [d. GetWidthBase](#d-getwidthbase)
 - [Triangle](#triangle)
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
@@ -503,3 +505,4 @@ VB
 ~~~ vb
 Dim widthBase As Double = Maths.Pyramid.GetWidthBase(100, 10)
 ~~~
+[Retour en haut](#table-des-matières)
