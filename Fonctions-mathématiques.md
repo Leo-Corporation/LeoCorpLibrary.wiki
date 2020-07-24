@@ -10,10 +10,14 @@
   - [b. GetPerimeter](#b-getperimeter)
 - [Cube](#cube)
   - [a. GetVolume](#a-getvolume)
+  - [b. GetEdge](#b-getedge)
 - [Cylinder](#cylinder)
   - [a. GetVolume](#a-getvolume-1)
+  - [b. GetHeight](#b-getheight)
+  - [c. GetBaseArea](#c-getbasearea)
 - [Pyramid](#pyramid)
   - [a. GetVolume](#a-getvolume-2)
+  - [b. GetHeight](#b-getheight-1)
 - [Triangle](#triangle)
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
@@ -288,6 +292,31 @@ Dim volume As Double = Maths.Cube.GetVolume(12, 14)
 Dim volumeCube As Double = Maths.Cube.GetVolume(12)
 ~~~
 [Retour en haut](#table-des-matières)
+### b. GetEdge
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+La fonction `GetEdge()` permet de calculer le bord d'un cube. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Cube.GetEdge()
+~~~
+Elle possède un argument :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | area | Aire du cube | 41.5 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double areaBase = Maths.Cube.GetEdge(31);
+~~~
+VB
+~~~ vb
+Dim areaBase As Double = Maths.Cube.GetEdge(31)
+~~~
+[Retour en haut](#table-des-matières)
 ## Cylinder
 ### a. GetVolume
 **Cette fonction est disponible dans les versions 1.8 et +.**
@@ -305,6 +334,7 @@ Elle possède deux arguments :
 | double | height | Hauteur du cylindre | 7 |
 
 Voici un exemple d'utilisation :
+
 C#
 ~~~ cs
 // Obtenir le volume d'un cylindre
@@ -314,6 +344,57 @@ VB
 ~~~ vb
 ' Obtenir le volume d'un cylindre
 Dim volume As Double = Maths.Cylinder.GetVolume(13, 5)
+~~~
+[Retour en haut](#table-des-matières)
+### b. GetHeight
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+La fonction `GetHeight()` permet de calculer la hauteur d'un cylindre. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetHeight()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Rayon du cylindre | 4.5 |
+| double | area | Aire du cylindre | 21 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double height = Maths.Cylinder.GetHeight(5, 21);
+~~~
+VB
+~~~ vb
+Dim height As Double = Maths.Cylinder.GetHeight(5, 21)
+~~~
+[Retour en haut](#table-des-matières)
+### c. GetBaseArea
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+La fonction `GetBaseArea()` permet de calculer l'aire de la base d'un cylindre. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetBaseArea()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Rayon du cylindre | 12 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double baseArea = Maths.Cylinder.GetBaseArea(10);
+~~~
+VB
+~~~ vb
+Dim baseArea As Double = Maths.Cylinder.GetBaseArea(10)
 ~~~
 [Retour en haut](#table-des-matières)
 ## Pyramid
@@ -326,7 +407,7 @@ Elle se situe dans :
 ~~~ cs
 LeoCorpLibrary.Maths.Pyramid.GetVolume()
 ~~~
-Elle possède deux arguments :
+Elle possède trois arguments :
 | Valeur | Paramètre | Description | Exemple |
 | :----: | :-------: | :---------: | :-----: |
 | double | lenght | Longeur de la pyramide | 4.5 |
@@ -334,6 +415,7 @@ Elle possède deux arguments :
 | double | height | Hauteur de la pyramide | 8.9 |
 
 Voici un exemple d'utilisation :
+
 C#
 ~~~ cs
 // Obtenir le volume d'une pyramide
@@ -345,3 +427,79 @@ VB
 Dim volume As Double = Maths.Pyramid.GetVolume(13, 5, 15)
 ~~~
 [Retour en haut](#table-des-matières)
+### b. GetHeight
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+La fonction `GetHeight()` permet de calculer la hauteur d'une pyamide. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetHeight()
+~~~
+Elle possède trois arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | lenght | Longeur de la pyramide | 4.5 |
+| double | width | Largeur de la pyramide | 7 |
+| double | volume | Volume de la pyramide | 8.9 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double height = Maths.Pyramid.GetHeight(10, 10, 100).
+~~~
+VB
+~~~ vb
+Dim height As Double = Maths.Pyramid.GetHeight(10, 10, 100)
+~~~
+[Retour en haut](#table-des-matières)
+### c. GetLenghtBase
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+La fonction `GetLenghtBase()` permet de calculer la longueur de la base d'une pyramide. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetLenghtBase()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | areaBase | Aire de la base | 9.9 |
+| double | width | Largeur | 12 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double lenghtBase = Maths.Pyramid.GetLenghtBase(100, 10);
+~~~
+VB
+~~~ vb
+Dim lenghtBase As Double = Maths.Pyramid.GetLenghtBase(100, 10)
+~~~
+[Retour en haut](#table-des-matières)
+### d. GetWidthBase
+La fonction `GetWidthBase()` permet de calculer la largeur de la base d'une pyramide. Elle retourne une valeur de type `double`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetWidthBase()
+~~~
+Elle possède deux arguments :
+| Valeur | Paramètre | Description | Exemple |
+| :----: | :-------: | :---------: | :-----: |
+| double | areaBase | Aire de la base | 6.1 |
+| double | lenght | Longueur | 15 |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+double widthBase = Maths.Pyramid.GetWidthBase(100, 10);
+~~~
+VB
+~~~ vb
+Dim widthBase As Double = Maths.Pyramid.GetWidthBase(100, 10)
+~~~
