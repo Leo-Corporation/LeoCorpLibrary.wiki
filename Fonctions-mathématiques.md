@@ -5,6 +5,9 @@
   - [a. Sum](#a-sum)
   - [b. GetBiggestNumber](#b-getbiggestnumber)
   - [c. GetLowestNumber](#c-getlowestnumber)
+<details>
+<summary>Fonctions Géométrique</summary>
+
 - [Circle](#circle)
   - [a. GetArea](#a-getarea)
   - [b. GetPerimeter](#b-getperimeter)
@@ -24,6 +27,8 @@
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
   - [c. IsBuildable](#c-isbuildable)
+</details>
+
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctions mathématiques (calcul de l'air d'un cercle, etc...) de LeoCorpLibrary, vous devez avoir importé la bibliothèque dans votre projet (soit le ``.dll``, soit le package NuGet)
