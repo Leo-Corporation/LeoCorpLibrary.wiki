@@ -16,4 +16,5 @@
 ### Divers
 * [Accueil](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki)
 * [Changements liés à la version 1.4](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Changements-liés-à-la-version-1.4)
+* [Compatibilité](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Compatibilité)
 * [Exceptions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions)

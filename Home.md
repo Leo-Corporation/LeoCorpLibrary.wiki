@@ -20,4 +20,5 @@ Bienvenue sur le wiki de LeoCorpLib. Vous trouverez dans ce wiki la documentatio
 * [Vérifier une connexion Internet](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/V%C3%A9rifier-une-connexion-internet)
 
 **Divers**
+* [Compatibilité](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Compatibilité)
 * [Exceptions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions)
