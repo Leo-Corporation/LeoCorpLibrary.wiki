@@ -48,6 +48,15 @@ Il existe plusieurs fonctions dans la partie "Mathématiques" de LéoCorpLibrary
 ### a. Sum
 **Cette fonction est disponible dans les versions 1.3 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `Sum()`, comme son nom l'indique, permet de faire une somme de nombres de type `double`.
 Elle se situe dans :
 ~~~ cs
@@ -70,6 +79,15 @@ Dim numberSum As Double = Maths.Sum(0, 2, 5, 6, 4)
 [Retour en haut](#table-des-matières)
 ### b. GetBiggestNumber
 **Cette fonction est disponible dans les versions 1.3 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetBiggestNumber()` permet d'obtenir à partir d'une liste de nombre de type `double`, le plus grand d'entre eux. Elle retourne également une valeur de type `double`.
 
@@ -94,6 +112,15 @@ Dim biggestNumber As Double = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
 [Retour en haut](#table-des-matières)
 ### c. GetLowestNumber
 **Cette fonction est disponible dans les versions 1.3.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetLowestNumber()` permet d'obtneir à partir d'une liste de nombre de type `double`, le plus petit d'entre eux. Elle retourne également une valeur de type `double`.
 
@@ -120,6 +147,15 @@ Dim lowestNumber As Double = Maths.GetLowestNumber(0, 2, -1, 2.32)
 ### a. GetArea
 **Cette fonction est disponible dans les versions 1.3 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetArea()` permet d'obtenir l'aire d'un cercle à partir d'un rayon donné. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -144,6 +180,15 @@ Dim circleArea As Double = Maths.Circle.GetCircleArea(12.458)
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
 **Cette fonction est disponible dans les versions 1.3 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetPerimeter()` permet d'obtenir le périmètre d'un cercle à partir d'un rayon donné. Elle retourne une valeur de type `double`.
 
@@ -171,6 +216,15 @@ Dim circlePerimeter As Double = Maths.Circle.GetPerimeter(11.2)
 ### a. GetArea
 **Cette fonction est disponible dans les versions 1.3 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetArea()` permet d'obtenir l'aire d'un triangle à partir de la hauteur et de la base de ce dernier. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -196,6 +250,15 @@ Dim triangleArea As Double = Maths.Triangle.GetArea(5.48, 4.12)
 [Retour en haut](#table-des-matières)
 ### b. GetPerimeter
 **Cette fonction est disponible dans les versions 1.3 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetPerimeter()` permet d'obtenir le prérimètre d'un triangle, à partir de la longueur de ses côtés. Elle retourne une valeur de type `double`.
 
@@ -224,6 +287,15 @@ Dim trianglePerimeter As Double = Maths.Triangle.GetPerimeter(5.48, 4.12, 6)
 ### c. IsBuildable
 **Cette fonction est disponible dans les versions 1.3 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `IsBuildable()` permet de connaître si un triangle est construisable ou non à partir des dimentions de ce triangle. Elle retourne une valeur de type `bool`.
 
 Elle se situe dans :
@@ -251,6 +323,15 @@ Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
 ## Cube
 ### a. GetVolume
 **Cette fonction est disponible dans les versions 1.8 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetVolume()` permet de calculer le volume d'un cube ou d'une forme cubique, tel un pavé droit par exemple. Elle retourne une valeur de type `double`.
 
@@ -302,6 +383,15 @@ Dim volumeCube As Double = Maths.Cube.GetVolume(12)
 ### b. GetEdge
 **Cette fonction est disponible dans les versions 1.8.1 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetEdge()` permet de calculer le bord d'un cube. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -327,6 +417,15 @@ Dim areaBase As Double = Maths.Cube.GetEdge(31)
 ## Cylinder
 ### a. GetVolume
 **Cette fonction est disponible dans les versions 1.8 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetVolume()` permet de calculer le volume d'un cylindre. Elle retourne une valeur de type `double`.
 
@@ -356,6 +455,15 @@ Dim volume As Double = Maths.Cylinder.GetVolume(13, 5)
 ### b. GetHeight
 **Cette fonction est disponible dans les versions 1.8.1 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetHeight()` permet de calculer la hauteur d'un cylindre. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -382,6 +490,15 @@ Dim height As Double = Maths.Cylinder.GetHeight(5, 21)
 ### c. GetBaseArea
 **Cette fonction est disponible dans les versions 1.8.1 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetBaseArea()` permet de calculer l'aire de la base d'un cylindre. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -407,6 +524,15 @@ Dim baseArea As Double = Maths.Cylinder.GetBaseArea(10)
 ## Pyramid
 ### a. GetVolume
 **Cette fonction est disponible dans les versions 1.8 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetVolume()` permet de calculer le volume d'une pyramide. Elle retourne une valeur de type `double`.
 
@@ -437,6 +563,15 @@ Dim volume As Double = Maths.Pyramid.GetVolume(13, 5, 15)
 ### b. GetHeight
 **Cette fonction est disponible dans les versions 1.8.1 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetHeight()` permet de calculer la hauteur d'une pyamide. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -464,6 +599,15 @@ Dim height As Double = Maths.Pyramid.GetHeight(10, 10, 100)
 ### c. GetLenghtBase
 **Cette fonction est disponible dans les versions 1.8.1 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetLenghtBase()` permet de calculer la longueur de la base d'une pyramide. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :
@@ -488,6 +632,17 @@ Dim lenghtBase As Double = Maths.Pyramid.GetLenghtBase(100, 10)
 ~~~
 [Retour en haut](#table-des-matières)
 ### d. GetWidthBase
+**Cette fonction est disponible dans les versions 1.8.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetWidthBase()` permet de calculer la largeur de la base d'une pyramide. Elle retourne une valeur de type `double`.
 
 Elle se situe dans :

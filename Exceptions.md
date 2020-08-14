@@ -21,6 +21,16 @@ Imports LeoCorpLibrary
 ## ColorsConverter
 Dans cette section, vous retrouverez toutes les exceptions levées en cas de problème.
 ### RGBInvalidValueException
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette exception est levée lorsqu'une valeur, `int` par exemple, n'a pas un format RGB valide : le nombre doit être entre 0 et 255 *inclut*.
 
 Elle se situe dans :
@@ -40,6 +50,16 @@ Throw New RGBInvalidValueException("Message ici")
 ~~~
 [Retour en haut](#table-des-matières)
 ### HEXInvalidValueException
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette exception est levée lorsqu'une valeur `string` n'a pas un format qui correspond à une valeur HEX valide : La valeur n'est pas un code HEX par exemple.
 
 Elle se situe dans :

@@ -24,6 +24,17 @@ Imports LeoCorpLibrary
 ## Fonctions
 **Attention :** Avant de commencer, veuillez à ce que la référence `LeoCorpLibrary` soit bien présente dans votre projet.
 ### a. IsAvailable
+**Cette fonction est disponible dans les versions 1.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction ``IsAvailable()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel en retournant une valeur `bool`. Elle se situe dans :
 ~~~ cs
 LeoCorpLibrary.Update.IsAvailable()
@@ -62,6 +73,17 @@ End If
 ~~~
 [Retour en haut](#table-des-matières)
 ### b. Check
+**Cette fonction est disponible dans les versions 1.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction ``Check()`` vous permet de vérifier si des mises à jour sont disponibles pour votre logiciel. Elle se situe dans :
 ~~~ cs
 LeoCorpLibrary.Update.Check()
@@ -95,6 +117,17 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 ~~~
 [Retour en haut](#table-des-matières)
 ### c. GetLastVersion
+**Cette fonction est disponible dans les versions 1.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt). Son utilisation a été pensée pour les fichiers situés dans Dropbox, mais vous pouvez utiliser une alternative qui propose de voir un fichier en "**raw**", c'est à dire qu'il n'y est que le texte de la page ([exemple](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)). Cette fonction retourne la dernière version sous forme de `string`.
 
 Cette fonction ne prend qu'un paramètre :
@@ -124,6 +157,17 @@ Dim LastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxuserco
 ~~~
 [Retour en haut](#table-des-matières)
 ### d. Install
+**Cette fonction est disponible dans les versions 1.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `Install()` permet d'installer une mise à jour. Si vous souhaitez mettre à jour votre logiciel en utilisant cette fonction, nous vous recommandons de créer un second programme (Updater) pour utiliser cette fonction. Ce programme doit avoir les privilège d'administrateur pour pouvoir modifier le fichier. Vous pouvez activer cette fonction dans le fichier `app.manifest`. [Vous pouvez le créer dans Visual Studio](https://stackoverflow.com/questions/8141795/how-to-add-an-assembly-manifest-to-a-net-executable). Modifiez ceci :
 ~~~ diff
 - <requestedExecutionLevel  level="asInvoker" uiAccess="false" />

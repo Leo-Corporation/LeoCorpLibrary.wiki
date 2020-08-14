@@ -25,6 +25,17 @@ LeoCorpLibrary.NetworkConnection.IsAvailable()
 ~~~
 > Note : Si vous avez inséré dans votre code la ligne présente dans l'introduction, vous n'avez pas besoin de mettre "LeoCorpLibrary"
 ### a. IsAvailable()
+**Cette fonction est disponible dans les versions 1.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette fonction va essayer d'ouvrir la page https://bing.com. Si la fonction y arrive, c'est qu'une connexion à internet est disponible (retourne `true`) Dans le cas contraire, la fonction retourne ``false``.
 
 Exemple d'utilisation :
@@ -46,6 +57,16 @@ Else
 End If
 ~~~
 ### b. IsAvailableTestSite()
+**Cette fonction est disponible dans les versions 1.1 et +.**
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette fonction va essayer d'ouvrir une page que vous avez spécifié. Si la fonction y arrive, c'est qu'une connexion à internet est disponible (retourne `true`) Dans le cas contraire, la fonction retourne ``false``.
 
 Pour que cette fonction fonctionne, vous devez spécifier une URL valide d'un site internet.

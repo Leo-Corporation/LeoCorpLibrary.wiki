@@ -29,6 +29,15 @@ Pour convertir des couleurs, LeoCorpLibrary utilise des classes/Structures perso
 #### a. RGBtoHEX
 **Cette fonction est disponible dans les versions 1.5 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette fonction permet de convertir une couleur RGB en couleur HEX. Elle retourne une valeur [`HEXColor`](#hexcolor). 
 Elle se situe dans : 
 ~~~ cs
@@ -83,6 +92,15 @@ Console.WriteLine(hexColor.Value) ' Ecrire la valeur
 #### b. HEXtoRGB
 **Cette fonction est disponible dans les versions 1.5 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette fonction permet de convertir une couleur HEX en couleur RGB. Elle retourne une valeur `Color`.
 
 Elle se situe dans : 
@@ -113,6 +131,15 @@ Dim color As Color = ColorsConverter.HEXtoRGB(hexColor)
 [Retour en haut](#table-des-matières)
 #### c. RGBtoHSV
 **Cette fonction est disponible dans les versions 1.5 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 Cette fonction permet de convertir une couleur RGB en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor).
 
@@ -165,6 +192,15 @@ HSVColor hsvColor As HSVColor = ColorsConverter.RGBtoHSV(color)
 #### d. HEXtoHSV
 **Cette fonction est disponible dans les versions 1.5 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette focntion permet de convertir une couleur HEX en couleur HSV. Elle retourne une valeur [`HSVColor`](#hsvcolor)
 
 Elle se situe dans :
@@ -212,6 +248,15 @@ Console.WriteLine(hexColor.Value)
 #### a. FromRGB
 **Cette fonction est disponible dans les versions 1.5 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 Cette fonction permet de créer une couleur HEX à partir d'une couleur RGB.
 Elle retourne une valeur HEXColor.
 
@@ -255,6 +300,15 @@ Dim hexColor As HEXColor = HEXColor.FromRGB(125, 12, 255)
 ### HSVColor
 **Cette fonction est disponible dans les versions 1.5 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La structure HSVColor permet à certaines méthodes de fonctionner correctment et de stocker les informations d'une couleur HSV :
 - **H**ue
 - **S**aturation
@@ -275,6 +329,15 @@ Console.WriteLine(hsvColor.Hue.ToString() + vbNewLine + hsvColor.Saturation.ToSt
 [Retour en haut](#table-des-matières)
 #### a. FromRGB
 **Cette fonction est disponible dans les versions 1.5 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 Cette fonction permet de créer une couleur HSV à partir d'une couleur RGB.
 Elle retourne une valeur HSVColor.

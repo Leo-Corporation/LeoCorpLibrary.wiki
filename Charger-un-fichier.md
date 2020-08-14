@@ -29,6 +29,15 @@ Pour comprendre le fonctionnement, lisez [système de sauvegarde](https://github
 ### a. ListViewContent
 **Cette fonction est disponible dans les versions 1.7 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `ListViewContent()` vous permet de charger à partir d'un fichier de sauvegarde, le contenu d'une `ListView`.
 Nous recommandons les paramètres suivants pour votre ListView :
 

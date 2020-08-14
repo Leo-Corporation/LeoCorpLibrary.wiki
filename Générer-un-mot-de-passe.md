@@ -16,6 +16,15 @@ Imports LeoCorpLibrary
 ## Fonction
 **Cette fonction est disponible dans les versions 1.4 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core | ✔ Compatible |
+</details>
+
 Pour générer un mot de passe, vous devez appeler la fonction ``Generate()`` (string) située dans :
 ``` cs
 LeoCorpLibrary.Password.Generate()

@@ -27,6 +27,15 @@ Il existe de plusieurs fonctions dans la partie "Environnement" de LeoCorpLibrar
 ### a. GetFilesCount
 **Cette fonction est disponible dans les versions 1.6 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetFilesCount()` vous permet d'obtenir le nombre de fichiers présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
 
 **Variante 1**
@@ -67,6 +76,15 @@ Dim fileNumberWithSubDirectories As Integer = Env.GetFilesCount("C:/Users", True
 [Retour en haut](#table-des-matières)
 ### b. GetDirectoriesCount
 **Cette fonction est disponible dans les versions 1.6 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetDirectoriesCount()` vous permet d'obtenir le nombre de répertoires présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
 
@@ -109,6 +127,15 @@ Dim directoryNumberWithSubDirectories As Integer = Env.GetDirectoriesCount("C:/U
 ### c. GetTotalDriveSpace
 **Cette fonction est disponible dans les versions 1.6 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetTotalDriveSpace()` vous permet d'obtenir l'espace total d'un lecteur/disque dur. Elle retourne une valeur `double`.
 
 Elle se situe dans :
@@ -134,6 +161,15 @@ Dim totalSpace As Double = Env.GetTotalDriveSpace("C:/", UnitType.Gigabyte)
 [Retour en haut](#table-des-matières)
 ### d. GetDriveAvailableFreeSpace
 **Cette fonction est disponible dans les versions 1.6 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetDriveAvailableFreeSpace()` vous permet d'obtenir l'espace disponible sur un lecteur/disque dur. Elle retourne une valeur `double`.
 
@@ -161,6 +197,15 @@ Dim freeSpace As Double = Env.GetDriveAvailableFreeSpace("C:/", UnitType.Gigabyt
 ### e. GetOccupiedDriveSpace
 **Cette fonction est disponible dans les versions 1.6 et +.**
 
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
 La fonction `GetOccupiedDriveSpace()` vous permet d'obtenir l'espace occupé sur un lecteur/disque dur. Elle retourne une valeur `double`.
 
 Elle se situe dans :
@@ -186,6 +231,15 @@ Dim occupiedSpace As Double = GetOccupiedDriveSpace("C:/", UnitType.Gigabyte)
 [Retour en haut](#table-des-matières)
 ### f. GetWindowsVersion
 **Cette fonction est disponible dans les versions 1.9 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `GetWindowsVersion()` vous permet d'obtenir la version de Windows que vous exécutez. Elle retourne une valeur `WindowsVersion`.
 
@@ -248,6 +302,15 @@ Dim winver As WindowsVersion = Env.GetWindowsVersion() ' Obtenir la version
 [Retour en haut](#table-des-matières)
 ### g. ExecuteAsAdmin
 **Cette fonction est disponible dans les versions 1.9 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
 
 La fonction `ExecuteAsAdmin()` permet d'exécuter un programme en mode administrateur sous Windows.
 
