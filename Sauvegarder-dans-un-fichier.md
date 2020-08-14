@@ -39,7 +39,7 @@ Test1(*C*)Test2(*C*)Test3(*E*)Test4(*C*)Test5(*C*)Test6(*E*)Test7(*C*)Test7(*C*)
 | Framework | Compatibilité |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core | ⚠ Partiellement compatible |
+| .NET Core 3.1 | ✔ Compatible |
 </details>
 
 La fonction `ListViewContent()` vous permet de sauvegarder dans un fichier spécifié le contenu d'une `ListView`. Nous recommandons les paramètres suivants pour votre ListView :
