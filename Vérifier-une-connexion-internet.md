@@ -1,8 +1,10 @@
 ## Table des matières
 - [Introduction](#introduction)
 - [Fonctions](#fonctions)
-  * [a. IsAvailable()](#a-isavailable)
+  * [a. IsAvailable](#a-isavailable)
   * [b. IsAvailableTestSite](#b-isavailabletestsite)
+  * [c. IsAvailableAsync](#c-isavailableasync)
+  * [d. IsAvailableTestSiteAsync](#d-isavailabletestsiteasync)
 ****
 ## Introduction
 Pour vérifier si une connexion internet est disponible en utilisant LeoCorpLib, vous devez obligatoirement avoir ajouté la référence dans votre projet. N'oubliez pas d'inclure tout en haut du fichier où vous travaillez ceci :
@@ -24,7 +26,7 @@ Elles se situent dans :
 LeoCorpLibrary.NetworkConnection.IsAvailable()
 ~~~
 > Note : Si vous avez inséré dans votre code la ligne présente dans l'introduction, vous n'avez pas besoin de mettre "LeoCorpLibrary"
-### a. IsAvailable()
+### a. IsAvailable
 **Cette fonction est disponible dans les versions 1.1 et +.**
 
 <details>
@@ -56,7 +58,7 @@ Else
     Console.WriteLine("Internet n'est pas disponible")
 End If
 ~~~
-### b. IsAvailableTestSite()
+### b. IsAvailableTestSite
 **Cette fonction est disponible dans les versions 1.1 et +.**
 <details>
 <summary>Compatibilité</summary>
@@ -92,5 +94,78 @@ If (NetworkConnection.IsAvailableTestSite("https://example.com")) Then ' Si true
 Else
     Console.WriteLine("Internet n'est pas disponible")
 End If
+~~~
+[Retour en haut](#table-des-matières)
+### c. IsAvailableAsync
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+Cette fonction permet de vérifier si une connexion à Internet est disponible à partir d'une requête effectuée sur un site internet (https://bing.com), de manière asynchrone. Elle retourne une valeur de type ``bool``.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.NetworkConnection.IsAvailableAsync()
+~~~
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+async void TestConnection()
+{
+    bool connectionAvailable = await NetworkConnection.IsAvailableAsync();
+}
+~~~
+VB
+~~~ vb
+Private Async Sub TestConnection()
+    Dim connectionAvailable As Boolean = Await NetworkConnection.IsAvailableAsync()
+End Sub
+~~~
+[Retour en haut](#table-des-matières)
+### d. IsAvailableTestSiteAsync
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+Cette fonction permet de vérifier si une connexion à Internet est disponible ne ffectuant une requête sur un site spécifique. Elle retourne une valeur de type ``bool``.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.NetworkConnection.IsAvailableTestSiteAsync()
+~~~
+Elle possède un argument :
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| string | site | URL du site sur lequel la connexion doit être testée |
+
+Voici un exemple d'utilidation :
+
+C#
+~~~ cs
+async void TestConnection()
+{
+    bool connectionAvailable = await NetworkConnection.IsAvaialableTestSiteAsync("https://leocorp.fr");
+}
+~~~
+VB
+~~~ vb
+Private Async Sub TestConnection()
+    Dim connectionAvailable As Boolean = Await NetworkConnection.IsAvailableTestSiteAsync("https://leocorp.fr")
+End Sub
 ~~~
 [Retour en haut](#table-des-matières)

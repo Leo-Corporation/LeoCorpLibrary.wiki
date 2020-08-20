@@ -5,6 +5,7 @@
   * [b. Check](#b-check)
   * [c. GetLastVersion](#c-getlastversion)
   * [d. Install](#d-install)
+  * [e. GetLastVersionAsync](#e-getlastversionasync)
 ****
 ## Introduction
 Lors du développement d'un logiciel, vous aurez probablement besoin d'un système de mise à jour. C'est pour cela que LeoCorpLibrary comporte des fonctions à ce sujet. Le système de recherche de mises à jour va vous permettre de savoir au programme, s'il est à jour ou non.
@@ -128,7 +129,7 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt). Son utilisation a été pensée pour les fichiers situés dans Dropbox, mais vous pouvez utiliser une alternative qui propose de voir un fichier en "**raw**", c'est à dire qu'il n'y est que le texte de la page ([exemple](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)). Cette fonction retourne la dernière version sous forme de `string`.
+La fonction `GetLastVersion()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt). Cette fonction retourne la dernière version sous forme de `string`.
 
 Cette fonction ne prend qu'un paramètre :
 | Type | Paramètre | Description | Exemple |
@@ -205,5 +206,48 @@ LeoCorpLibrary.Update.Install("C:/Programme/Programme.exe", link)
 ' Partons du principe que le programme se situe dans 'C:\Programme\', alors :
 
 LeoCorpLibrary.Update.Install("/Programme.exe", link, True)
+~~~
+[Retour en haut](#table-des-matières)
+### e. GetLastVersionAsync
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+La fonction `GetLastVersionAsync()` permet d'obtenir la dernière version d'un logiciel, à partir d'un fichier texte (*.txt) de manière asynchrone. Cette fonction retourne la dernière version sous forme de `string`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Update.GetLastVersionAsync()
+~~~
+
+Cette fonction ne prend qu'un paramètre :
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| string | lastVersionFileLink | Lien du fichier où se situe le numéro de la dernière version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
+
+> Note : Vous ne pouvez pas utiliser simplement cette fonction en écrivant `Update.GetLastVersionAsync()`, car un conflit avec une autre fonction peut avoir lieu (`Control.Update()`).
+A la place, utilisez `LeoCorpLibrary.Update.GetLastVersionAsync()`.
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+async void GetVersion()
+{
+    string version = await LeoCorpLibrary.Update.GetLastVersionAsync("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+}
+~~~
+VB
+~~~ vb
+Private Async Sub GetVersion()
+    Dim version As String = Await LeoCorpLibrary.Update.GetLastVersionAsync("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+End Sub
 ~~~
 [Retour en haut](#table-des-matières)

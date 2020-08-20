@@ -9,6 +9,9 @@
   - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
   - [f. GetWindowsVersion](#f-getwindowsversion)
   - [g. ExecuteAsAdmin](#g-executeasadmin)
+  - [h. CountFileCharacters](#h-countfilecharacters)
+  - [i. CountFileCharactersAsync](#i-countfilecharactersasync)
+  - [j. GetUnixTime](#j-getunixtime)
 ****
 ## Introduction
 Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.6.x (ou ulterieure) de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
@@ -357,5 +360,138 @@ Env.ExecuteAsAdmin(process)
 
 ' Variante 2
 Env.ExecuteAsAdmin("C:/Windows/System32/cmd.exe")
+~~~
+[Retour en haut](#table-des-matières)
+### h. CountFileCharacters
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+La fonction `CountFileCharacters()` permet de compter le nombre de caractères présents dans un fichier spécifique. Elle retourne une valeur de type ``int``.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Env.CountFileCharacters()
+~~~
+
+Elle possède deux arguments :
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| string | fileName | Emplacement du fichier où compter le nombre de caractères |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+string filePath = @"C:\File.txt";
+int characters = Env.CountFileCharacters(filePath);
+~~~
+VB
+~~~ vb
+Dim filePath As String = "C:\\File.txt"
+Dim characters As Integer = Env.CountFileCharacyers(filePath)
+~~~
+[Retour en haut](#table-des-matières)
+### i. CountFileCharactersAsync
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+La fonction `CountFileCharactersAsync()` permet de compter le nombre de caractères présents dans un fichier spécifique, de manière asynchrone. Elle retourne une valeur de type `Task<int>`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Env.CountFileCharactersAsync()
+~~~
+
+Elle possède un argument :
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| string | fileName | Emplacement du fichier où compter le nombre de caractères |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+async void CountCharacters()
+{
+  string filePath = @"C:\File.txt";
+  int count = await Env.CountFileCharactersAsync(filePath);
+}
+~~~
+VB
+~~~ vb
+Private Async Sub CountCharacters()
+    Dim filePath As String = "C:\\File.txt"
+    Dim count As Integer = Await Env.CountFileCharactersAsync(filePath)
+End Sub
+~~~
+[Retour en haut](#table-des-matières)
+### j. GetUnixTime
+**Cette fonction est disponible dans les versions 2.1 et +.**
+
+<details>
+<summary>Compatibilité</summary>
+
+| Framework | Compatibilité |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+Cette fonction vous permet d'obtenir l'UnixTime actuel ou l'UnixTime d'une spécifique. Elle retourne une valeur de type `int`.
+
+Elle se situe dans :
+~~~ cs
+LeoCorpLibrary.Env.GetUnixTime()
+~~~
+
+Elle possède deux variantes :
+
+**Variante 1**
+
+Cette première variante ne possède pas d'arguments, et retourne l'UnixTime actuel.
+
+**Variante 2**
+
+Cette variante possède un argument :
+
+| Valeur | Paramètre | Description |
+| :----: | :-------: | :---------: |
+| DateTime | date | Date où il faut obtenir l'Unix Time |
+
+Voici un exemple d'utilisation :
+
+C#
+~~~ cs
+// Variante 1
+int curentUnixTime = Env.GetUnixTime();
+
+// Variante 2
+DateTime dateTime = new DateTime(1970, 1, 1);
+int unixTime = Env.GetUnixTime(dateTime);
+~~~
+VB
+~~~ vb
+' Variante 1
+Dim curentUnixTime As Integer = Env.GetUnixTime()
+
+' Variante 2
+Dim dateTime As DateTime = New DateTime(1970, 1, 1)
+Dim unixTime As Integer = Env.GetUnixTime(dateTime)
 ~~~
 [Retour en haut](#table-des-matières)
