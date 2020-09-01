@@ -1,13 +1,13 @@
-## Table des matières
+## Table of content
 - [Introduction](#introduction)
 - [ColorsConverter](#colorconverter)
   - [RGBInvalidValueException](#rgbinvalidvalueexception)
   - [HEXInvalidValueException](#hexinvalidvalueexception)
 ****
 ## Introduction
-Cette page explique un peu plus en détails pourquoi sont faites ces exceptions.
+This page explain a bit more about LeoCorpLibrary's custom exceptions.
 
-Veillez à avoir inclut cette ligne de code tout en haut de fichier :
+Do not forget to put this line of code on top of your code file:
 
 C#
 ~~~ cs
@@ -17,63 +17,63 @@ VB
 ~~~ vb
 Imports LeoCorpLibrary
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ## ColorsConverter
-Dans cette section, vous retrouverez toutes les exceptions levées en cas de problème.
+In this section, you will find all exceptions thrown when a problem occurs
 ### RGBInvalidValueException
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-Cette exception est levée lorsqu'une valeur, `int` par exemple, n'a pas un format RGB valide : le nombre doit être entre 0 et 255 *inclut*.
+This exception is thrown when a value `int` for instance, doesn't have a valid RGB format: The number must be between 0 and 255 *included*.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Exceptions.RGBInvalidValueException
 ~~~
 
-Voici comment utiliser cette exception :
+Here's an example of usage:
 
 C#
 ~~~ cs
-throw new RGBInvalidValueException("Message ici");
+throw new RGBInvalidValueException("Message here");
 ~~~
 VB
 ~~~ vb
-Throw New RGBInvalidValueException("Message ici")
+Throw New RGBInvalidValueException("Message here")
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### HEXInvalidValueException
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-Cette exception est levée lorsqu'une valeur `string` n'a pas un format qui correspond à une valeur HEX valide : La valeur n'est pas un code HEX par exemple.
+This exception is thrown when a `string` doesn't have a valid HEX format.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Exceptions.HEXInvalidValueException
 ~~~
-Voici comment utiliser cette exception :
+Here's an example of usage:
 
 C#
 ~~~ cs
-throw new HEXInvalidValueException("Message ici");
+throw new HEXInvalidValueException("Message here");
 ~~~
 VB
 ~~~ vb
-Throw New HEXInvalidValueException("Message ici")
+Throw New HEXInvalidValueException("Message here")
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)

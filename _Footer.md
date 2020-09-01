@@ -1,1 +1,1 @@
-© 2020 Léo Corporation et contributeurs 
+© 2020 Léo Corporation and contributors

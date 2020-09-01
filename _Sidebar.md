@@ -1,20 +1,20 @@
 ### Documentation
-**Commencer**
-- [1. Ajouter la bibliothèque dans un projet](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/installer-LeoCorpLibrary#1-ajouter-la-bibliothèque-dans-un-projet)
-- [2. Utiliser le code](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/installer-LeoCorpLibrary#2-utiliser-le-code)
+**Get Started**
+- [1. Add the library to a project](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/install-LeoCorpLibrary#1-add-the-library-to-a-project)
+- [2. Start coding](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/install-LeoCorpLibrary#2-start-coding)
 
-**Fonctions**
-* [Charger un fichier](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Charger-un-fichier)
-* [Convertisseur de couleurs](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Convertisseur-de-couleurs)
+**Functions**
+* [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
+* [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Convertisseur-de-couleurs)
 * [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
-* [Fonctions mathématiques](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Fonctions-math%C3%A9matiques)
-* [Générer un mot de passe](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/G%C3%A9n%C3%A9rer-un-mot-de-passe)
-* [Rechercher des mises à jour](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Rechercher-des-mises-%C3%A0-jour)
-* [Sauvegarder dans un fichier](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Sauvegarder-dans-un-fichier)
-* [Vérifier une connexion Internet](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/V%C3%A9rifier-une-connexion-internet)
+* [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Fonctions-math%C3%A9matiques)
+* [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
+* [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Rechercher-des-mises-%C3%A0-jour)
+* [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
+* [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
 
-### Divers
-* [Accueil](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki)
-* [Changements liés à la version 1.4](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Changements-liés-à-la-version-1.4)
-* [Compatibilité](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Compatibilité)
+### Miscellaneous
+* [Home](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki)
+* [Changes releated to version 1.4](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Changes-related-to-version-1.4)
+* [Compatibility](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Compatibility)
 * [Exceptions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions)
