@@ -13,11 +13,11 @@ Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of Leo
 
 **Functions**
 * [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
-* [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Convertisseur-de-couleurs)
+* [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
 * [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
 * [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Fonctions-math%C3%A9matiques)
 * [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
-* [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Rechercher-des-mises-%C3%A0-jour)
+* [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
 * [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
 
