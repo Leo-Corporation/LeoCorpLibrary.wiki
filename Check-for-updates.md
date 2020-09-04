@@ -123,12 +123,12 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-The ``GetLastVersion()`` method download a ``string`` from a specfic webpage where a ``.txt`` file that countains the last version. Returns a ``string``.
+The ``GetLastVersion()`` method download a ``string`` from a specfic webpage where a ``.txt`` file that contains the last version. Returns a ``string``.
 
 This method has only one argument:
 | Type | Argument | Description | Example |
 | :--: | :-------: | :---------: | :-----: |
-| string | lastVersionFileLink | Link of the file that countains the last version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
+| string | lastVersionFileLink | Link of the file that contains the last version | "[https://example.com/Version.txt](https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt)" |
 
 > Note: You need to place the namespace `LeoCorpLibrary` before the `Update` class because of a conflict with `Control.Update`.
 
