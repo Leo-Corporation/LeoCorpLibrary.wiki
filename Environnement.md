@@ -1,6 +1,6 @@
-## Table des matières
+## Table of content
 - [Introduction](#introduction)
-- [Fonctions](#fonctions)
+- [Functions](#functions)
 - [Env](#env)
   - [a. GetFilesCount](#a-getfilescount)
   - [b. GetDirectoriesCount](#b-getdirectoriescount)
@@ -14,7 +14,7 @@
   - [j. GetUnixTime](#j-getunixtime)
 ****
 ## Introduction
-Pour pouvoir utiliser les diverses fonctionnalités permettant de convertir des types de couleurs, vous devez utiliser la version 1.6.x (ou ulterieure) de LeoCorpLibrary et ajouter ceci en haut de votre fichier de code :
+To use these methods and features, do not forget to put this line of code on top of your code file:
 
 C#
 ~~~ cs
@@ -24,134 +24,134 @@ VB
 ~~~ vb
 Imports LeoCorpLibrary
 ~~~
-## Fonctions
-Il existe de plusieurs fonctions dans la partie "Environnement" de LeoCorpLibrary. Ces fonctions permettent d'obtenir des informations sur l'envrionnement de l'utilisateur, comme par exemple l'espace de stockage disponible sur un lecteur.
+## Functions
+There is a lot of methods in the "Environnement" part of LeoCorpLibrary. These methods allows you, for instance, to get information about the user's environnement, such as the space available on the hard drive, and more.
 ## Env
 ### a. GetFilesCount
-**Cette fonction est disponible dans les versions 1.6 et +.**
+**This function is available in version 1.6 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetFilesCount()` vous permet d'obtenir le nombre de fichiers présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
+The ``GetFilesCount()`` method allows you to get the number of files in a specified directory. Returns a ``int`` value.
 
-**Variante 1**
+**Variation 1**
 ~~~ cs
 Env.GetFilesCount(string directory) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | directory | Répertoire où compter le nombre de fichiers |
+| string | directory | Directory where you want to get the number of files |
 
-**Variante 2**
+**Variation 2**
 ~~~ cs
 Env.GetFilesCount(string directory, bool includeSubDirectories) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | directory | Répertoire où compter le nombre de fichiers |
-| bool | includeSubDirectories | Compter aussi les fichiers se situant dans les sous répertoires |
+| string | directory | Directory where you want to get the number of files |
+| bool | includeSubDirectories | Count files that are located in the subdirectories |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
-// Sans les sous-répertoires
+// Without subdirectories
 int fileNumber = Env.GetFilesCount(@"C:\Users");
 
-// Avec les sous-répertoires
+// With subdirectories
 int fileNumberWithSubDirectories = Env.GetFilesCount(@"C:\Users", true);
 ~~~
 VB
 ~~~ vb
-' Sans les sous-répertoires
+' Without subdirectories
 Dim fileNumber As Integer = Env.GetFilesCount("C:/Users")
 
-' Avec les sous-répertoires
+' With subdirectories
 Dim fileNumberWithSubDirectories As Integer = Env.GetFilesCount("C:/Users", True)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### b. GetDirectoriesCount
-**Cette fonction est disponible dans les versions 1.6 et +.**
+**This function is available in version 1.6 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetDirectoriesCount()` vous permet d'obtenir le nombre de répertoires présents dans un répertoire spécifié. Elle retourne une valeur `int` et possède deux variantes :
+The ``GetDirectoryCount`` method allow you to get the number of directoires in a specified directory. Returns a ``int`` value. It has two variation
 
-**Variante 1**
+**Variation 1**
 ~~~ cs
 Env.GetDirectoriesCount(string directory) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | directory | Répertoire où compter le nombre de répertoires |
+| string | directory | Directory where you want to get the number of directories |
 
-**Variante 2**
+**Variation 2**
 ~~~ cs
 Env.GetDirectoriesCount(string directory, bool includeSubDirectories) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | directory | Répertoire où compter le nombre de répertoires |
-| bool | includeSubDirectories | Compter aussi les répertoires se situant dans les sous répertoires |
+| string | directory | Directory where you want to get the number of directories |
+| bool | includeSubDirectories | Also include directories in subdirectories |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
-// Sans les sous-répertoires
+// Without subdirectories
 int directoryNumber = Env.GetDirectoriesCount(@"C:\Users");
 
-// Avec les sous-répertoires
+// With subdirectories
 int directoryNumberWithSubDirectories = Env.GetDirectoriesCount(@"C:\Users", true);
 ~~~
 VB
 ~~~ vb
-' Sans les sous-répertoires
+' Without subdirectories
 Dim directoryNumber As Integer = Env.GetDirectoriesCount("C:/Users")
 
-' Avec les sous-répertoires
+' With subdirectories
 Dim directoryNumberWithSubDirectories As Integer = Env.GetDirectoriesCount("C:/Users", True)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### c. GetTotalDriveSpace
-**Cette fonction est disponible dans les versions 1.6 et +.**
+**This function is available in version 1.6 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetTotalDriveSpace()` vous permet d'obtenir l'espace total d'un lecteur/disque dur. Elle retourne une valeur `double`.
+The ``GetTotalDriveSpace`` method allow you to get the total space of a specified volume. Returns a ``double`` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetTotalDriveSpace()
 ~~~
-Elle possède deux arguments :
-| Valeur | Paramètre | Description | Exemple |
+It has two arguments:
+| Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
-| string | drive | Répertoire du lecteur | C:\ |
-| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
+| string | drive | Directory of the volume | C:\ |
+| UnitType | unitType | Type of unit to return | UnitType.Gigabyte
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
@@ -161,32 +161,32 @@ VB
 ~~~ vb
 Dim totalSpace As Double = Env.GetTotalDriveSpace("C:/", UnitType.Gigabyte)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### d. GetDriveAvailableFreeSpace
-**Cette fonction est disponible dans les versions 1.6 et +.**
+**This function is available in version 1.6 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetDriveAvailableFreeSpace()` vous permet d'obtenir l'espace disponible sur un lecteur/disque dur. Elle retourne une valeur `double`.
+The `GetDriveAvailableFreeSpace()` method allows you to get the available space of specified volume. Returns a `double` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetDriveAvailableFreeSpace()
 ~~~
-Elle possède deux arguments :
-| Valeur | Paramètre | Description | Exemple |
+It has two arguments:
+| Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
-| string | drive | Répertoire du lecteur | C:\ |
-| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
+| string | drive | Directory of the volume | C:\ |
+| UnitType | unitType | Type of unit to return (MB, GB) | UnitType.Gigabyte|
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
@@ -196,32 +196,32 @@ VB
 ~~~ vb
 Dim freeSpace As Double = Env.GetDriveAvailableFreeSpace("C:/", UnitType.Gigabyte)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### e. GetOccupiedDriveSpace
-**Cette fonction est disponible dans les versions 1.6 et +.**
+**This function is available in version 1.6 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetOccupiedDriveSpace()` vous permet d'obtenir l'espace occupé sur un lecteur/disque dur. Elle retourne une valeur `double`.
+The `GetOccupiedDriveSpace()` allows you to get the occupied drive space of specified volume. Returns a `double` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetOccupiedDriveSpace()
 ~~~
-Elle possède deux arguments :
-| Valeur | Paramètre | Description | Exemple |
+It has two arguments:
+| Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
-| string | drive | Répertoire du lecteur | C:\ |
-| UnitType | unitType | Type d'unite à retourner (MB, GB) | UnitType.Gigabyte|
+| string | drive | Directory of the volume | C:\ |
+| UnitType | unitType | Type of unit to return (MB, GB) | UnitType.Gigabyte |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
@@ -231,33 +231,29 @@ VB
 ~~~ vb
 Dim occupiedSpace As Double = GetOccupiedDriveSpace("C:/", UnitType.Gigabyte)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### f. GetWindowsVersion
-**Cette fonction est disponible dans les versions 1.9 et +.**
+**This function is available in version 1.9 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `GetWindowsVersion()` vous permet d'obtenir la version de Windows que vous exécutez. Elle retourne une valeur `WindowsVersion`.
+The `GetWindowsVersion()` enables you to get the Windows version that the user is running. Returns a `WindowsVersion` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetWindowsVersion()
 ~~~
-**Attention : Pour que cette méthode puisse fonctionner correctement, vous devez impérativement avoir un fichier app.manifest présent dans votre projet, avec :**
+**Attention: This method works only if you specify in the Application Manifest, in the compatibilty section, that Windows 8, 8.1 and 10 are compatible with the software. Else, it will return ``Windows8``.**
 ~~~ xml
 <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
     <application>
-      <!-- Liste des versions de Windows pour lesquelles cette application a été testée,
-           et sur lesquelles elle doit fonctionner. Décommentez éléments appropriés,
-           et Windows va automatiquement sélectionner l'environnement le plus compatible. -->
-
       <!-- Windows Vista -->
       <!--<supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}" />-->
 
@@ -276,17 +272,15 @@ LeoCorpLibrary.Env.GetWindowsVersion()
     </application>
   </compatibility>
 ~~~
-> Ce fichier est un exemple. Vous pouvez créer ce fichier en faisant un clic droit sur le projet, puis "Ajouter", "Nouvel élément", puis "Fichier manifeste" et enfin "Ajouter".
+> This file is an example. You can create this file by right-clicking on the project, then "Add", "New element", then "Application manifest" and "Add".
 
-Si vous ne mettez pas ces informations, et que vous exécutez Windows 10, ou Windows 8.1, la fonction va retourner `WindowsVersion.Windows8`.
-
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
 WindowsVersion winver = Env.GetWindowsVersion(); // Obtenir la version
 /*
-Peut retourner :
+Can return:
 WindowsVersion.Windows7
 WindowsVersion.Windows8
 WindowsVersion.Windows81
@@ -296,97 +290,97 @@ WindowsVersion.Windows10
 VB
 ~~~ vb
 Dim winver As WindowsVersion = Env.GetWindowsVersion() ' Obtenir la version
-' Peut retourner :
+' Can return:
 ' WindowsVersion.Windows7
 ' WindowsVersion.Windows8
 ' WindowsVersion.Windows81
 ' WindowsVersion.Windows10
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### g. ExecuteAsAdmin
-**Cette fonction est disponible dans les versions 1.9 et +.**
+**This function is available in version 1.9 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `ExecuteAsAdmin()` permet d'exécuter un programme en mode administrateur sous Windows.
+The `ExecuteAsAdmin()` allows you to execute a program in admin mode on Windows.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.ExecuteAsAdmin()
 ~~~
-Cette fonction possède deux variantes :
+This method has two variation:
 
-**Variante 1**
+**Variation 1**
 ~~~ cs
 Env.ExecuteAsAdmin(Process process) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| Process | process | Processus avec `StartInfo.FileName` indiqué |
+| Process | process | Process with `StartInfo.FileName` indicated |
 
-**Variante 2**
+**Variation 2**
 ~~~ cs
 Env.ExecuteAsAdmin(string filename) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | filename | Emplacement où lancer le programme en mode administrateur |
+| string | filename | The location of the sofware to launch in admin mode |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
-// Variante 1
+// Variation 1
 Process process = new Process();
 process.StartInfo.FileName = @"C:\Windows\System32\cmd.exe";
 Env.ExecuteAsAdmin(process);
 
-// Variante 2
+// Variation 2
 Env.ExecuteAsAdmin(@"C:\Windows\System32\cmd.exe");
 ~~~
 VB
 ~~~ vb
-' Variante 1
+' Variation 1
 Dim process As Process = New Process()
 process.StartInfo.FileName = "C:/Windows/System32/cmd.exe"
 Env.ExecuteAsAdmin(process)
 
-' Variante 2
+' Variation 2
 Env.ExecuteAsAdmin("C:/Windows/System32/cmd.exe")
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### h. CountFileCharacters
-**Cette fonction est disponible dans les versions 2.1 et +.**
+**This function is available in version 2.1 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `CountFileCharacters()` permet de compter le nombre de caractères présents dans un fichier spécifique. Elle retourne une valeur de type ``int``.
+The `CountFileCharacters()` method enables you to get the number of characters in a specified file. It returns a `int` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.CountFileCharacters()
 ~~~
 
-Elle possède deux arguments :
-| Valeur | Paramètre | Description |
+It has two arguments:
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | fileName | Emplacement du fichier où compter le nombre de caractères |
+| string | fileName | The file's location where you wanna count characters |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
@@ -398,32 +392,32 @@ VB
 Dim filePath As String = "C:\\File.txt"
 Dim characters As Integer = Env.CountFileCharacyers(filePath)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### i. CountFileCharactersAsync
-**Cette fonction est disponible dans les versions 2.1 et +.**
+**This function is available in version 2.1 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-La fonction `CountFileCharactersAsync()` permet de compter le nombre de caractères présents dans un fichier spécifique, de manière asynchrone. Elle retourne une valeur de type `Task<int>`.
+The `CountFileCharactersAsync()` method enables you to count the number of characters in a file, asynchronously. It returns a `Task<int>` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.CountFileCharactersAsync()
 ~~~
 
-Elle possède un argument :
-| Valeur | Paramètre | Description |
+It has one argument:
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| string | fileName | Emplacement du fichier où compter le nombre de caractères |
+| string | fileName | The file's location where you wanna count characters |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
@@ -440,58 +434,58 @@ Private Async Sub CountCharacters()
     Dim count As Integer = Await Env.CountFileCharactersAsync(filePath)
 End Sub
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
 ### j. GetUnixTime
-**Cette fonction est disponible dans les versions 2.1 et +.**
+**This function is available in version 2.1 and higher.**
 
 <details>
-<summary>Compatibilité</summary>
+<summary>Compatibility</summary>
 
-| Framework | Compatibilité |
+| Framework | Compatibility |
 | :-----------: | :--------------: |
 | .NET Framework 4.7.2 | ✔ Compatible |
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-Cette fonction vous permet d'obtenir l'UnixTime actuel ou l'UnixTime d'une spécifique. Elle retourne une valeur de type `int`.
+This method allows you to get the curent UnixTime or the UnixTime of a specific date/time. Returns a `int` value.
 
-Elle se situe dans :
+It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetUnixTime()
 ~~~
 
 Elle possède deux variantes :
 
-**Variante 1**
+**Variation 1**
 
-Cette première variante ne possède pas d'arguments, et retourne l'UnixTime actuel.
+The variation does not accept any arguments.
 
-**Variante 2**
+**Variation 2**
 
-Cette variante possède un argument :
+This variation has an argument:
 
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| DateTime | date | Date où il faut obtenir l'Unix Time |
+| DateTime | date | The specific date to get the UnixTime of |
 
-Voici un exemple d'utilisation :
+Here's an example of usage:
 
 C#
 ~~~ cs
-// Variante 1
+// Variation 1
 int curentUnixTime = Env.GetUnixTime();
 
-// Variante 2
+// Variation 2
 DateTime dateTime = new DateTime(1970, 1, 1);
 int unixTime = Env.GetUnixTime(dateTime);
 ~~~
 VB
 ~~~ vb
-' Variante 1
+' Variation 1
 Dim curentUnixTime As Integer = Env.GetUnixTime()
 
-' Variante 2
+' Variation 2
 Dim dateTime As DateTime = New DateTime(1970, 1, 1)
 Dim unixTime As Integer = Env.GetUnixTime(dateTime)
 ~~~
-[Retour en haut](#table-des-matières)
+[Go to top](#table-of-content)
