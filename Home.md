@@ -1,8 +1,6 @@
 ## Welcome
 Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of LeoCorpLibrary.
 
-**⚠ This wiki is being translated, which means that some pages are still in french ⚠**
-
 ## Version 1.4
 **Warning: Starting with version 1.4, LeoCorpLibrary has been redesigned and reorganized, which means that you might need to rewrite your code. [Learn more](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Changes-related-to-version-1.4)**
 
@@ -15,7 +13,7 @@ Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of Leo
 * [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
 * [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
 * [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
-* [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Fonctions-math%C3%A9matiques)
+* [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
 * [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
 * [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)

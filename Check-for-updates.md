@@ -176,7 +176,7 @@ Here's this method's arguments:
 
 > Note: You need to place the namespace `LeoCorpLibrary` before the `Update` class because of a conflict with `Control.Update`.
 
-Example :
+Example:
 
 C#
 ~~~ cs

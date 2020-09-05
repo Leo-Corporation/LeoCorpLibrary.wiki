@@ -1,0 +1,665 @@
+## Table of content
+- [Introduction](#introduction)
+- [Functions](#fonctions)
+- [Maths](#maths)
+  - [a. Sum](#a-sum)
+  - [b. GetBiggestNumber](#b-getbiggestnumber)
+  - [c. GetLowestNumber](#c-getlowestnumber)
+<details>
+<summary>Geometry functions</summary>
+
+- [Circle](#circle)
+  - [a. GetArea](#a-getarea)
+  - [b. GetPerimeter](#b-getperimeter)
+- [Cube](#cube)
+  - [a. GetVolume](#a-getvolume)
+  - [b. GetEdge](#b-getedge)
+- [Cylinder](#cylinder)
+  - [a. GetVolume](#a-getvolume-1)
+  - [b. GetHeight](#b-getheight)
+  - [c. GetBaseArea](#c-getbasearea)
+- [Pyramid](#pyramid)
+  - [a. GetVolume](#a-getvolume-2)
+  - [b. GetHeight](#b-getheight-1)
+  - [c. GetLengthBase](#c-getlenghtbase)
+  - [d. GetWidthBase](#d-getwidthbase)
+- [Triangle](#triangle)
+  - [a. GetArea](#a-getarea-1)
+  - [b. GetPerimeter](#b-getperimeter-1)
+  - [c. IsBuildable](#c-isbuildable)
+</details>
+
+****
+## Introduction
+To uses these functios and features, do not forget to put this line of code on top of your code file:
+
+C#
+~~~ cs
+using LeoCorpLibrary;
+~~~
+VB
+~~~ vb
+Imports LeoCorpLibrary
+~~~
+## Functions
+There is multiple functions avialables in this part of LeoCorpLibrary.
+## Maths
+### a. Sum
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `Sum()` method enables you to do a sum of ``double`` numbers.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Sum()
+~~~
+You need to specify the numbers which you wanna get the sum of, in the argument section of the method.
+
+> Note: You can specify negative numbers.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double numberSum = Maths.Sum(0, 2, 5, 6, 4);
+~~~
+VB
+~~~ vb
+Dim numberSum As Double = Maths.Sum(0, 2, 5, 6, 4)
+~~~
+[Go to top](#table-of-content)
+### b. GetBiggestNumber
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetBiggestNumber()` allows you to get the biggest number among `double` numbers that are specified. Returns a ``double``value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.GetBiggestNumber()
+~~~
+
+> Note: You can use negative numbers
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double biggestNumber = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1);
+~~~
+VB
+~~~ vb
+Dim biggestNumber As Double = Maths.GetBiggestNumber(0, 2, 3, 4, 5, 9, 8, 1)
+~~~
+[Go to top](#table-of-content)
+### c. GetLowestNumber
+**This function is available in version 1.3.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetLowestNumber()` method allows you to get the lowest number among `double` numbers that are specified. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.GetLowestNumber()
+~~~
+> Note: You can use negative numbers.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double lowestNumber = Maths.GetLowestNumber(0, 2, -1, 2.32);
+~~~
+VB
+~~~ vb
+Dim lowestNumber As Double = Maths.GetLowestNumber(0, 2, -1, 2.32)
+~~~
+[Go to top](#table-of-content)
+## Circle
+### a. GetArea
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetArea()` method allows you to get the area of circle. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Circle.GetArea()
+~~~
+This method has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Circle's radius | 15.12 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double circleArea = Maths.Circle.GetCircleArea(12.458);
+~~~
+VB
+~~~ vb
+Dim circleArea As Double = Maths.Circle.GetCircleArea(12.458)
+~~~
+[Go to top](#table-of-content)
+### b. GetPerimeter
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetPerimeter()` allows you to get the perimeter of a circle. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Circle.GetPerimeter()
+~~~
+This method has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Circle's radius | 14.1 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double circlePerimeter = Maths.Circle.GetPerimeter(11.2);
+~~~
+VB
+~~~ vb
+Dim circlePerimeter As Double = Maths.Circle.GetPerimeter(11.2)
+~~~
+[Go to top](#table-of-content)
+## Triangle
+### a. GetArea
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetArea()` method allows you to get the area of a triangle. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Triangle.GetArea()
+~~~
+Cette fonction possède deux arguments :
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | height | Triangle's height | 5.48 |
+| double | width | Triangle's width/base | 4.12 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double triangleArea = Maths.Triangle.GetArea(5.48, 4.12);
+~~~
+VB
+~~~ vb
+Dim triangleArea As Double = Maths.Triangle.GetArea(5.48, 4.12)
+~~~
+[Go to top](#table-of-content)
+### b. GetPerimeter
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetPerimeter()` method allows you to get the perimeter of a triangle. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Triangle.GetPerimeter()
+~~~
+This method has three arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side1 | Triangle's side | 5.48 |
+| double | side2 | Triangle's side | 4.12 |
+| double | side3 | Triangle's side | 6 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double trianglePerimeter = Maths.Triangle.GetPerimeter(5.48, 4.12, 6);
+~~~
+VB
+~~~ vb
+Dim trianglePerimeter As Double = Maths.Triangle.GetPerimeter(5.48, 4.12, 6)
+~~~
+[Go to top](#table-of-content)
+### c. IsBuildable
+**This function is available in version 1.3 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `IsBuildable()` method allows you to know if the specified dimensions can build a triangle. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Triangle.IsBuildable()
+~~~
+This method has three arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side1 | Triangle's side | 4.5 |
+| double | side2 | Triangle's side | 9.1 |
+| double | side3 | Triangle's side | 12.45 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+bool isBuildable = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45);
+~~~
+VB
+~~~ vb
+Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
+~~~
+[Go to top](#table-of-content)
+## Cube
+### a. GetVolume
+**This function is available in version 1.8 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetVolume()` method allows you to get the volume of a cube.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Cube.GetVolume()
+~~~
+
+This method has two variation:
+
+**Variante 1**
+~~~ cs
+GetVolume(double side, double height) {...}
+~~~
+Here's the arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Cube's side | 7.1 |
+| double | height | Cube's height | 3.8 |
+
+**Variante 2**
+~~~ cs
+GetVolume(double side) {...}
+~~~
+Here's the arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Cube's side | 8 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+// In the case of a rectangular prism
+double volume = Maths.Cube.GetVolume(12, 14);
+
+// In the case of a cube
+double volumeCube = Maths.Cube.GetVolume(12);
+~~~
+VB
+~~~ vb
+' In the case of a rectangular prism
+Dim volume As Double = Maths.Cube.GetVolume(12, 14)
+
+' In the case of a cube
+Dim volumeCube As Double = Maths.Cube.GetVolume(12)
+~~~
+[Go to top](#table-of-content)
+### b. GetEdge
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetEdge()` method enables you to get the edge of a cube. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Cube.GetEdge()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | area | Area of the cube | 41.5 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double areaBase = Maths.Cube.GetEdge(31);
+~~~
+VB
+~~~ vb
+Dim areaBase As Double = Maths.Cube.GetEdge(31)
+~~~
+[Go to top](#table-of-content)
+## Cylinder
+### a. GetVolume
+**This function is available in version 1.8 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetVolume()` method enables you to get the volume of a cylinder. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetVolume()
+~~~
+It has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Cylinder's radius | 4.5 |
+| double | height | Cylinder's height | 7 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+// Get the volume of a cylinder
+double volume = Maths.Cylinder.GetVolume(13, 5);
+~~~
+VB
+~~~ vb
+' Get the volume of a cylinder
+Dim volume As Double = Maths.Cylinder.GetVolume(13, 5)
+~~~
+[Go to top](#table-of-content)
+### b. GetHeight
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetHeight()` method enables you to get the height of a cylinder. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetHeight()
+~~~
+It has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Cylinder's radius | 4.5 |
+| double | area | Cylinder's area | 21 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double height = Maths.Cylinder.GetHeight(5, 21);
+~~~
+VB
+~~~ vb
+Dim height As Double = Maths.Cylinder.GetHeight(5, 21)
+~~~
+[Go to top](#table-of-content)
+### c. GetBaseArea
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetBaseArea()` method allows you to get the area of the base of a cylinder. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Cylinder.GetBaseArea()
+~~~
+It has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Cylinder's radius | 12 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double baseArea = Maths.Cylinder.GetBaseArea(10);
+~~~
+VB
+~~~ vb
+Dim baseArea As Double = Maths.Cylinder.GetBaseArea(10)
+~~~
+[Go to top](#table-of-content)
+## Pyramid
+### a. GetVolume
+**This function is available in version 1.8 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetVolume()` method allows you to get the volume of a pyramid. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetVolume()
+~~~
+Elle possède trois arguments :
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | lenght | Lenght of the pyramid | 4.5 |
+| double | width | Width of the pyramid | 7 |
+| double | height | Height of the pyramid | 8.9 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+// Get the volume of a pyramid
+double volume = Maths.Pyramid.GetVolume(13, 5, 15);
+~~~
+VB
+~~~ vb
+' Get the volume of a pyramid
+Dim volume As Double = Maths.Pyramid.GetVolume(13, 5, 15)
+~~~
+[Go to top](#table-of-content)
+### b. GetHeight
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetHeight()` method allows you to get the height of a pyramid. Returns a ``double`` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetHeight()
+~~~
+Elle possède trois arguments :
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | lenght | Lenght of the pyramid | 4.5 |
+| double | width | Width of the pyramid | 7 |
+| double | volume | Volume de la pyramide | 8.9 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double height = Maths.Pyramid.GetHeight(10, 10, 100).
+~~~
+VB
+~~~ vb
+Dim height As Double = Maths.Pyramid.GetHeight(10, 10, 100)
+~~~
+[Go to top](#table-of-content)
+### c. GetLenghtBase
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetLenghtBase()` allows you to get the lenght of the base of a pyramid. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetLenghtBase()
+~~~
+It has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | areaBase | Base's area | 9.9 |
+| double | width | Width | 12 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double lenghtBase = Maths.Pyramid.GetLenghtBase(100, 10);
+~~~
+VB
+~~~ vb
+Dim lenghtBase As Double = Maths.Pyramid.GetLenghtBase(100, 10)
+~~~
+[Go to top](#table-of-content)
+### d. GetWidthBase
+**This function is available in version 1.8.1 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `GetWidthBase()` allows you to get the width of the base of a pyramid. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Pyramid.GetWidthBase()
+~~~
+It has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | areaBase | Base's area | 6.1 |
+| double | lenght | Lenght | 15 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double widthBase = Maths.Pyramid.GetWidthBase(100, 10);
+~~~
+VB
+~~~ vb
+Dim widthBase As Double = Maths.Pyramid.GetWidthBase(100, 10)
+~~~
+[Go to top](#table-of-content)
