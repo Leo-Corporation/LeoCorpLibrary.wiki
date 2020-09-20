@@ -3,6 +3,8 @@
 - [ColorsConverter](#colorconverter)
   - [RGBInvalidValueException](#rgbinvalidvalueexception)
   - [HEXInvalidValueException](#hexinvalidvalueexception)
+- [GuidGenerator](#guidgenerator)
+  - [InvalidGuidLenghtException](#invalidguidlenghtexception)
 ****
 ## Introduction
 This page explain a bit more about LeoCorpLibrary's custom exceptions.
@@ -75,5 +77,36 @@ throw new HEXInvalidValueException("Message here");
 VB
 ~~~ vb
 Throw New HEXInvalidValueException("Message here")
+~~~
+[Go to top](#table-of-content)
+
+## GuidGenerator
+### InvalidGuidLenghtException
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+This exception is thrown when the specified lenght for a Guid is invalid. A valid Guid lenght is an integer between **1** and **32**. The default lenght is **32**.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Exceptions.InvalidGuidLenghtException
+~~~
+
+Here's an example of usage:
+
+C#
+~~~ cs
+throw new InvalidGuidLenghtException("Message here");
+~~~
+VB
+~~~ vb
+Throw New InvalidGuidLenghtException("Message here")
 ~~~
 [Go to top](#table-of-content)

@@ -12,6 +12,7 @@
   - [h. CountFileCharacters](#h-countfilecharacters)
   - [i. CountFileCharactersAsync](#i-countfilecharactersasync)
   - [j. GetUnixTime](#j-getunixtime)
+  - [k. GetAppDataPath](#k-getappdatapath)
 ****
 ## Introduction
 To use these methods and features, do not forget to put this line of code on top of your code file:
@@ -454,7 +455,7 @@ It's in:
 LeoCorpLibrary.Env.GetUnixTime()
 ~~~
 
-Elle possède deux variantes :
+It has two variation:
 
 **Variation 1**
 
@@ -487,5 +488,37 @@ Dim curentUnixTime As Integer = Env.GetUnixTime()
 ' Variation 2
 Dim dateTime As DateTime = New DateTime(1970, 1, 1)
 Dim unixTime As Integer = Env.GetUnixTime(dateTime)
+~~~
+[Go to top](#table-of-content)
+### k. GetAppDataPath
+**This function is available in version 2.2 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+This method allows you to get the user's `%APPDATA%` path. Returns a `string` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.GetAppDataPath()
+~~~
+
+It has no arguments.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string appDataPath = Env.GetAppDataPath();
+~~~
+VB
+~~~ vb
+dim appDataPath As String = Env.GetAppDataPath()
 ~~~
 [Go to top](#table-of-content)

@@ -14,7 +14,7 @@ VB
 Imports LeoCorpLibrary
 ~~~
 ## Function
-**Cette fonction est disponible dans les versions 1.4 et +.**
+**This methods is available in version 1.4 and higher.**
 
 <details>
 <summary>Compatibility</summary>
@@ -25,7 +25,7 @@ Imports LeoCorpLibrary
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-TO generate a password, you need to call the ``Generate()`` (string) method, in:
+To generate a password, you need to call the ``Generate()`` (string) method, in:
 ``` cs
 LeoCorpLibrary.Password.Generate()
 ```
