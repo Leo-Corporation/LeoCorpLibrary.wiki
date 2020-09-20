@@ -3,6 +3,8 @@
 - [Functions](#functions)
   * [a. IsAvailable](#a-isavailable)
   * [b. Check](#b-check)
+    * [1. Check](#1-check)
+    * [2. CheckWPF](#2-checkwpf)
   * [c. GetLastVersion](#c-getlastversion)
   * [d. Install](#d-install)
   * [e. GetLastVersionAsync](#e-getlastversionasync)
@@ -71,6 +73,7 @@ End If
 ~~~
 [Go to top](#table-of-content)
 ### b. Check
+#### 1. Check
 **This function is available in version 1.1 and higher.**
 
 <details>
@@ -82,7 +85,7 @@ End If
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-The `Check()` method allows you to check updates for your software. If updates are available, a specified form will show. Same thing if no updates are avaialable.
+The `Check()` method allows you to check updates for your software. If updates are available, a specified form will show. Same thing if no updates are available.
 ~~~ cs
 LeoCorpLibrary.Update.Check()
 ~~~
@@ -95,6 +98,49 @@ Here's this method's arguments
 | string | lastVersion | Last version of the software | "1.1.0.0" |
 | Form | availableUpdateForm | Form to show when updates are available | Form1 |
 | Form | noUpdateForm | From to show when no updates are available | Form2 |
+
+Here's an example that uses the [GetLastVersion](#c-getlastversion) method:
+
+C#
+~~~ cs
+string lastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt");
+LeoCorpLibrary.Update.Check("1.0.0.0", lastVersion, new MAJ_AV(), new MAJ_UN());
+// A window will open depending on the result
+~~~
+VB
+~~~ vb
+Dim LastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxusercontent.com/s/j3fn78x3lcmowpr/Version.txt")
+LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
+' A window will open depending on the result
+~~~
+
+[Go to top](#table-of-content)
+
+#### 2. CheckWPF
+**This function is available in version 2.2 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `CheckWPF()` method allows you to check updates for your software. If updates are available, a specified window will show. Same thing if no updates are available.
+~~~ cs
+LeoCorpLibrary.Update.CheckWPF()
+~~~
+> Note: You need to place the namespace `LeoCorpLibrary` before the `Update` class because of a conflict with `Control.Update`.
+
+Here's this method's arguments
+| Type | Argument | Description | Example |
+| :--: | :-------: | :---------: | :-----: |
+| string | version | Curent version of the software | "1.0.0.0" |
+| string | lastVersion | Last version of the software | "1.1.0.0" |
+| Form | availableUpdateWindow | Window to show when updates are available | Form1 |
+| Form | noUpdateWindow | Window to show when no updates are available | Form2 |
 
 Here's an example that uses the [GetLastVersion](#c-getlastversion) method:
 
