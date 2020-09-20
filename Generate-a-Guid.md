@@ -2,11 +2,11 @@
 - [Introduction](#introduction)
 - [Functions](#functions)
   - [a. Generate](#a-generate)
-    - [Generate](#generate())
-    - [Generatelenght](#generate(lenght))
-    - [GeneratefromString](#generate(fromString))
-    - [GenerateguidGeneratorParameters](#Generate(guidGeneratorParameters))
-    - [GeneratefromString, guidGeneratorParameters](#Generate(fromString-guidGeneratorParameters))
+    - [Generate()](#generate)
+    - [Generate(lenght)](#generatelenght)
+    - [Generate(fromString)](#generatefromString)
+    - [Generate(guidGeneratorParameters)](#GenerateguidGeneratorParameters)
+    - [Generate(fromString, guidGeneratorParameters)](#GeneratefromString-guidGeneratorParameters)
 ****
 ## Introduction
 To generate a password using LeoCorpLibrary, you must include this line of code on top of your code file:
