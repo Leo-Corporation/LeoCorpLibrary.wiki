@@ -111,8 +111,6 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 ' A window will open depending on the result
 ~~~
 
-> Note: Since version 2.2, you can now use this method in a WPF project. Replace the `Form` by `Window`.
-
 [Go to top](#table-of-content)
 ### c. GetLastVersion
 **This function is available in version 1.1 and higher.**
