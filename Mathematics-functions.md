@@ -537,7 +537,7 @@ It's in:
 ~~~ cs
 LeoCorpLibrary.Maths.Pyramid.GetVolume()
 ~~~
-Elle possède trois arguments :
+It has three arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
 | double | lenght | Lenght of the pyramid | 4.5 |
@@ -575,7 +575,7 @@ It's in:
 ~~~ cs
 LeoCorpLibrary.Maths.Pyramid.GetHeight()
 ~~~
-Elle possède trois arguments :
+It has three arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
 | double | lenght | Lenght of the pyramid | 4.5 |

@@ -207,7 +207,7 @@ It's in:
 ~~~ cs
 LeoCorpLibrary.ColorsConverter.HEXtoHSV()
 ~~~
-Elle ne possède qu'un seul paramètre :
+It has only one argument:
 
 | Valeur | Argument | Description |
 | :----: | :-------: | :---------: |

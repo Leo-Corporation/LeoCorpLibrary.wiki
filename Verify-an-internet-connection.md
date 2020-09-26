@@ -143,8 +143,7 @@ End Sub
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-Cette fonction permet de vérifier si une connexion à Internet est disponible ne ffectuant une requête sur un site spécifique. Elle retourne une valeur de type ``bool``.
-This method verifies if an Internet connection is available by sending a request on a specified website.
+This method verifies if an Internet connection is available by sending a request on a specified website. Returns a `bool` value.
 
 It's in:
 ~~~ cs
