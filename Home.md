@@ -10,15 +10,17 @@ Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of Leo
 - [2. Start coding](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/install-LeoCorpLibrary#2-start-coding)
 
 **Functions**
-* [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
 * [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
+* [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
 * [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
-* [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
+* [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
 * [Generate a Guid](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-Guid)
 * [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
-* [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
+* [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
+* [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
-* [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
+* [User Interface](#https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/User-Interface)
+
 
 ### Miscellaneous
 * [Home](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki)
