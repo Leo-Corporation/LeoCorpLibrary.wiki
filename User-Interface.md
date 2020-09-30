@@ -3,7 +3,7 @@
 - [WinFormsHelpers](#winformshelpers)
   - [a. CenterControlOnForm](#a-centercontrolonform)
   - [b. CenterFormOnScreen](#b-centerformonscreen)
-- [ControlALignement](#controlalignement)
+- [ControlAlignement](#controlalignement)
 ****
 ## Introduction
 To use these methods and features, do not forget to put this line of code on top of your code file:
@@ -127,3 +127,6 @@ WinFormsHelpers.CenterFormOnScreen(Me) ' Center the form
 - Both
 
 This enumeration can be used in the [``CenterControlOnForm()``](#a-centercontrolonform) method.
+
+
+[Go to top](#table-of-content)

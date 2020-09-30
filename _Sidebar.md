@@ -13,7 +13,7 @@
 * [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
 * [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
-* [User Interface](#https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/User-Interface)
+* [User Interface](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/User-Interface)
 
 
 ### Miscellaneous
