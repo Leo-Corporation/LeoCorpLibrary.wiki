@@ -6,8 +6,9 @@
 **Functions**
 * [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
 * [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
-* [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
 * [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
+* [Environnement](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Environnement)
+* [Extensions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Extensions)
 * [Generate a Guid](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-Guid)
 * [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
 * [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
