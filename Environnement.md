@@ -2,17 +2,19 @@
 - [Introduction](#introduction)
 - [Functions](#functions)
 - [Env](#env)
-  - [a. GetFilesCount](#a-getfilescount)
-  - [b. GetDirectoriesCount](#b-getdirectoriescount)
-  - [c. GetTotalDriveSpace](#c-gettotaldrivespace)
-  - [d. GetDriveAvailableFreeSpace](#d-getdriveavailablefreespace)
-  - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
-  - [f. GetWindowsVersion](#f-getwindowsversion)
-  - [g. ExecuteAsAdmin](#g-executeasadmin)
-  - [h. CountFileCharacters](#h-countfilecharacters)
-  - [i. CountFileCharactersAsync](#i-countfilecharactersasync)
-  - [j. GetUnixTime](#j-getunixtime)
-  - [k. GetAppDataPath](#k-getappdatapath)
+  - [File System](#file-system)
+    - [a. GetFilesCount](#a-getfilescount)
+    - [b. GetDirectoriesCount](#b-getdirectoriescount)
+    - [c. GetTotalDriveSpace](#c-gettotaldrivespace)
+    - [d. GetDriveAvailableFreeSpace](#d-getdriveavailablefreespace)
+    - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
+    - [f. CountFileCharacters](#f-countfilecharacters)
+    - [g. CountFileCharactersAsync](#g-countfilecharactersasync)
+  - [System Environnement](#system-environnement)
+    - [a. GetWindowsVersion](#a-getwindowsversion)
+    - [b. ExecuteAsAdmin](#b-executeasadmin)
+    - [c. GetUnixTime](#c-getunixtime)
+    - [d. GetAppDataPath](#d-getappdatapath)
 ****
 ## Introduction
 To use these methods and features, do not forget to put this line of code on top of your code file:
@@ -27,7 +29,8 @@ Imports LeoCorpLibrary
 ~~~
 ## Functions
 There is a lot of methods in the "Environnement" part of LeoCorpLibrary. These methods allows you, for instance, to get information about the user's environnement, such as the space available on the hard drive, and more.
-## Env
+# Env
+## File System
 ### a. GetFilesCount
 **This function is available in version 1.6 and higher.**
 
@@ -233,7 +236,87 @@ VB
 Dim occupiedSpace As Double = GetOccupiedDriveSpace("C:/", UnitType.Gigabyte)
 ~~~
 [Go to top](#table-of-content)
-### f. GetWindowsVersion
+### f. CountFileCharacters
+**This function is available in version 2.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `CountFileCharacters()` method enables you to get the number of characters in a specified file. It returns a `int` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.CountFileCharacters()
+~~~
+
+It has two arguments:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| string | fileName | The file's location where you wanna count characters |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string filePath = @"C:\File.txt";
+int characters = Env.CountFileCharacters(filePath);
+~~~
+VB
+~~~ vb
+Dim filePath As String = "C:\\File.txt"
+Dim characters As Integer = Env.CountFileCharacyers(filePath)
+~~~
+[Go to top](#table-of-content)
+### g. CountFileCharactersAsync
+**This function is available in version 2.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `CountFileCharactersAsync()` method enables you to count the number of characters in a file, asynchronously. It returns a `Task<int>` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.CountFileCharactersAsync()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| string | fileName | The file's location where you wanna count characters |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+async void CountCharacters()
+{
+  string filePath = @"C:\File.txt";
+  int count = await Env.CountFileCharactersAsync(filePath);
+}
+~~~
+VB
+~~~ vb
+Private Async Sub CountCharacters()
+    Dim filePath As String = "C:\\File.txt"
+    Dim count As Integer = Await Env.CountFileCharactersAsync(filePath)
+End Sub
+~~~
+[Go to top](#table-of-content)
+## System Environnement
+### a. GetWindowsVersion
 **This function is available in version 1.9 and higher.**
 
 <details>
@@ -298,7 +381,7 @@ Dim winver As WindowsVersion = Env.GetWindowsVersion() ' Obtenir la version
 ' WindowsVersion.Windows10
 ~~~
 [Go to top](#table-of-content)
-### g. ExecuteAsAdmin
+### b. ExecuteAsAdmin
 **This function is available in version 1.9 and higher.**
 
 <details>
@@ -357,86 +440,8 @@ Env.ExecuteAsAdmin(process)
 Env.ExecuteAsAdmin("C:/Windows/System32/cmd.exe")
 ~~~
 [Go to top](#table-of-content)
-### h. CountFileCharacters
-**This function is available in version 2.1 and higher.**
 
-<details>
-<summary>Compatibility</summary>
-
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
-</details>
-
-The `CountFileCharacters()` method enables you to get the number of characters in a specified file. It returns a `int` value.
-
-It's in:
-~~~ cs
-LeoCorpLibrary.Env.CountFileCharacters()
-~~~
-
-It has two arguments:
-| Value | Argument | Description |
-| :----: | :-------: | :---------: |
-| string | fileName | The file's location where you wanna count characters |
-
-Here's an example of usage:
-
-C#
-~~~ cs
-string filePath = @"C:\File.txt";
-int characters = Env.CountFileCharacters(filePath);
-~~~
-VB
-~~~ vb
-Dim filePath As String = "C:\\File.txt"
-Dim characters As Integer = Env.CountFileCharacyers(filePath)
-~~~
-[Go to top](#table-of-content)
-### i. CountFileCharactersAsync
-**This function is available in version 2.1 and higher.**
-
-<details>
-<summary>Compatibility</summary>
-
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
-</details>
-
-The `CountFileCharactersAsync()` method enables you to count the number of characters in a file, asynchronously. It returns a `Task<int>` value.
-
-It's in:
-~~~ cs
-LeoCorpLibrary.Env.CountFileCharactersAsync()
-~~~
-
-It has one argument:
-| Value | Argument | Description |
-| :----: | :-------: | :---------: |
-| string | fileName | The file's location where you wanna count characters |
-
-Here's an example of usage:
-
-C#
-~~~ cs
-async void CountCharacters()
-{
-  string filePath = @"C:\File.txt";
-  int count = await Env.CountFileCharactersAsync(filePath);
-}
-~~~
-VB
-~~~ vb
-Private Async Sub CountCharacters()
-    Dim filePath As String = "C:\\File.txt"
-    Dim count As Integer = Await Env.CountFileCharactersAsync(filePath)
-End Sub
-~~~
-[Go to top](#table-of-content)
-### j. GetUnixTime
+### c. GetUnixTime
 **This function is available in version 2.1 and higher.**
 
 <details>
@@ -490,7 +495,7 @@ Dim dateTime As DateTime = New DateTime(1970, 1, 1)
 Dim unixTime As Integer = Env.GetUnixTime(dateTime)
 ~~~
 [Go to top](#table-of-content)
-### k. GetAppDataPath
+### d. GetAppDataPath
 **This function is available in version 2.2 and higher.**
 
 <details>
