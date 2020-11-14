@@ -105,3 +105,7 @@ Dim decrypted As String = LeoCorpLibrary.Crypt.Decrypt(encrypted, "ABC123")
 
 ## Extensions
 The `Encrypt()` and `Decrypt()` method are also available as extensions of the `string` type. They can be used when you import the `LeoCorpLibrary.Extensions` namespace.
+
+[Click here](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Extensions) to go to the Extensions page.
+
+[Go to top](#table-of-content)
