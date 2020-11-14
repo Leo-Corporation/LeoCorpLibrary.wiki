@@ -334,7 +334,7 @@ It's in:
 ~~~ cs
 LeoCorpLibrary.Env.GetWindowsVersion()
 ~~~
-**Attention: This method works only if you specify in the Application Manifest, in the compatibilty section, that Windows 8, 8.1 and 10 are compatible with the software. Else, it will return ``Windows8``.**
+**Warning: This method works only if you specify in the Application Manifest, in the compatibilty section, that Windows 8, 8.1 and 10 are compatible with the software. Else, it will return ``Windows8``.**
 ~~~ xml
 <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
     <application>

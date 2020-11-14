@@ -106,7 +106,7 @@ It returns a `Task<string>` value. This method has two variations.
 </details>
 
 This method has a few parameters:
-| Type | Paramètre | Description | Exemple |
+| Type | Parameter | Description | Example |
 | :--: | :-------: | :---------: | :-----: |
 | int | lenght | Lenght of the password | 10
 | string | chars | Characters that are used to generate the password | "a,b,c,d"
@@ -136,7 +136,7 @@ Console.WriteLine(Await Password.GenerateAsync(10, "a,b,c,d", ","))
 </details>
 
 This method has a few parameters:
-| Type | Paramètre | Description | Exemple |
+| Type | Parameter | Description | Example |
 | :--: | :-------: | :---------: | :-----: |
 | int | lenght | Lenght of the password | 10
 | PasswordPresets | passwordPresets | The preset used for the password generation | PasswordPresets.Simple

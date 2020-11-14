@@ -2,6 +2,8 @@
 - [Introduction](#introduction)
 - [String Extensions](#string-extensions)
   - [a. CountWords](#a-countwords)
+  - [b. Encrypt](#b-encrypt)
+  - [c. Decrypt](#c-decrypt)
 - [Int Extensions](#int-extensions)
   - [a. IsEven](#a-iseven)
   - [b. ToDouble](#b-todouble)
@@ -75,6 +77,80 @@ Dim numberOfWords As Integer = "Hello, this is a test sentence!".CountWords()
 ' Variation 2
 Dim wordSeparator As String() = {" ", ",", ":", "!", "?", ";", "."}
 Dim numberOfWords As Integer = "Hello, this is a test sentence!".CountWords(wordSeparator)
+~~~
+[Go to top](#table-of-content)
+### b. Encrypt
+**This function is available in version 2.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `Encrypt()` method allows you to encrypt a `string`. It returns a `string` value.
+
+This method has a few arguments:
+| Type | Argument | Description | 
+| :--: | :-------: | :---------: |
+| string | source | The string to encrypt |
+| string | key | The key that will be used to encrypt and decrypt the string |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string s = "Hello!";
+string encrypted = LeoCorpLibrary.Crypt.Encrypt(s, "ABC123");
+
+// Output: jqPW4uxt8hk=
+~~~
+VB
+~~~ vb
+Dim s As String = "Hello!"
+Dim encrypted As String = LeoCorpLibrary.Crypt.Encrypt(s, "ABC123")
+
+' Output: jqPW4uxt8hk=
+~~~
+[Go to top](#table-of-content)
+### c. Decrypt
+**This function is available in version 2.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `Decrypt()` method allows you to decrypt an encrypted string. It returns a `string` value.
+
+This method has a few arguments:
+| Type | Argument | Description | 
+| :--: | :-------: | :---------: |
+| string | encrypt | The encrypted string |
+| string | key | The key that will be used to encrypt and decrypt the string |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string encrypted = "jqPW4uxt8hk=";
+string decrypted = LeoCorpLibrary.Crypt.Decrypt(encrypted, "ABC123");
+
+// Output: Hello!
+~~~
+VB
+~~~ vb
+Dim encrypted As String = "jqPW4uxt8hk="
+Dim decrypted As String = LeoCorpLibrary.Crypt.Decrypt(encrypted, "ABC123")
+
+' Output: Hello!
 ~~~
 [Go to top](#table-of-content)
 ## Int Extensions
