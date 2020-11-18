@@ -10,11 +10,11 @@ To use these methods and features, do not forget to put this line of code on top
 
 C#
 ~~~ cs
-using LeoCorpLibrary;
+using LeoCorpLibrary.UI;
 ~~~
 VB
 ~~~ vb
-Imports LeoCorpLibrary
+Imports LeoCorpLibrary.UI
 ~~~
 ## WinFormsHelpers
 ### a. CenterControlOnForm
