@@ -3,7 +3,9 @@
   - [a. Required configuration](#a-required-configuration)
   - [b. How it works](#b-how-it-works)
 - [Functions](#functions)
-  - [a. ListViewContent](#a-listviewcontent)
+  - [a. ListViewContentCustom](#a-listviewcontentcustom)
+  - [b. ListViewContentXML](#b-listviewcontentxml)
+  - [c. ListViewContentJSON](#c-listviewcontentjson)
 ****
 ## Introduction
 ### a. Required configuration
@@ -30,7 +32,7 @@ Test1(*C*)Test2(*C*)Test3(*E*)Test4(*C*)Test5(*C*)Test6(*E*)Test7(*C*)Test7(*C*)
 ~~~
 > Note: You can save the file in any formats, even custom ones: The system desn't care.
 ## Functions
-### a. ListViewContent
+### a. ListViewContentCustom
 **This function is available in version 1.7 and higher.**
 
 <details>
@@ -42,8 +44,8 @@ Test1(*C*)Test2(*C*)Test3(*E*)Test4(*C*)Test5(*C*)Test6(*E*)Test7(*C*)Test7(*C*)
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-The `ListViewContent()` method enables you to load the content of a ListView from a file.
-We recommand that you se these following parameters for your ListView:
+The `ListViewContentCustom()` method enables you to save the content of a ListView.
+We recommand that you use these following parameters for your ListView:
 
 - ``Details`` vue mode
 - ``FullRowSelect`` = true
@@ -52,18 +54,18 @@ There is two variations of the method:
 
 **Variation 1**
 ~~~ cs
-Save.ListViewContent(ListView listview, string filePath) {...}
+Save.ListViewContentCustom(ListView listview, string filePath) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
 | ListView | listView | ListView where it's content needs to be saved |
 | string | filePath | File location where to save the ListView's content |
 
 **Variation 2**
 ~~~ cs
-Save.ListViewContent(ListView listView, string filePath, string itemSplit, string columnSplit) {...}
+Save.ListViewContentCustom(ListView listView, string filePath, string itemSplit, string columnSplit) {...}
 ~~~
-| Valeur | Paramètre | Description |
+| Value | Argument | Description |
 | :----: | :-------: | :---------: |
 | ListView | listView | ListView where it's content needs to be saved |
 | string | filePath | File location where to save the ListView's content |
@@ -75,17 +77,143 @@ Here's an example of usage:
 C#
 ~~~ cs
 // Variation 1
-Save.ListViewContent(listView1, @"C:\content.txt");
+Save.ListViewContentCustom(listView1, @"C:\content.txt");
 
 // Variation 2
-Save.ListViewContent(listView1, @"C:\content.txt", "/*E*/", "/*C*/");
+Save.ListViewContentCustom(listView1, @"C:\content.txt", "/*E*/", "/*C*/");
 ~~~
 VB
 ~~~ vb
 ' Variation 1
-Save.ListViewContent(ListView1, "C:/content.txt")
+Save.ListViewContentCustom(ListView1, "C:/content.txt")
 
 ' Variation 2
-Save.ListViewContent(ListVew1, "C:/content.txt", "/*E*/", "/*C*/")
+Save.ListViewContentCustom(ListVew1, "C:/content.txt", "/*E*/", "/*C*/")
+~~~
+[Go to top](#table-of-content)
+### b. ListViewContentXML
+**This function is available in version 2.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `ListViewContentXML()` method allows you to save a listview's content into a XML file.
+We recommand that you use these following parameters for your ListView:
+
+- ``Details`` vue mode
+- ``FullRowSelect`` = true
+
+It has two arguments:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| ListView | listView | ListView where it's content needs to be saved |
+| string | filePath | File location where to save the ListView's content |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+Save.ListViewContentXML(listView1, "C:/test.xml");
+~~~
+VB
+~~~ vb
+Save.ListViewContentXML(listView1, "C:/test.xml")
+~~~
+Imput:
+| Column 1 | Column 2 | Column 3 |
+| :------: | :------: | :------: |
+| Test 1 | Test 2 | Test 3 |
+| Test 4 | Test 5 | Test 6 |
+| Test 7 | Test 8 | Test 9 |
+
+Expected Output:
+~~~ xml
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ArrayOfString>
+    <string>Test1</string>
+    <string>Test2</string>
+    <string>Test3</string>
+  </ArrayOfString>
+  <ArrayOfString>
+    <string>Test4</string>
+    <string>Test5</string>
+    <string>Test6</string>
+  </ArrayOfString>
+  <ArrayOfString>
+    <string>Test7</string>
+    <string>Test8</string>
+    <string>Test9</string>
+  </ArrayOfString>
+</ArrayOfArrayOfString>
+~~~
+[Go to top](#table-of-content)
+
+### c. ListViewContentJSON
+**This function is available in version 2.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ❌ Incompatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `ListViewContentJSON()` method allows you to save a listview's content.
+We recommand that you use these following parameters for your ListView:
+
+- ``Details`` vue mode
+- ``FullRowSelect`` = true
+
+It has two arguments:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| ListView | listView | ListView where it's content needs to be saved |
+| string | filePath | File location where to save the ListView's content |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+Save.ListViewContentJSON(listView1, "C:/test.json");
+~~~
+VB
+~~~ vb
+Save.ListViewContentJSON(listView1, "C:/test.json")
+~~~
+Imput:
+| Column 1 | Column 2 | Column 3 |
+| :------: | :------: | :------: |
+| Test 1 | Test 2 | Test 3 |
+| Test 4 | Test 5 | Test 6 |
+| Test 7 | Test 8 | Test 9 |
+
+Expected Output:
+~~~ json
+[
+    [
+        "Test1",
+        "Test2",
+        "Test3"
+    ],
+    [
+        "Test4",
+        "Test5",
+        "Test6"
+    ],
+    [
+        "Test7",
+        "Test8",
+        "Test9"
+    ]
+]
 ~~~
 [Go to top](#table-of-content)

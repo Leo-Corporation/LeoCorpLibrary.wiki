@@ -3,7 +3,9 @@
   - [a. Required configuration](#a-required-configuration)
   - [b. How it works](#b-how-it-works)
 - [Functions](#functions)
-  - [a. ListViewContent](#a-listviewcontent)
+  - [a. ListViewContentCustom](#a-listviewcontentcustom)
+  - [b. ListViewContentXML](#b-listviewcontentxml)
+  - [c. ListViewContentJSON](#c-listviewcontentjson)
 ****
 ## Introduction
 ### a. Required configuration
@@ -27,7 +29,7 @@ To understand how the system works, read [save system](https://github.com/Leo-Co
 4. From these informations, it will generate a `ListViewItem`.
 5. Then it loads the `ListViewItem` inside the specified ListView.
 ## Functions
-### a. ListViewContent
+### a. ListViewContentCustom
 **This function is available in version 1.7 and higher.**
 
 <details>
@@ -39,7 +41,7 @@ To understand how the system works, read [save system](https://github.com/Leo-Co
 | .NET Core 3.1 | ✔ Compatible |
 </details>
 
-The `ListViewContent()` method enables you to load the content of a ListView from a file.
+The `ListViewContentCustom()` method enables you to load the content of a ListView from a file.
 We recommand that you se these following parameters for your ListView:
 
 - ``Details`` vue mode
@@ -49,7 +51,7 @@ There is two variations of the method:
 
 **Variation 1**
 ~~~ cs
-LeoCorpLibrary.Load.ListViewContent(ListView listView1, string filePath) {...}
+LeoCorpLibrary.Load.ListViewContentCustom(ListView listView1, string filePath) {...}
 ~~~
 | Valeur | Paramètre | Description |
 | :----: | :-------: | :---------: |
@@ -58,7 +60,7 @@ LeoCorpLibrary.Load.ListViewContent(ListView listView1, string filePath) {...}
 
 **Variation 2**
 ~~~ cs
-LeoCorpLibrary.Load.ListViewContent(ListView listView1, string filePath, string itemSplit, string columnSplit) {...}
+LeoCorpLibrary.Load.ListViewContentCustom(ListView listView1, string filePath, string itemSplit, string columnSplit) {...}
 ~~~
 | Valeur | Paramètre | Description |
 | :----: | :-------: | :---------: |
@@ -72,19 +74,144 @@ Here's an example of usage:
 C#
 ~~~ cs
 // Variation 1
-LeoCorpLibrary.Load.ListViewContent(listView1, @"C:\content.txt");
+LeoCorpLibrary.Load.ListViewContentCustom(listView1, @"C:\content.txt");
 
 // Variation 2
-LeoCorpLibrary.Load.ListViewContent(listView1, @"C:\content.txt", "/*E*/", "/*C*/");
+LeoCorpLibrary.Load.ListViewContentCustom(listView1, @"C:\content.txt", "/*E*/", "/*C*/");
 ~~~
 VB
 ~~~ vb
 ' Variation 1
-LeoCorpLibrary.Load.ListViewContent(ListView1, "C:/content.txt")
+LeoCorpLibrary.Load.ListViewContentCustom(ListView1, "C:/content.txt")
 
 ' Variation 2
-LeoCorpLibrary.Load.ListViewContent(ListVew1, "C:/content.txt", "/*E*/", "/*C*/")
+LeoCorpLibrary.Load.ListViewContentCustom(ListVew1, "C:/content.txt", "/*E*/", "/*C*/")
 ~~~
-> Note: in the examples, you might noticed that instead of simply writting `Load.ListViewContent`, it is writtent `LeoCorpLibrary.Load.ListViewContent`. This because of a conflict with `Load` which is an event in Windows Forms.
+> Note: in the examples, you might noticed that instead of simply writting `Load.ListViewContentCustom`, it is writtent `LeoCorpLibrary.Load.ListViewContentCustom`. This because of a conflict with `Load` which is an event in Windows Forms.
+
+[Go to top](#table-of-content)
+### b. ListViewContentXML
+**This function is available in version 2.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ✔ Compatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `ListViewContentXML()` method allows you to load a XML file that contains a listview's content.
+We recommand that you use these following parameters for your ListView:
+
+- ``Details`` vue mode
+- ``FullRowSelect`` = true
+
+It has two arguments:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| ListView | listView | ListView where it's content needs to be saved |
+| string | filePath | File location where to save the ListView's content |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+LeoCorpLibrary.Load.ListViewContentXML(listView1, "C:/test.xml");
+~~~
+VB
+~~~ vb
+LeoCorpLibrary.Load.ListViewContentXML(listView1, "C:/test.xml")
+~~~
+Imput:
+~~~ xml
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ArrayOfString>
+    <string>Test1</string>
+    <string>Test2</string>
+    <string>Test3</string>
+  </ArrayOfString>
+  <ArrayOfString>
+    <string>Test4</string>
+    <string>Test5</string>
+    <string>Test6</string>
+  </ArrayOfString>
+  <ArrayOfString>
+    <string>Test7</string>
+    <string>Test7</string>
+    <string>Test8</string>
+  </ArrayOfString>
+</ArrayOfArrayOfString>
+~~~
+Expected Output:
+| Column 1 | Column 2 | Column 3 |
+| :------: | :------: | :------: |
+| Test 1 | Test 2 | Test 3 |
+| Test 4 | Test 5 | Test 6 |
+| Test 8 | Test 8 | Test 9 |
+
+[Go to top](#table-of-content)
+### c. ListViewContentJSON
+**This function is available in version 2.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | Compatibility |
+| :-----------: | :--------------: |
+| .NET Framework 4.7.2 | ❌ Incompatible |
+| .NET Core 3.1 | ✔ Compatible |
+</details>
+
+The `ListViewContentJSON()` method allows you to load a listview's content from a JSON file.
+We recommand that you use these following parameters for your ListView:
+
+- ``Details`` vue mode
+- ``FullRowSelect`` = true
+
+It has two arguments:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| ListView | listView | ListView where it's content needs to be saved |
+| string | filePath | File location where to save the ListView's content |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+LeoCorpLibrary.Load.ListViewContentJSON(listView1, "C:/test.json");
+~~~
+VB
+~~~ vb
+LeoCorpLibrary.Load.ListViewContentJSON(listView1, "C:/test.json")
+~~~
+Imput:
+~~~ json
+[
+    [
+        "Test1",
+        "Test2",
+        "Test3"
+    ],
+    [
+        "Test4",
+        "Test5",
+        "Test6"
+    ],
+    [
+        "Test7",
+        "Test7",
+        "Test8"
+    ]
+]
+~~~
+Expected Output:
+| Column 1 | Column 2 | Column 3 |
+| :------: | :------: | :------: |
+| Test 1 | Test 2 | Test 3 |
+| Test 4 | Test 5 | Test 6 |
+| Test 8 | Test 8 | Test 9 |
 
 [Go to top](#table-of-content)
