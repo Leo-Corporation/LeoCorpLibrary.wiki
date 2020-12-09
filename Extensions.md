@@ -32,10 +32,13 @@ Import LeoCorpLibrary.Extensions
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `CountWords()` method allows you to get the number of words in a `string`. Returns an ``int`` value.
@@ -85,10 +88,13 @@ Dim numberOfWords As Integer = "Hello, this is a test sentence!".CountWords(word
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `Encrypt()` method allows you to encrypt a `string`. It returns a `string` value.
@@ -122,10 +128,13 @@ Dim encrypted As String = LeoCorpLibrary.Crypt.Encrypt(s, "ABC123")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `Decrypt()` method allows you to decrypt an encrypted string. It returns a `string` value.
@@ -160,10 +169,13 @@ Dim decrypted As String = LeoCorpLibrary.Crypt.Decrypt(encrypted, "ABC123")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `IsEven()` method allows you to know if a specic `int` is even. Returns a `bool` value.
@@ -194,10 +206,13 @@ Dim odd As Boolean = 11.IsEven() ' Returns false
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `ToDouble()` method allows you to convert an `ìnt` value to a ``double`` value. Returns a ``double`` value.
@@ -231,10 +246,13 @@ Dim result As Double = a.ToDouble() / b.ToDouble()
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `Append()` method allows you to append an item or multiple items to an array. Returns a `T[]` value.
@@ -289,10 +307,13 @@ Dim appendNumbers As Integer() = numbers.Append(5, 6)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `RemoveItem()` method allows you to remove a specific item from an array. It returns a `T[]` value.

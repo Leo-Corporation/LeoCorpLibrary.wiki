@@ -23,10 +23,13 @@ Imports LeoCorpLibrary.UI
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `CenterControlOnForm()` method allows you to center a `Control` inside a `Form`.
@@ -89,10 +92,13 @@ WinFormsHelpers.CenterControlOnForm(label, this, VerticalAlignement.Vertical) ' 
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `CenterFormOnScreen()` method allows you to center a `Form` inside the primary `Screen`.

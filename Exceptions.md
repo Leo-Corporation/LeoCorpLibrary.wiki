@@ -27,10 +27,13 @@ In this section, you will find all exceptions thrown when a problem occurs
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 This exception is thrown when a value `int` for instance, doesn't have a valid RGB format: The number must be between 0 and 255 *included*.
@@ -56,10 +59,13 @@ Throw New RGBInvalidValueException("Message here")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 This exception is thrown when a `string` doesn't have a valid HEX format.
@@ -86,10 +92,13 @@ Throw New HEXInvalidValueException("Message here")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 This exception is thrown when the specified lenght for a Guid is invalid. A valid Guid lenght is an integer between **1** and **32**. The default lenght is **32**.

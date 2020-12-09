@@ -25,10 +25,13 @@ Imports LeoCorpLibrary
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `Encrypt()` method allows you to encrypt a `string`. It returns a `string` value.
@@ -67,10 +70,13 @@ Dim encrypted As String = LeoCorpLibrary.Crypt.Encrypt(s, "ABC123")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `Decrypt()` method allows you to decrypt an encrypted string. It returns a `string` value.

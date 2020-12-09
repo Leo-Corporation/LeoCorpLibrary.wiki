@@ -37,10 +37,13 @@ There is a lot of methods in the "Environnement" part of LeoCorpLibrary. These m
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The ``GetFilesCount()`` method allows you to get the number of files in a specified directory. Returns a ``int`` value.
@@ -87,10 +90,13 @@ Dim fileNumberWithSubDirectories As Integer = Env.GetFilesCount("C:/Users", True
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The ``GetDirectoryCount`` method allow you to get the number of directoires in a specified directory. Returns a ``int`` value. It has two variation
@@ -137,10 +143,13 @@ Dim directoryNumberWithSubDirectories As Integer = Env.GetDirectoriesCount("C:/U
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The ``GetTotalDriveSpace`` method allow you to get the total space of a specified volume. Returns a ``double`` value.
@@ -172,10 +181,13 @@ Dim totalSpace As Double = Env.GetTotalDriveSpace("C:/", UnitType.Gigabyte)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `GetDriveAvailableFreeSpace()` method allows you to get the available space of specified volume. Returns a `double` value.
@@ -207,10 +219,13 @@ Dim freeSpace As Double = Env.GetDriveAvailableFreeSpace("C:/", UnitType.Gigabyt
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `GetOccupiedDriveSpace()` allows you to get the occupied drive space of specified volume. Returns a `double` value.
@@ -242,10 +257,13 @@ Dim occupiedSpace As Double = GetOccupiedDriveSpace("C:/", UnitType.Gigabyte)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `CountFileCharacters()` method enables you to get the number of characters in a specified file. It returns a `int` value.
@@ -279,10 +297,13 @@ Dim characters As Integer = Env.CountFileCharacyers(filePath)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `CountFileCharactersAsync()` method enables you to count the number of characters in a file, asynchronously. It returns a `Task<int>` value.
@@ -322,10 +343,13 @@ End Sub
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `GetWindowsVersion()` enables you to get the Windows version that the user is running. Returns a `WindowsVersion` value.
@@ -387,10 +411,13 @@ Dim winver As WindowsVersion = Env.GetWindowsVersion() ' Obtenir la version
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `ExecuteAsAdmin()` allows you to execute a program in admin mode on Windows.
@@ -447,10 +474,13 @@ Env.ExecuteAsAdmin("C:/Windows/System32/cmd.exe")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 This method allows you to get the curent UnixTime or the UnixTime of a specific date/time. Returns a `int` value.
@@ -501,10 +531,13 @@ Dim unixTime As Integer = Env.GetUnixTime(dateTime)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 This method allows you to get the user's `%APPDATA%` path. Returns a `string` value.

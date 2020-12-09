@@ -38,10 +38,13 @@ Test1(*C*)Test2(*C*)Test3(*E*)Test4(*C*)Test5(*C*)Test6(*E*)Test7(*C*)Test7(*C*)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `ListViewContentCustom()` method enables you to save the content of a ListView.
@@ -97,10 +100,13 @@ Save.ListViewContentCustom(ListVew1, "C:/content.txt", "/*E*/", "/*C*/")
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `ListViewContentXML()` method allows you to save a listview's content into a XML file.
@@ -161,10 +167,13 @@ Expected Output:
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ❌ Incompatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `ListViewContentJSON()` method allows you to save a listview's content.

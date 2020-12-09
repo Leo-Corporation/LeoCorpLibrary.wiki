@@ -30,10 +30,13 @@ Imports LeoCorpLibrary
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The `IsAvailable()` method allows you to check if a updates are avaialable for your software. Returns a ``bool`` value.
@@ -79,10 +82,13 @@ End If
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `Check()` method allows you to check updates for your software. If updates are available, a specified form will show. Same thing if no updates are available.
@@ -122,10 +128,13 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `CheckWPF()` method allows you to check updates for your software. If updates are available, a specified window will show. Same thing if no updates are available.
@@ -164,10 +173,13 @@ LeoCorpLibrary.Update.Check("1.0.0.0", LastVersion, new MAJ_AV, new MAJ_UN)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ⚠ |
+| .NET Core 3.1 | ✔ | ⚠ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The ``GetLastVersion()`` method download a ``string`` from a specfic webpage where a ``.txt`` file that contains the last version. Returns a ``string``.
@@ -201,10 +213,13 @@ Dim LastVersion = LeoCorpLibrary.Update.GetLastVersion("https://dl.dropboxuserco
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
 </details>
 
 The `Install()` method allow to install an update for your software. if you want to update your program using this method, we advice you to uise this method in another program (Updater). This program needs admin privileges to update the software. You can enable this feature in `app.manifest`. [You can create it in Visual Studio](https://stackoverflow.com/questions/8141795/how-to-add-an-assembly-manifest-to-a-net-executable). Edit this:
@@ -250,10 +265,13 @@ LeoCorpLibrary.Update.Install("/Programme.exe", link, True)
 <details>
 <summary>Compatibility</summary>
 
-| Framework | Compatibility |
-| :-----------: | :--------------: |
-| .NET Framework 4.7.2 | ✔ Compatible |
-| .NET Core 3.1 | ✔ Compatible |
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ⚠ |
+| .NET Core 3.1 | ✔ | ⚠ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
 </details>
 
 The ``GetLastVersionAsync()`` method allows you to obtain the last version of the software asynchronously from a `*.txt` file.

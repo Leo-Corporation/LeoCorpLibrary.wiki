@@ -1,5 +1,17 @@
 ## Welcome
-Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of LeoCorpLibrary.
+### Introduction
+Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of LeoCorpLibrary and LeoCorpLibrary.Core.
+
+### What you need to know
+The `LeoCorpLibrary`  package is only available for Windows devices whereas the `LeoCorpLibrary.Core` package is available for all platforms.
+
+In this documentation, there is some symbols that migh be used to specify the compatibility of a method, function or other:
+
+| Symbol | Signification |
+| :----: | :-----------: |
+| ✔ | Available |
+| ❌ | Not available |
+| ⚠ | Partially available |
 
 ## Version 1.4
 **Warning: Starting with version 1.4, LeoCorpLibrary has been redesigned and reorganized, which means that you might need to rewrite your code. [Learn more](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Changes-related-to-version-1.4)**
@@ -10,7 +22,7 @@ Welcome to LeoCorpLibrary's wiki. You will fin here all the documentation of Leo
 - [2. Start coding](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/install-LeoCorpLibrary#2-start-coding)
 
 **Functions**
-* [ColorConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
+* [ColorsConverter](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Colors-converter)
 * [Check updates](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Check-for-updates)
 * [Check an internet connection](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Verify-an-internet-connection)
 * [Crypt](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Crypt)
