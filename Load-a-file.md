@@ -39,7 +39,7 @@ To understand how the system works, read [save system](https://github.com/Leo-Co
 | :-------: | :------------: | :-----------------: |
 | .NET 5 | ✔ | ❌ |
 | .NET Core 3.1 | ✔ | ❌ |
-| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
 | .NET Framework 4.5 | ❌ | ❌ |
 
 </details>
@@ -103,7 +103,7 @@ LeoCorpLibrary.Load.ListViewContentCustom(ListVew1, "C:/content.txt", "/*E*/", "
 | :-------: | :------------: | :-----------------: |
 | .NET 5 | ✔ | ❌ |
 | .NET Core 3.1 | ✔ | ❌ |
-| .NET Framework 4.7.2 | ❌ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
 | .NET Framework 4.5 | ❌ | ❌ |
 
 </details>
