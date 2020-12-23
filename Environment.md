@@ -1,7 +1,7 @@
 ## Table of content
 - [Introduction](#introduction)
-- [Functions](#functions)
 - [Env](#env)
+  - [Methods](#methods)
   - [File System](#file-system)
     - [a. GetFilesCount](#a-getfilescount)
     - [b. GetDirectoriesCount](#b-getdirectoriescount)
@@ -10,11 +10,18 @@
     - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
     - [f. CountFileCharacters](#f-countfilecharacters)
     - [g. CountFileCharactersAsync](#g-countfilecharactersasync)
-  - [System Environnement](#system-environnement)
+  - [System Environment](#system-Environment)
     - [a. GetWindowsVersion](#a-getwindowsversion)
     - [b. ExecuteAsAdmin](#b-executeasadmin)
     - [c. GetUnixTime](#c-getunixtime)
     - [d. GetAppDataPath](#d-getappdatapath)
+  - [Properties](#properties)
+  - [File System](#file-system-1)
+    - [a. SystemDrive](#a-systemdrive)
+    - [b. AppDataPath](#b-appdatapath)
+  - [System Environment](#system-Environment-1)
+    - [a. CurrentOperatingSystem](#a-currentoperatingsystem)
+    - [b. UnixTime](#b-unixtime)
 ****
 ## Introduction
 To use these methods and features, do not forget to put this line of code on top of your code file:
@@ -27,9 +34,8 @@ VB
 ~~~ vb
 Imports LeoCorpLibrary
 ~~~
-## Functions
-There is a lot of methods in the "Environnement" part of LeoCorpLibrary. These methods allows you, for instance, to get information about the user's environnement, such as the space available on the hard drive, and more.
 # Env
+## Methods
 ## File System
 ### a. GetFilesCount
 **This function is available in version 1.6 and higher.**
@@ -336,7 +342,7 @@ Private Async Sub CountCharacters()
 End Sub
 ~~~
 [Go to top](#table-of-content)
-## System Environnement
+## System Environment
 ### a. GetWindowsVersion
 **This function is available in version 1.9 and higher.**
 
@@ -558,5 +564,150 @@ string appDataPath = Env.GetAppDataPath();
 VB
 ~~~ vb
 dim appDataPath As String = Env.GetAppDataPath()
+~~~
+[Go to top](#table-of-content)
+## Properties
+## File System
+### a. SystemDrive
+**This property is available in version 3.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `SystemDrive` property allows you to get the `DriveInfo` of the system drive. 
+
+**Warning: This property only works on Windows!**
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.SystemDrive
+~~~
+Here's an example of usage:
+
+C#
+~~~ cs
+DriveInfo sysDrive = Env.SystemDrive; // Get system drive
+~~~
+VB
+~~~ vb
+Dim sysDrive As DriveInfo = Env.SystemDrive ' Get system drive
+~~~
+[Go to top](#table-of-content)
+### b. AppDataPath
+**This property is available in version 3.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `AppDataPath` property allows you to get the `%APPDATA%` directory path.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.AppDataPath
+~~~
+Here's an example of usage:
+
+C#
+~~~ cs
+string appDataPath = Env.AppDataPath; // Get %APPDATA%
+~~~
+VB
+~~~ vb
+Dim appDataPath As String = Env.AppDataPath ' Get %APPDATA%
+~~~
+[Go to top](#table-of-content)
+## System Environment
+### a. CurrentOperatingSystem
+**This property is available in version 3.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+The `CurrentOperatingSystem` property allows you to get the current Operating system. It returns a `OperatingSystems` enum:
+
+- Windows
+- macOS
+- Linux
+- Unknown
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.CurrentOperatingSystem
+~~~
+Here's an example of usage:
+
+C#
+~~~ cs
+Console.WriteLine($"The current OS is {Env.CurrentOperatingSystem.ToString()}");
+~~~
+VB
+~~~ vb
+Console.WriteLine("The current OS is" + Env.CurrentOperatingSystem.ToString())
+~~~
+[Go to top](#table-of-content)
+### b. UnixTime
+**This property is available in version 3.1 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `UnixTime` property allows you to get the current Unix time.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.UnixTime
+~~~
+Here's an example of usage:
+
+C#
+~~~ cs
+while (true)
+{
+    Console.WriteLine(Env.UnixTime.ToString());
+    Thread.Sleep(1000);
+}
+~~~
+VB
+~~~ vb
+While True
+    Console.WriteLine(Env.UnixTime.ToString())
+    Thread.Sleep(1000)
+End While
 ~~~
 [Go to top](#table-of-content)
