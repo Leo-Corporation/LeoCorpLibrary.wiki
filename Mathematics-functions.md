@@ -18,15 +18,24 @@
   - [a. GetVolume](#a-getvolume-1)
   - [b. GetHeight](#b-getheight)
   - [c. GetBaseArea](#c-getbasearea)
+- [Diamond](#diamond)
+  - [a. GetArea](#a-getarea-3)
+  - [b. GetPerimeter](#b-getperimeter-3)
+- [Hexagon](#hexagon)
+  - [a. GetArea](#a-getarea-2)
+  - [b. GetPerimeter](#b-getperimeter-2)
 - [Pyramid](#pyramid)
   - [a. GetVolume](#a-getvolume-2)
   - [b. GetHeight](#b-getheight-1)
   - [c. GetLengthBase](#c-getlenghtbase)
   - [d. GetWidthBase](#d-getwidthbase)
+- [Rectangle](#rectangle)
+  - [a. GetDiagonal](#a-getdiagonal)
 - [Triangle](#triangle)
   - [a. GetArea](#a-getarea-1)
   - [b. GetPerimeter](#b-getperimeter-1)
   - [c. IsBuildable](#c-isbuildable)
+  - [d. GetHypotenuse](#d-gethypotenuse)
 </details>
 
 ****
@@ -42,7 +51,7 @@ VB
 Imports LeoCorpLibrary
 ~~~
 ## Functions
-There is multiple functions avialables in this part of LeoCorpLibrary.
+There is multiple functions availables in this part of LeoCorpLibrary.
 ## Maths
 ### a. Sum
 **This function is available in version 1.3 and higher**
@@ -224,6 +233,46 @@ VB
 Dim circlePerimeter As Double = Maths.Circle.GetPerimeter(11.2)
 ~~~
 [Go to top](#table-of-content)
+## Rectangle
+### a. GetDiagonal
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetDiagonal()` method allows you to get a rectangle's diagonal.
+It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Rectangle.GetDiagonal()
+~~~
+This method has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | width | Rectangle's width/base | 4.12 |
+| double | lenght | Rectangle's lenght | 8.5 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double diagonal = Maths.Rectangle.GetDiagonal(4.12, 8.5); // Get diagonal
+~~~
+VB
+~~~ vb
+Dim diagonal As Double = Maths.Rectangle.GetDiagonal(4.12, 8.5) ' Get diagonal
+~~~
+[Go to top](#table-of-content)
 ## Triangle
 ### a. GetArea
 **This function is available in version 1.3 and higher**
@@ -246,7 +295,7 @@ It's in:
 ~~~ cs
 LeoCorpLibrary.Maths.Triangle.GetArea()
 ~~~
-Cette fonction possède deux arguments :
+This method has two arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
 | double | height | Triangle's height | 5.48 |
@@ -339,6 +388,44 @@ bool isBuildable = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45);
 VB
 ~~~ vb
 Dim isBuildable As Bool = Maths.Triangle.IsBuildable(4.5, 9.1, 12.45)
+~~~
+[Go to top](#table-of-content)
+### d. GetHypotenuse
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetHypotenuse()` method allows you to get a triangle's hypotenuse from the two other sides. (Pythagore) It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Triangle.GetHypotenuse()
+~~~
+This method has two arguments:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side1 | Triangle's side | 4.5 |
+| double | side2 | Triangle's side | 6.1 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double hypotenuse = Maths.Triangle.GetHypotenuse(4.5, 6.1); // Get the hypotenuse
+~~~
+VB
+~~~ vb
+Dim hypotenuse As Double = Maths.Triangle.GetHypotenuse(4.5, 6.1) ' Get the hypotenuse
 ~~~
 [Go to top](#table-of-content)
 ## Cube
@@ -712,5 +799,157 @@ double widthBase = Maths.Pyramid.GetWidthBase(100, 10);
 VB
 ~~~ vb
 Dim widthBase As Double = Maths.Pyramid.GetWidthBase(100, 10)
+~~~
+[Go to top](#table-of-content)
+## Hexagon
+### a. GetArea
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetArea()` method allows you to get the area of an hexagon from the lenght of it's side. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Hexagon.GetArea()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Lenght of the hexagon's side | 8 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double hexagonArea = Maths.Hexagon.GetArea(8); // Get the area
+~~~
+VB
+~~~ vb
+Dim hexagonArea As Double = Maths.Hexagon.GetArea(8) ' Get the area
+~~~
+[Go to top](#table-of-content)
+### b. GetPerimeter
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetPerimeter()` method allows you to get the perimeter of a hexagon.
+It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Hexagon.GetPerimeter()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Lenght of the hexagon's side | 7.2 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double hexagonPerimeter = Maths.Hexagon.GetPerimeter(7.2); // Get perimeter
+~~~
+VB
+~~~ vb
+Dim hexagonPerimeter As Double = Maths.Hexagon.GetPerimeter(7.2) ' Get perimeter
+~~~
+[Go to top](#table-of-content)
+## Diamond
+### a. GetArea
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetArea()` method allows you to get the area of a diamond. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Diamond.GetArea()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | diag1 | Lenght of the diamond's diagonal | 4.5 |
+| double | diag2 | Lenght of the diamond's diagonal | 7.5 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double diamondArea = Maths.Diamond.GetArea(4.5, 7.5); // Get area
+~~~
+VB
+~~~ vb
+Dim diamondArea As Double = Maths.Diamond.GetArea(4.5, 7.5) ' Get area
+~~~
+[Go to top](#table-of-content)
+### b. GetPerimeter
+**This function is available in version 3.2 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetPerimeter()` method allows you to get the area of a diamond. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Diamond.GetPerimeter()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | side | Lenght of the diamond's side | 8 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double diamondPerimeter = Maths.Diamond.GetPerimeter(8); // Get perimeter
+~~~
+VB
+~~~ vb
+Dim diamondPerimeter As Double = Maths.Diamond.GetPerimeter(8) ' Get perimeter
 ~~~
 [Go to top](#table-of-content)

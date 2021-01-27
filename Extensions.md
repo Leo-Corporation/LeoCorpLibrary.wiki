@@ -4,6 +4,7 @@
   - [a. CountWords](#a-countwords)
   - [b. Encrypt](#b-encrypt)
   - [c. Decrypt](#c-decrypt)
+  - [d. UpperFirstLetter](#d-upperfirstletter)
 - [Int Extensions](#int-extensions)
   - [a. IsEven](#a-iseven)
   - [b. ToDouble](#b-todouble)
@@ -160,6 +161,42 @@ Dim encrypted As String = "jqPW4uxt8hk="
 Dim decrypted As String = LeoCorpLibrary.Crypt.Decrypt(encrypted, "ABC123")
 
 ' Output: Hello!
+~~~
+[Go to top](#table-of-content)
+### d. UpperFirstLetter
+**This function is available in version 3.2 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `UpperFirstLetter()` method allows you to upper the first letter of a `string`. It returns a `string` value.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string helloMsg = "hello, this is a test"; // String
+Console.WriteLine(helloMsg.UpperFirstLetter());
+
+// Output:
+// Hello, this is a test
+~~~
+VB
+~~~ vb
+Dim helloMsg As String = "hello, this is a test" ' String
+Console.WriteLine(helloMsg.UpperFirstLetter())
+
+' Output:
+' Hello, this is a test
 ~~~
 [Go to top](#table-of-content)
 ## Int Extensions
