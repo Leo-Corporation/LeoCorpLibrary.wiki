@@ -5,6 +5,8 @@
   - [b. Encrypt](#b-encrypt)
   - [c. Decrypt](#c-decrypt)
   - [d. UpperFirstLetter](#d-upperfirstletter)
+  - [e. UpperLettersAt](#e-upperlettersat)
+  - [f. IsEndingWithSamePunctuation](#f-isendingwithsamepunctuation)
 - [Int Extensions](#int-extensions)
   - [a. IsEven](#a-iseven)
   - [b. ToDouble](#b-todouble)
@@ -197,6 +199,113 @@ Console.WriteLine(helloMsg.UpperFirstLetter())
 
 ' Output:
 ' Hello, this is a test
+~~~
+[Go to top](#table-of-content)
+### e. UpperLettersAt
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method allows you to upper letters from a starting index, and an end index. It returns a `string` value.
+
+This method has a few arguments:
+| Type | Argument | Description | 
+| :--: | :-------: | :---------: |
+| int | startIndex | The position where letters should start be in upper case |
+| int | endIndex | The position where letters should stop be in upper case|
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string s = "I want leocorplibrary in upper case".UpperLettersAt(7, 20);
+// Value of s:
+// "I want LEOCORPLIBRARY in upper case"
+~~~
+VB
+~~~ vb
+Dim s As String = "I want leocorplibrary in upper case".UpperLettersAt(7, 20)
+' Value of s:
+' "I want LEOCORPLIBRARY in upper case"
+~~~
+[Go to top](#table-of-content)
+### f. IsEndingWithSamePunctuation
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method allows you to compare if two `string` values are ending with the same punctuation. It returns a `bool` value.
+
+**Variation 1**
+
+~~~ cs
+IsEndingWithSamePunctuation(string stringToCheck) {...}
+~~~
+
+This first variation has one argument:
+| Type | Argument | Description | 
+| :--: | :-------: | :---------: |
+| string | stringToCheck | The string to compare |
+
+**Variation 2**
+
+~~~ cs
+IsEndingWithSamePunctuation(string stringToCheck, string punctuationToCheck) {...}
+~~~
+
+This second variation has two arguments:
+| Type | Argument | Description | 
+| :--: | :-------: | :---------: |
+| string | stringToCheck | The string to compare |
+| string | punctuationToCheck | The punctuation sign to check for |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+// Variation 1
+
+string a = "This is a test sentence.";
+string b = "This is an another test sentence.";
+
+a.IsEndingWithSamePunctuation(b); // Returns true
+
+// Variation 2
+
+a.IsEndingWithSamePunctuation(b, "."); // Returns true
+~~~
+VB
+~~~ vb
+' Variation 1
+
+Dim a As String = "This is a test sentence."
+Dim b As String = "This is an another test sentence."
+
+a.IsEndingWithSamePunctuation(b) ' Returns true
+
+' Variation 2
+
+a.IsEndingWithSamePunctuation(b, ".") ' Returns true
 ~~~
 [Go to top](#table-of-content)
 ## Int Extensions

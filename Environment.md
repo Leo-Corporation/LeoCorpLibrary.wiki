@@ -15,6 +15,10 @@
     - [b. ExecuteAsAdmin](#b-executeasadmin)
     - [c. GetUnixTime](#c-getunixtime)
     - [d. GetAppDataPath](#d-getappdatapath)
+    - [e. GetMouseCursorPosition](#e-getmousecursorposition)
+    - [f. GetMouseCursorPositionWPF](#f-getmousecursorpositionwpf)
+    - [g. UnixTimeToDateTime](#g-unixtimetodatetime)
+    - [h. IsProcessRunning](#h-isprocessrunning)
   - [Properties](#properties)
   - [File System](#file-system-1)
     - [a. SystemDrive](#a-systemdrive)
@@ -564,6 +568,167 @@ string appDataPath = Env.GetAppDataPath();
 VB
 ~~~ vb
 dim appDataPath As String = Env.GetAppDataPath()
+~~~
+[Go to top](#table-of-content)
+### e. GetMouseCursorPosition
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+This method allows you to get the current position of the mouse cursor on the screen. It returns a `Point` value (`System.Drawing`).
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.GetMouseCursorPosition()
+~~~
+
+It has no arguments.
+
+> Note: This method is using Windows Forms features, so use this method in Windows Forms projects only. If your project is using WPF, check [GetMouseCursorPositionWPF()](#f-getmousecursorpositionwpf).
+
+Here's an example of usage:
+
+C#
+~~~ cs
+Point p = Env.GetMouseCursorPosition();
+MessageBox.Show($"Mouse position: X = {p.X}; Y = {p.Y}");
+~~~
+VB
+~~~ cs
+Dim p As Point = Env.GetMouseCursorPosition()
+MessageBox.Show("Mouse position: X = " + p.X.ToString() + "; Y = " + p.Y.ToString())
+~~~
+[Go to top](#table-of-content)
+### f. GetMouseCursorPositionWPF
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+This method allows you to get the current position of the mouse cursor on the screen. It returns a `Point` value (`System.Windows`).
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.GetMouseCursorPositionWPF()
+~~~
+
+It has no arguments.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+Point p = Env.GetMouseCursorPosition();
+MessageBox.Show($"Mouse position: X = {p.X}; Y = {p.Y}");
+~~~
+VB
+~~~ cs
+Dim p As Point = Env.GetMouseCursorPosition()
+MessageBox.Show("Mouse position: X = " + p.X.ToString() + "; Y = " + p.Y.ToString())
+~~~
+[Go to top](#table-of-content)
+### g. UnixTimeToDateTime
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method allows you to convert UnixTime (`int`) to a `DateTime` object. Returns a `DateTime` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.UnixTimeToDateTime()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| int | unixTime | The UnixTime to convert |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int unixTime = 1615538407;
+DateTime date = Env.UnixTimeToDateTime(unixTime); // 12/03/2021 @ 09:40:07
+~~~
+VB
+~~~ vb
+Dim unixTime As Integer = 1615538407
+Dim date As DateTime = Env.UnixTimeToDateTime(unixTime) ' 12/03/2021 @ 09:40:07
+~~~
+[Go to top](#table-of-content)
+### h. IsProcessRunning
+**This function is available in version 3.4 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method allows you to check if a specific process is currently running. Returns a `bool` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.IsProcessRunning()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| int | processName | The process name to find |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+if (IsProcessRunning("cmd.exe"))
+{
+    MessageBox.Show("You have a command prompt running.")
+}
+~~~
+VB
+~~~ vb
+If IsProcessRunning("cmd.exe") Then
+    MessageBox.Show("You have a command prompt running.")
+End If
 ~~~
 [Go to top](#table-of-content)
 ## Properties
