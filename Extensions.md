@@ -222,7 +222,7 @@ This method has a few arguments:
 | Type | Argument | Description | 
 | :--: | :-------: | :---------: |
 | int | startIndex | The position where letters should start be in upper case |
-| int | endIndex | The position where letters should stop be in upper case|
+| int | length | The position where letters should stop be in upper case|
 
 Here's an example of usage:
 
