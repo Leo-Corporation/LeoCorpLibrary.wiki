@@ -2,7 +2,10 @@
 - [1. Add the library to a project](#1-add-the-library-to-a-project)
 - [2. Start Coding](#2-start-coding)
 ****
+
 ## 1. Add the library to a project
+[Click here](https://www.youtube.com/watch?v=Xdxqnl2g5qE) to see the suport video.
+
 If you wanna add LeoCorpLibrary, follow this steps:
 
 1. In Solution Explorer, right click to the project where you wanna add LeoCorpLibrary.

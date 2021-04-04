@@ -5,6 +5,8 @@
   - [a. Sum](#a-sum)
   - [b. GetBiggestNumber](#b-getbiggestnumber)
   - [c. GetLowestNumber](#c-getlowestnumber)
+  - [d. RadiansToDegrees](#d-radianstodegrees)
+  - [e. DegreesToRadians](#e-degreestoradians)
 <details>
 <summary>Geometry functions</summary>
 
@@ -36,6 +38,18 @@
   - [b. GetPerimeter](#b-getperimeter-1)
   - [c. IsBuildable](#c-isbuildable)
   - [d. GetHypotenuse](#d-gethypotenuse)
+</details>
+
+<details>
+<summary>Trigonometry functions</summary>
+
+- [Trigonometry functions](#trigonometry-functions)
+  - [a. GetTriangleOpposedSideFromHypotenuse](#a-GetTriangleOpposedSideFromHypotenuse)
+  - [b. GetTriangleOpposedSideFromAdjacent](#b-GetTriangleOpposedSideFromAdjacent)
+  - [c. GetTriangleAdjacentSideFromHypotenuse](#c-GetTriangleAdjacentSideFromHypotenuse)
+  - [d. GetTriangleAdjacentSideFromOpposedSide](#d-GetTriangleAdjacentSideFromOpposedSide)
+  - [e. GetTriangleHypotenuseFromOpposedSide](#e-GetTriangleHypotenuseFromOpposedSide)
+  - [f. GetTriangleHypotenuseFromAdjacentSide](#f-GetTriangleHypotenuseFromAdjacentSide)
 </details>
 
 ****
@@ -158,6 +172,87 @@ VB
 Dim lowestNumber As Double = Maths.GetLowestNumber(0, 2, -1, 2.32)
 ~~~
 [Go to top](#table-of-content)
+### d. RadiansToDegrees
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `RadiansToDegrees()` method allows you to convert radians to degrees. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.RadiansToDegrees()
+~~~
+
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radians | Radians to convert | 1.5 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double degrees = Maths.RadiansToDegrees(1.57079633);
+// Expected result: 90°
+~~~
+VB
+~~~ vb
+Dim degrees As Double =  Maths.RadiansToDegrees(1.57079633)
+' Expected result: 90°
+~~~
+[Go to top](#table-of-content)
+### e. DegreesToRadians
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `DegreesToRadians()` method allows you to convert degrees to radians. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.DegreesToRadians()
+~~~
+
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | degrees | Degrees to convert | 60 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double degrees = Maths.DegreesToRadians(90);
+// Expected result: 1.57079633
+~~~
+VB
+~~~ vb
+Dim degrees As Double =  Maths.DegreesToRadians(90)
+' Expected result: 1.57079633
+~~~
+[Go to top](#table-of-content)
+
 ## Circle
 ### a. GetArea
 **This function is available in version 1.3 and higher**
@@ -951,5 +1046,284 @@ double diamondPerimeter = Maths.Diamond.GetPerimeter(8); // Get perimeter
 VB
 ~~~ vb
 Dim diamondPerimeter As Double = Maths.Diamond.GetPerimeter(8) ' Get perimeter
+~~~
+[Go to top](#table-of-content)
+
+## Trigonometry functions
+![SohCahToa](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/sohcahtoa.png)
+
+### a. GetTriangleOpposedSideFromHypotenuse
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleOpposedSideFromHypotenuse()` allows you to get a triangle's opposed side from an angle, and its hypotenuse. Returns a ``double`` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleOpposedSideFromHypotenuse()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.2 |
+| double | hypotenuse | The hypotenuse length value | 12 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double opposedSide = Maths.Trigonometry.GetTriangleOpposedSideFromHypotenuse(1.05, 10);
+// Expected result: 8.66
+// Actual result: 8.67423225594017
+~~~
+VB
+~~~ vb
+Dim opposedSide As Double = Maths.Trigonometry.GetTriangleOpposedSideFromHypotenuse(1.05, 10)
+' Expected result: 8.66
+' Actual result: 8.67423225594017
+~~~
+[Go to top](#table-of-content)
+
+### b. GetTriangleOpposedSideFromAdjacent
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleOpposedSideFromAdjacent()` method allows you to get a triangle's opposed side from an angle, and its adjacent side. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleOpposedSideFromAdjacent()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.02 |
+| double | adjacent | The adjacent side length value | 5 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double opposedSide = Maths.Trigonometry.GetTriangleOpposedSideFromAdjacent(1.05, 5);
+// Expected result: 8.66
+// Actual result: 8.716576549915851
+~~~
+VB
+~~~ vb
+Dim opposedSide As Double = Maths.Trigonometry.GetTriangleOpposedSideFromAdjacent(1.05, 5)
+' Expected result: 8.66
+' Actual result: 8.716576549915851
+~~~
+[Go to top](#table-of-content)
+
+### c. GetTriangleAdjacentSideFromHypotenuse
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleAdjacentSideFromHypotenuse()` method allows you to get a triangle's adjacent side from an angle, and its hypotenuse. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleAdjacentSideFromHypotenuse()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.02 |
+| double | hypotenuse | The hypotenuse side length value | 5 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double adjacentSide = Maths.Trigonometry.GetTriangleAdjacentSideFromHypotenuse(1.05, 10);
+// Expected result: 5
+// Actual result: 4.97571047891727
+~~~
+VB
+~~~ vb
+Dim opposedSide As Double = Maths.Trigonometry.GetTriangleAdjacentSideFromHypotenuse(1.05, 10)
+' Expected result: 5
+' Actual result: 4.97571047891727
+~~~
+[Go to top](#table-of-content)
+
+### d. GetTriangleAdjacentSideFromOpposedSide
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleAdjacentSideFromOpposedSide()` method allows you to get a triangle's adjacent side from an angle, and its opposed side. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleAdjacentSideFromOpposedSide()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.2 |
+| double | opposed | The opposed side length value | 8.6 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double adjacentSide = Maths.Trigonometry.GetTriangleAdjacentSideFromOpposedSide(1.05, 8.66);
+// Expected result: 5
+// Actual result: 4.967546576576329
+~~~
+VB
+~~~ vb
+Dim adjacentSide As Double = Maths.Trigonometry.GetTriangleAdjacentSideFromOpposedSide(1.05, 8.66)
+' Expected result: 5
+' Actual result: 4.967546576576329
+~~~
+[Go to top](#table-of-content)
+
+### e. GetTriangleHypotenuseFromOpposedSide
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleHypotenuseFromOpposedSide()` method allows you to get a triangle's hypotenuse from an angle, and its opposed side. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleHypotenuseFromOpposedSide()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.2 |
+| double | opposed | The opposed side length value | 8.6 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double hypotenuse = Maths.Trigonometry.GetTriangleHypotenuseFromOpposedSide(1.05, 8.66);
+// Expected result: 10
+// Actual result: 9.98359248920223
+~~~
+VB
+~~~ vb
+Dim hypotenuse As Double = Maths.Trigonometry.GetTriangleHypotenuseFromOpposedSide(1.05, 8.66)
+' Expected result: 10
+' Actual result: 9.98359248920223
+~~~
+[Go to top](#table-of-content)
+
+### f. GetTriangleHypotenuseFromAdjacentSide
+**This function is available in version 3.5 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetTriangleHypotenuseFromAdjacentSide()` method allows you to get a triangle's hypotenuse from an angle, and its adjacent side. Returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Trigonometry.GetTriangleHypotenuseFromAdjacentSide()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | angle | The angle value (in radians) | 1.2 |
+| double | adjacent | The adjacent side length value | 8.6 |
+
+Here's an example of usage:
+
+![Image](https://raw.githubusercontent.com/Leo-Corporation/LeoCorp-Docs/master/Documentation/Images/LeoCorpLibrary/drawtriangle.png)
+
+
+C#
+~~~ cs
+double hypotenuse = Maths.Trigonometry.GetTriangleHypotenuseFromAdjacentSide(1.05, 5);
+// Expected result: 10
+// Actual result: 10.04881618652381
+~~~
+VB
+~~~ vb
+Dim hypotenuse As Double = Maths.Trigonometry.GetTriangleHypotenuseFromAdjacentSide(1.05, 5)
+' Expected result: 10
+' Actual result: 10.04881618652381
 ~~~
 [Go to top](#table-of-content)
