@@ -31,6 +31,7 @@ In this documentation, there is some symbols that migh be used to specify the co
 * [Generate a Guid](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-Guid)
 * [Generate a password](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Generate-a-password)
 * [Load a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/load-a-file)
+* [Logger](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Logger)
 * [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
 * [User Interface](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/User-Interface)

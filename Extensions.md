@@ -7,12 +7,20 @@
   - [d. UpperFirstLetter](#d-upperfirstletter)
   - [e. UpperLettersAt](#e-upperlettersat)
   - [f. IsEndingWithSamePunctuation](#f-isendingwithsamepunctuation)
+  - [g. SplitLines](#g-splitlines)
 - [Int Extensions](#int-extensions)
   - [a. IsEven](#a-iseven)
   - [b. ToDouble](#b-todouble)
+  - [c. ConvertSizeUnitToByte](#c-convertsizeunittobyte)
+  - [d. ConvertSizeUnitToKilobyte](#d-convertsizeunittokilobyte)
+  - [e. ConvertSizeUnitToMegabyte](#e-convertsizeunittomegabyte)
+  - [f. ConvertSizeUnitToGigabyte](#f-convertsizeunittogigabyte)
+  - [g. ConvertSizeUnitToTerabyte](#g-convertsizeunittoterabyte)
+  - [h. ConvertSizeUnitToPetabyte](#h-convertsizeunittopetabyte)
 - [Arrays Extensions](#arrays-extensions)
   - [a. Append](#a-append)
   - [b. RemoveItem](#b-removeitem)
+  - [c. UnSplit](#c-unsplit)
 
 ## Introduction
 Since the version 2.5.0.2020 of LeoCorpLibrary, a new namespcae has been added: `LeoCorpLibrary.Extensions`. In this namespace, there is extensions for common types such as `string`, ``int``, ``arrays``...
@@ -308,6 +316,44 @@ a.IsEndingWithSamePunctuation(b) ' Returns true
 a.IsEndingWithSamePunctuation(b, ".") ' Returns true
 ~~~
 [Go to top](#table-of-content)
+### g. SplitLines
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `SplitLines()` method allows you to split a string with multiple lines, and put each line of this string into an array of `string`. It returns a `string[]` value.
+
+This method has no argument.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string text = "Hello,\nWorld!";
+string[] lines = text.SplitLines();
+
+// lines[0] = Hello,
+// lines[1] = World!
+~~~
+VB
+~~~ vb
+Dim text As String = "Hello," & vbLf & "World!"
+Dim lines As String() = text.SplitLines()
+
+' lines[0] = Hello,
+' lines[1] = World!
+~~~
+[Go to top](#table-of-content)
 ## Int Extensions
 ### a. IsEven
 **This function is available in version 2.5 and higher.**
@@ -385,6 +431,279 @@ Dim b As Integer = 2
 Dim result As Double = a.ToDouble() / b.ToDouble()
 ~~~
 [Go to top](#table-of-content)
+
+### c. ConvertSizeUnitToByte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToByte()` method allows you to convert a size unit such as kilobyte, gigabyte to byte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToByte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int kiloByte = 5000;
+double byteVar = kiloByte.ConvertSizeUnitToByte(UnitType.Kilobyte);
+
+// Expected value for byteVar: 5000000
+~~~
+VB
+~~~ vb
+Dim kiloByte As Integer = 5000
+Dim byteVar As Double = kiloByte.ConvertSizeUnitToByte(UnitType.Kilobyte)
+
+' Expected value for byteVar: 5000000
+~~~
+[Go to top](#table-of-content)
+
+### d. ConvertSizeUnitToKilobyte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToKilobyte()` method allows you to convert a size unit such as kilobyte, gigabyte to kilobyte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToKilobyte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int megaByte = 50;
+double kiloByte = megaByte.ConvertSizeUnitToKilobyte(UnitType.Megabyte);
+
+// Expected value for kiloByte: 50000
+~~~
+VB
+~~~ vb
+Dim megaByte As Integer = 50
+Dim kiloByte As Double = megaByte.ConvertSizeUnitToKilobyte(UnitType.Megabyte)
+
+' Expected value for kiloByte: 50000
+~~~
+[Go to top](#table-of-content)
+
+### e. ConvertSizeUnitToMegabyte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToMegabyte()` method allows you to convert a size unit such as megabyte, gigabyte to megabyte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToMegabyte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int gigaByte = 50;
+double megaByte = gigaByte.ConvertSizeUnitToMegabyte(UnitType.Gigabyte);
+
+// Expected value for megaByte: 50000
+~~~
+VB
+~~~ vb
+Dim gigaByte As Integer = 50
+Dim megaByte As Double = gigaByte.ConvertSizeUnitToMegabyte(UnitType.Gigabyte)
+
+' Expected value for megaByte: 50000
+~~~
+[Go to top](#table-of-content)
+
+### f. ConvertSizeUnitToGigabyte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToGigabyte()` method allows you to convert a size unit such as megabyte, petabyte to gigabyte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToGigabyte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int megaByte = 4400;
+double gigaByte = megaByte.ConvertSizeUnitToGigabyte(UnitType.Megabyte);
+
+// Expected value for gigaByte: 4
+~~~
+VB
+~~~ vb
+Dim megaByte As Integer = 4400
+Dim gigaByte As Double = megaByte.ConvertSizeUnitToGigabyte(UnitType.Megabyte)
+
+' Expected value for gigaByte: 4
+~~~
+[Go to top](#table-of-content)
+
+### g. ConvertSizeUnitToTerabyte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToTerabyte()` method allows you to convert a size unit such as megabyte, petabyte to terabyte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToTerabyte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int gigaByte = 2000;
+double teraByte = gigaByte.ConvertSizeUnitToTerabyte(UnitType.Gigabyte);
+
+// Expected value for teraByte: 2
+~~~
+VB
+~~~ vb
+Dim gigaByte As Integer = 2000
+Dim teraByte As Double = gigaByte.ConvertSizeUnitToTerabyte(UnitType.Gigabyte)
+
+' Expected value for teraByte: 2
+~~~
+
+[Go to top](#table-of-content)
+
+### h. ConvertSizeUnitToPetabyte
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `ConvertSizeUnitToPetabyte()` method allows you to convert a size unit such as megabyte, terabyte to petabyte. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.IntExtensions.ConvertSizeUnitToPetabyte()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| UnitType | unitType | The source unit (kb, mb...) |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+int teraByte = 6000;
+double petaByte = teraByte.ConvertSizeUnitToPetabyte(UnitType.Terabyte);
+
+// Expected value for petaByte: 6
+~~~
+VB
+~~~ vb
+Dim teraByte As Integer = 6000
+Dim petaByte As Double = teraByte.ConvertSizeUnitToPetabyte(UnitType.Terabyte)
+
+' Expected value for petaByte: 6
+~~~
+
+[Go to top](#table-of-content)
+
 ## Arrays Extensions
 ### a. Append
 **This function is available in version 2.5 and higher.**
@@ -506,5 +825,52 @@ Dim remove As Integer() = numbers.RemoveItem(5)
 Dim numbers As Integer() = {1, 2, 3, 4, 5}
 Dim remove As Integer() = numbers.RemoveItem(5, 3)
 ' remove: { 1, 2, 4 }
+~~~
+[Go to top](#table-of-content)
+
+### c. UnSplit
+**This function is available in version 3.6 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `UnSplit()` method allows you to unsplit an array of `string` using a separator. It returns a `string` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.ArrayExtensions.UnSplit()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| string | separator | The separator to insert between items. |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string[] array = { "a", "b", "c", "d" };
+string unSplit = array.UnSplit(";");
+
+// Output:
+// a;b;c;d
+~~~
+VB
+~~~ vb
+Dim array As String() = {"a", "b", "c", "d"}
+Dim unSplit As String = array.UnSplit(";")
+
+' Output:
+' a;b;c;d
 ~~~
 [Go to top](#table-of-content)
