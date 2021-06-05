@@ -10,6 +10,7 @@
     - [e. GetOccupiedDriveSpace](#e-getoccupieddrivespace)
     - [f. CountFileCharacters](#f-countfilecharacters)
     - [g. CountFileCharactersAsync](#g-countfilecharactersasync)
+    - [h. IsDirectoryHasPermission](#h-isdirectoryhaspermission)
   - [System Environment](#system-Environment)
     - [a. GetWindowsVersion](#a-getwindowsversion)
     - [b. ExecuteAsAdmin](#b-executeasadmin)
@@ -346,6 +347,51 @@ Private Async Sub CountCharacters()
 End Sub
 ~~~
 [Go to top](#table-of-content)
+
+### h. IsDirectoryHasPermission
+**This function is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `IsDirectoryHasPermission()` method allows you to see if your program has permissions to write files/directories to a specified directory. It returns a `bool` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.IsDirectoryHasPermission()
+~~~
+
+It has one argument:
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| string | filePath | The path to the directory |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+if (Env.IsDirectoryHasPermission("C:/Windows"))
+{
+    File.Create("C:/Windows/file.txt");
+}
+~~~
+VB
+~~~ vb
+If Env.IsDirectoryHasPermission("C:/Windows") Then
+    File.Create("C:/Windows/file.txt")
+End If
+~~~
+[Go to top](#table-of-content)
+
 ## System Environment
 ### a. GetWindowsVersion
 **This function is available in version 1.9 and higher.**

@@ -7,6 +7,12 @@
   - [b. GenerateAsync](#b-generateasync)
     - [GenerateAsync(length, chars, separator)](#generateasynclength-chars-separator)
     - [GenerateAsync(length, passwordPresets)](#generateasynclength-passwordpresets)
+  - [c. GenerateAmount](#c-generateamount)
+    - [GenerateAmount(amount, length, chars, separator)](#generateamountamount-length-chars-separator)
+    - [GenerateAmount(amount, length, passwordPresets)](#generateamountamount-length-passwordpresets)
+  - [d. GenerateAmountAsync](#d-generateamountasync)
+    - [GenerateAmounttAsync(amount, length, chars, separator)](#generateamountasyncamount-length-chars-separator)
+    - [GenerateAmountAsync(amount, length, passwordPresets)](#generateamountasyncamount-length-passwordpresets)
 ****
 ## Introduction
 To generate a password using LeoCorpLibrary, you must include this line of code on top of your code file:
@@ -162,5 +168,191 @@ Console.WriteLine(await Password.GenerateAsync(10, PasswordPresets.Simple));
 VB
 ~~~ vb
 Console.WriteLine(Await Password.GenerateAsync(10, PasswordPresets.Simple))
+~~~
+[Go to top](#table-of-content)
+
+### c. GenerateAmount
+To generate multiple passwords you need to call this method, in.
+``` cs
+LeoCorpLibrary.Password.GenerateAmount()
+```
+It returns a `List<string>` value. This method has two variations.
+
+#### GenerateAmount(amount, length, chars, separator)
+**This method is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method has a few parameters:
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| int | amount | Number of passwords to generate | 20
+| int | length | Lenght of the password | 10
+| string | chars | Characters that are used to generate the password | "a,b,c,d"
+| string | separator | Separator | ","
+
+Here's an example of usage:
+
+C#
+~~~ cs
+List<string> passwords = Password.GenerateAmount(20, 10, "a,b,c,d", ",");
+
+for (int i = 0; i < passwords.Count; i++) // For each password
+{
+    Console.WriteLine(passwords[i]); // Print password in console
+}
+~~~
+VB
+~~~ vb
+Dim passwords As List(Of String) = Password.GenerateAmount(20, 10, "a,b,c,d", ",")
+
+For i As Integer = 0 To passwords.Count - 1 ' For each password
+    Console.WriteLine(passwords(i)) ' Print password in console
+Next
+~~~
+[Go to top](#table-of-content)
+#### GenerateAmount(amount, length, passwordPresets)
+**This method is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method has a few parameters:
+| Type | Paramètre | Description | Exemple |
+| :--: | :-------: | :---------: | :-----: |
+| int | amount | Number of passwords to generate | 20
+| int | length | Lenght of the password | 10
+| PasswordPresets | passwordPresets | The preset used for the password generation | PasswordPresets.Simple
+
+Here's an example of usage:
+
+C#
+~~~ cs
+List<string> passwords = Password.GenerateAmount(20, 10, PasswordPresets.Complex);
+
+for (int i = 0; i < passwords.Count; i++) // For each password
+{
+    Console.WriteLine(passwords[i]); // Print password in console
+}
+~~~
+VB
+~~~ vb
+Dim passwords As List(Of String) = Password.GenerateAmount(20, 10, PasswordPresets.Complex)
+
+For i As Integer = 0 To passwords.Count - 1 ' For each password
+    Console.WriteLine(passwords(i)) ' Print password in console
+Next
+~~~
+[Go to top](#table-of-content)
+
+### d. GenerateAmountAsync
+To generate multiple passwords asynchronously you need to call this method, in.
+``` cs
+LeoCorpLibrary.Password.GenerateAmountAsync()
+```
+It returns a `Task<List<string>>` value. This method has two variations.
+
+#### GenerateAmountAsync(amount, length, chars, separator)
+**This method is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method has a few parameters:
+| Type | Parameter | Description | Example |
+| :--: | :-------: | :---------: | :-----: |
+| int | amount | Number of passwords to generate | 20
+| int | length | Lenght of the password | 10
+| string | chars | Characters that are used to generate the password | "a,b,c,d"
+| string | separator | Separator | ","
+
+Here's an example of usage:
+
+C#
+~~~ cs
+List<string> passwords = await Password.GenerateAmountAsync(20, 10, "a,b,c,d", ",");
+
+for (int i = 0 i < passwords.Count; i++) // For each password
+{
+    Console.WriteLine(passwords[i]); // Print password in console
+}
+~~~
+VB
+~~~ vb
+Dim passwords As List(Of String) = Await Password.GenerateAmountAsync(20, 10, "a,b,c,d", ",")
+
+For i As Integer = 0 To passwords.Count - 1 ' For each password
+     Console.WriteLine(passwords(i)) ' Print password in console
+Next
+~~~
+[Go to top](#table-of-content)
+#### GenerateAmountAsync(amount, length, passwordPresets)
+**This method is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+This method has a few parameters:
+| Type | Parameter | Description | Example |
+| :--: | :-------: | :---------: | :-----: |
+| int | amount | Number of passwords to generate | 20
+| int | length | Lenght of the password | 10
+| PasswordPresets | passwordPresets | The preset used for the password generation | PasswordPresets.Simple
+
+Here's an example of usage:
+
+C#
+~~~ cs
+List<string> passwords = await Password.GenerateAmountAsync(20, 10, PasswordPresets.Complex);
+
+for (int i = 0; i < passwords.Count; i++) // For each password
+{
+    Console.WriteLine(passwords[i]); // Print password in console
+}
+~~~
+VB
+~~~ vb
+Dim passwords As List(Of String) = Await Password.GenerateAmountAsync(20, 10, PasswordPresets.Complex)
+
+For i As Integer = 0 To passwords.Count - 1 ' For each password
+    Console.WriteLine(passwords(i)) ' Print password in console
+Next
 ~~~
 [Go to top](#table-of-content)

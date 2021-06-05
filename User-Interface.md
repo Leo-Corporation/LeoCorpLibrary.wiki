@@ -3,6 +3,11 @@
 - [WinFormsHelpers](#winformshelpers)
   - [a. CenterControlOnForm](#a-centercontrolonform)
   - [b. CenterFormOnScreen](#b-centerformonscreen)
+- [ScreenHelpers](#screenhelpers)
+  - [a. GetScreenDPIFromWinForm](#a-getscreendpifromwinform)
+  - [b. GetScreenDPIFromWPFWindow](#b-getscreendpifromwpfwindow)
+  - [c. GetScreenScalingFromWinForm](#c-getscreenscalingfromwinform)
+  - [d. GetScreenScalingFromWPFWindow](#d-getscreenscalingfromwpfwindow)
 - [ControlAlignement](#controlalignement)
 ****
 ## Introduction
@@ -123,6 +128,167 @@ WinFormsHelpers.CenterFormOnScreen(this); // Center the form
 VB
 ~~~ vb
 WinFormsHelpers.CenterFormOnScreen(Me) ' Center the form
+~~~
+[Go to top](#table-of-content)
+
+## WinFormsHelpers
+### a. GetScreenDPIFromWinForm
+**This function is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+The `GetScreenDPIFromWinForm()` method allows you to get the current screen DPI from a `System.Windows.Forms.Form`. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.UI.ScreenHelpers.GetScreenDPIFromWinForm()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| Form | form | The Form to get the DPI of |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+ScreenHelpers.GetScreenDPIFromWinForm(this); // Get the screen DPI
+~~~
+VB
+~~~ vb
+ScreenHelpers.GetScreenDPIFromWinForm(Me) ' Get the screen DPI
+~~~
+[Go to top](#table-of-content)
+
+### b. GetScreenDPIFromWPFWindow
+**This function is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+The `GetScreenDPIFromWPFWindow()` method allows you to get the current screen DPI from a `System.Windows.Window`. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.UI.ScreenHelpers.GetScreenDPIFromWPFWindow()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| Window | window | The window to get the DPI of |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+ScreenHelpers.GetScreenDPIFromWPFWindow(this); // Get the screen DPI
+~~~
+VB
+~~~ vb
+ScreenHelpers.GetScreenDPIFromWPFWindow(Me) ' Get the screen DPI
+~~~
+[Go to top](#table-of-content)
+
+### c. GetScreenScalingFromWinForm
+**This function is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+The `GetScreenScalingFromWinForm()` method allows you to get the current screen scale from a `System.Windows.Forms.Form`. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.UI.ScreenHelpers.GetScreenScalingFromWinForm()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| Form | form | The form to get the scale of |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+ScreenHelpers.GetScreenScalingFromWinForm(this); // Get the screen scale
+~~~
+VB
+~~~ vb
+ScreenHelpers.GetScreenScalingFromWinForm(Me) ' Get the screen scale
+~~~
+[Go to top](#table-of-content)
+
+### d. GetScreenScalingFromWPFWindow
+**This function is available in version 3.7 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+The `GetScreenScalingFromWPFWindow()` method allows you to get the current screen scale from a `System.Windows.Window`. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.UI.ScreenHelpers.GetScreenScalingFromWPFWindow()
+~~~
+
+It has one argument:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| Window | window | The window to get the scale of |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+ScreenHelpers.GetScreenScalingFromWPFWindow(this); // Get the screen scale
+~~~
+VB
+~~~ vb
+ScreenHelpers.GetScreenScalingFromWPFWindow(Me) ' Get the screen scale
 ~~~
 [Go to top](#table-of-content)
 
