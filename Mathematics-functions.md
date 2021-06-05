@@ -29,7 +29,7 @@
 - [Pyramid](#pyramid)
   - [a. GetVolume](#a-getvolume-2)
   - [b. GetHeight](#b-getheight-1)
-  - [c. GetLengthBase](#c-getlenghtbase)
+  - [c. GetLengthBase](#c-getlengthbase)
   - [d. GetWidthBase](#d-getwidthbase)
 - [Rectangle](#rectangle)
   - [a. GetDiagonal](#a-getdiagonal)
@@ -355,7 +355,7 @@ This method has two arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
 | double | width | Rectangle's width/base | 4.12 |
-| double | lenght | Rectangle's lenght | 8.5 |
+| double | length | Rectangle's length | 8.5 |
 
 Here's an example of usage:
 
@@ -764,7 +764,7 @@ LeoCorpLibrary.Maths.Pyramid.GetVolume()
 It has three arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
-| double | lenght | Lenght of the pyramid | 4.5 |
+| double | length | Lenght of the pyramid | 4.5 |
 | double | width | Width of the pyramid | 7 |
 | double | height | Height of the pyramid | 8.9 |
 
@@ -805,7 +805,7 @@ LeoCorpLibrary.Maths.Pyramid.GetHeight()
 It has three arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
-| double | lenght | Lenght of the pyramid | 4.5 |
+| double | length | Lenght of the pyramid | 4.5 |
 | double | width | Width of the pyramid | 7 |
 | double | volume | Volume de la pyramide | 8.9 |
 
@@ -835,7 +835,7 @@ Dim height As Double = Maths.Pyramid.GetHeight(10, 10, 100)
 
 </details>
 
-The `GetLenghtBase()` allows you to get the lenght of the base of a pyramid. Returns a `double` value.
+The `GetLenghtBase()` allows you to get the length of the base of a pyramid. Returns a `double` value.
 
 It's in:
 ~~~ cs
@@ -851,11 +851,11 @@ Here's an example of usage:
 
 C#
 ~~~ cs
-double lenghtBase = Maths.Pyramid.GetLenghtBase(100, 10);
+double lengthBase = Maths.Pyramid.GetLenghtBase(100, 10);
 ~~~
 VB
 ~~~ vb
-Dim lenghtBase As Double = Maths.Pyramid.GetLenghtBase(100, 10)
+Dim lengthBase As Double = Maths.Pyramid.GetLenghtBase(100, 10)
 ~~~
 [Go to top](#table-of-content)
 ### d. GetWidthBase
@@ -883,7 +883,7 @@ It has two arguments:
 | Value | Argument | Description | Example |
 | :----: | :-------: | :---------: | :-----: |
 | double | areaBase | Base's area | 6.1 |
-| double | lenght | Lenght | 15 |
+| double | length | Lenght | 15 |
 
 Here's an example of usage:
 
@@ -912,7 +912,7 @@ Dim widthBase As Double = Maths.Pyramid.GetWidthBase(100, 10)
 
 </details>
 
-The `GetArea()` method allows you to get the area of an hexagon from the lenght of it's side. It returns a `double` value.
+The `GetArea()` method allows you to get the area of an hexagon from the length of it's side. It returns a `double` value.
 
 It's in:
 ~~~ cs

@@ -1,7 +1,7 @@
 ## Table of content
 - [Introduction](#introduction)
 - [Properties](#properties)
-  - [Lenght](#lenght)
+  - [Lenght](#length)
   - [UseUpperCaseOnly](#useuppercaseonly)
   - [WithBraces](#withbraces)
   - [WithHyphens](#withhyphens)
@@ -39,7 +39,7 @@ Imports LeoCorpLibrary
 | Value | `int` |
 | :---: | :----: |
 
-The lenght of the generated Guid. Example:
+The length of the generated Guid. Example:
 
 ~~~ txt
 If Lenght = 15:

@@ -3,7 +3,7 @@
 - [Functions](#functions)
   - [a. Generate](#a-generate)
     - [Generate()](#generate)
-    - [Generate(lenght)](#generatelenght)
+    - [Generate(length)](#generatelength)
     - [Generate(fromString)](#generatefromString)
     - [Generate(guidGeneratorParameters)](#GenerateguidGeneratorParameters)
     - [Generate(fromString, guidGeneratorParameters)](#GeneratefromString-guidGeneratorParameters)
@@ -72,7 +72,7 @@ Dim guid As String = GuidGenerator.Generate()
 ~~~
 [Go to top](#table-of-content)
 
-#### Generate(lenght)
+#### Generate(length)
 **This function is available in version 2.2 and higher.**
 
 <details>
@@ -87,16 +87,16 @@ Dim guid As String = GuidGenerator.Generate()
 
 </details>
 
-Generates a Guid of a specific lenght. Returns a `string` value.
+Generates a Guid of a specific length. Returns a `string` value.
 
 ~~~ cs
-GuidGenerator(int lenght) {...}
+GuidGenerator(int length) {...}
 ~~~
 | Value | Argument | Description |
 | :----: | :-------: | :---------: |
-| int | lenght | Lenght of the Guid to generate |
+| int | length | Lenght of the Guid to generate |
 
-The `lenght` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlenghtexception) will be thrown.
+The `length` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlengthexception) will be thrown.
 
 Here's an example of usage:
 
@@ -172,7 +172,7 @@ GuidGenerator(GuidGeneratorParameters guidGeneratorParameters) {...}
 | :----: | :-------: | :---------: |
 | GuidGeneratorParameters | guidGeneratorParameters | Parameters that will impact the generated Guid |
 
-The `GuidGeneratorParameters.Lenght` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlenghtexception) will be thrown.
+The `GuidGeneratorParameters.Lenght` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlengthexception) will be thrown.
 
 Here's an example of usage:
 
@@ -220,7 +220,7 @@ GuidGenerator(string fromString, GuidGeneratorParameters guidGeneratorParameters
 | string | fromString | String that will generate the Guid from |
 | GuidGeneratorParameters | guidGeneratorParameters | Parameters that will impact the generated Guid |
 
-The `GuidGeneratorParameters.Lenght` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlenghtexception) will be thrown.
+The `GuidGeneratorParameters.Lenght` value must be higher than 0 and lower or equal to 32. If not, a [`InvalidGuidLenghtException`](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Exceptions#invalidguidlengthexception) will be thrown.
 If `fromString` is null or empty, the [`ArgumentNullException`](https://docs.microsoft.com/fr-fr/dotnet/api/system.argumentnullexception) will be thrown.
 
 Here's an example of usage:

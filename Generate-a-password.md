@@ -2,11 +2,11 @@
 - [Introduction](#introduction)
 - [Functions](#functions)
   - [a. Generate](#a-generate)
-    - [Generate(lenght, chars, separator)](#generatelenght-chars-separator)
-    - [Generate(lenght, passwordPresets)](#generatelenght-passwordpresets)
+    - [Generate(length, chars, separator)](#generatelength-chars-separator)
+    - [Generate(length, passwordPresets)](#generatelength-passwordpresets)
   - [b. GenerateAsync](#b-generateasync)
-    - [GenerateAsync(lenght, chars, separator)](#generateasynclenght-chars-separator)
-    - [GenerateAsync(lenght, passwordPresets)](#generateasynclenght-passwordpresets)
+    - [GenerateAsync(length, chars, separator)](#generateasynclength-chars-separator)
+    - [GenerateAsync(length, passwordPresets)](#generateasynclength-passwordpresets)
 ****
 ## Introduction
 To generate a password using LeoCorpLibrary, you must include this line of code on top of your code file:
@@ -27,7 +27,7 @@ LeoCorpLibrary.Password.Generate()
 ```
 It returns a `string` value. This method has two variations.
 
-#### Generate(lenght, chars, separator)
+#### Generate(length, chars, separator)
 **This method is available in version 1.4 and higher.**
 
 <details>
@@ -45,7 +45,7 @@ It returns a `string` value. This method has two variations.
 This method has a few parameters:
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| int | lenght | Lenght of the password | 10
+| int | length | Lenght of the password | 10
 | string | chars | Characters that are used to generate the password | "a,b,c,d"
 | string | separator | Separator | ","
 
@@ -60,7 +60,7 @@ VB
 Console.WriteLine(Password.Generate(10, "a,b,c,d", ","))
 ~~~
 [Go to top](#table-of-content)
-#### Generate(lenght, passwordPresets)
+#### Generate(length, passwordPresets)
 **This method is available in version 2.4 and higher.**
 
 <details>
@@ -78,7 +78,7 @@ Console.WriteLine(Password.Generate(10, "a,b,c,d", ","))
 This method has a few parameters:
 | Type | Paramètre | Description | Exemple |
 | :--: | :-------: | :---------: | :-----: |
-| int | lenght | Lenght of the password | 10
+| int | length | Lenght of the password | 10
 | PasswordPresets | passwordPresets | The preset used for the password generation | PasswordPresets.Simple
 
 Here's an example of usage:
@@ -99,7 +99,7 @@ LeoCorpLibrary.Password.GenerateAsync()
 ```
 It returns a `Task<string>` value. This method has two variations.
 
-#### GenerateAsync(lenght, chars, separator)
+#### GenerateAsync(length, chars, separator)
 **This method is available in version 2.4 and higher.**
 
 <details>
@@ -117,7 +117,7 @@ It returns a `Task<string>` value. This method has two variations.
 This method has a few parameters:
 | Type | Parameter | Description | Example |
 | :--: | :-------: | :---------: | :-----: |
-| int | lenght | Lenght of the password | 10
+| int | length | Lenght of the password | 10
 | string | chars | Characters that are used to generate the password | "a,b,c,d"
 | string | separator | Separator | ","
 
@@ -132,7 +132,7 @@ VB
 Console.WriteLine(Await Password.GenerateAsync(10, "a,b,c,d", ","))
 ~~~
 [Go to top](#table-of-content)
-#### GenerateAsync(lenght, passwordPresets)
+#### GenerateAsync(length, passwordPresets)
 **This method is available in version 2.4 and higher.**
 
 <details>
@@ -150,7 +150,7 @@ Console.WriteLine(Await Password.GenerateAsync(10, "a,b,c,d", ","))
 This method has a few parameters:
 | Type | Parameter | Description | Example |
 | :--: | :-------: | :---------: | :-----: |
-| int | lenght | Lenght of the password | 10
+| int | length | Lenght of the password | 10
 | PasswordPresets | passwordPresets | The preset used for the password generation | PasswordPresets.Simple
 
 Here's an example of usage:

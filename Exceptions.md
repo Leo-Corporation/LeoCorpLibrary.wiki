@@ -4,7 +4,7 @@
   - [RGBInvalidValueException](#rgbinvalidvalueexception)
   - [HEXInvalidValueException](#hexinvalidvalueexception)
 - [GuidGenerator](#guidgenerator)
-  - [InvalidGuidLenghtException](#invalidguidlenghtexception)
+  - [InvalidGuidLenghtException](#invalidguidlengthexception)
 ****
 ## Introduction
 This page explain a bit more about LeoCorpLibrary's custom exceptions.
@@ -101,7 +101,7 @@ Throw New HEXInvalidValueException("Message here")
 
 </details>
 
-This exception is thrown when the specified lenght for a Guid is invalid. A valid Guid lenght is an integer between **1** and **32**. The default lenght is **32**.
+This exception is thrown when the specified length for a Guid is invalid. A valid Guid length is an integer between **1** and **32**. The default length is **32**.
 
 It's in:
 ~~~ cs
