@@ -13,6 +13,9 @@
   - [d. GenerateAmountAsync](#d-generateamountasync)
     - [GenerateAmounttAsync(amount, length, chars, separator)](#generateamountasyncamount-length-chars-separator)
     - [GenerateAmountAsync(amount, length, passwordPresets)](#generateamountasyncamount-length-passwordpresets)
+  - [e. GetPasswordStrength](#e-getpasswordstrength)
+- [Enumerations](#enumerations)
+  - [a. PasswordStrength](#a-passwordstrength)
 ****
 ## Introduction
 To generate a password using LeoCorpLibrary, you must include this line of code on top of your code file:
@@ -300,7 +303,7 @@ C#
 ~~~ cs
 List<string> passwords = await Password.GenerateAmountAsync(20, 10, "a,b,c,d", ",");
 
-for (int i = 0 i < passwords.Count; i++) // For each password
+for (int i = 0; i < passwords.Count; i++) // For each password
 {
     Console.WriteLine(passwords[i]); // Print password in console
 }
@@ -355,4 +358,90 @@ For i As Integer = 0 To passwords.Count - 1 ' For each password
     Console.WriteLine(passwords(i)) ' Print password in console
 Next
 ~~~
+[Go to top](#table-of-content)
+
+### e. GetPasswordStrength
+**This method is available in version 3.8 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetPasswordStrength()` method allows you to evaluate a password's strength using [Passliss](https://github.com/Leo-Corporation/Passliss)' standards. It returns a [`PasswordStrength`](#a-passwordstrength) enum.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Password.GetPasswordStrength() {...}
+~~~
+
+It has one argument:
+| Type | Argument | Description | Example |
+| :--: | :-------: | :---------: | :-----: |
+| string | password | The password to test | "Ftel_UGbn542"
+
+Here's an example of usage:
+
+C#
+~~~ cs
+string[] passwords =
+{
+	"Ifhi2ztbg1",
+	"pars132",
+	"Lo8_n0D",
+	"uifVyuiVVH_çVIvc",
+	"gygYUI4"
+};
+		
+List<PasswordStrength> forces = new List<PasswordStrength>();
+		
+for (int i = 0; i < passwords.Length; i++)
+{
+	forces.Add(Password.GetPasswordStrength(passwords[i]));
+}
+
+/* 
+forces' content:
+Medium
+Low
+Good
+VeryGood
+Medium
+*/
+~~~
+VB
+~~~ vb
+Dim passwords As String() = {"Ifhi2ztbg1", "pars132", "Lo8_n0D", "uifVyuiVVH_çVIvc", "gygYUI4"}
+
+Dim forces As List(Of PasswordStrength) = New List(Of PasswordStrength)()
+
+For i As Integer = 0 To passwords.Length - 1
+    forces.Add(Password.GetPasswordStrength(passwords(i)))
+Next
+' forces' content:
+' Medium
+' Low
+' Good
+' VeryGood
+' Medium
+~~~
+[Go to top](#table-of-content)
+
+## Enumerations
+### a. PasswordStrength
+**This enumeration is available in version 3.8 and higher.**
+
+The `PasswordStrength` enumeration can be equal to:
+- Low
+- Medium
+- Good
+- VeryGood
+
 [Go to top](#table-of-content)

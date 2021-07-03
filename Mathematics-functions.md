@@ -38,6 +38,9 @@
   - [b. GetPerimeter](#b-getperimeter-1)
   - [c. IsBuildable](#c-isbuildable)
   - [d. GetHypotenuse](#d-gethypotenuse)
+- [Sphere](#sphere)
+  - [a. GetArea](#a-getarea-4)
+  - [b. GetVolume](#b-getvolume)
 </details>
 
 <details>
@@ -1046,6 +1049,90 @@ double diamondPerimeter = Maths.Diamond.GetPerimeter(8); // Get perimeter
 VB
 ~~~ vb
 Dim diamondPerimeter As Double = Maths.Diamond.GetPerimeter(8) ' Get perimeter
+~~~
+[Go to top](#table-of-content)
+## Sphere
+### a. GetArea
+**This function is available in version 3.8 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetArea()` method allows you to get the area of a sphere from its radius. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Sphere.GetArea()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Radius of the sphere | 10 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double area = Maths.Sphere.GetArea(10);
+// Expected output:
+// 1256.6370614359173
+~~~
+VB
+~~~ vb
+Dim area As Double = Maths.Sphere.GetArea(10)
+' Expected output:
+' 1256.6370614359173
+~~~
+[Go to top](#table-of-content)
+
+### b. GetVolume
+**This function is available in version 3.8 and higher**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `GetVolume()` method allows you to get the volume of a sphere from its radius. It returns a `double` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Maths.Sphere.GetVolume()
+~~~
+It has one argument:
+| Value | Argument | Description | Example |
+| :----: | :-------: | :---------: | :-----: |
+| double | radius | Radius of the sphere | 10 |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+double volume = Maths.Sphere.GetVolume(10);
+// Expected output:
+// 4188.790204786391
+~~~
+VB
+~~~ vb
+Dim volume As Double = Maths.Sphere.GetVolume(10)
+' Expected output:
+' 4188.790204786391
 ~~~
 [Go to top](#table-of-content)
 

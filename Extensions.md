@@ -8,6 +8,7 @@
   - [e. UpperLettersAt](#e-upperlettersat)
   - [f. IsEndingWithSamePunctuation](#f-isendingwithsamepunctuation)
   - [g. SplitLines](#g-splitlines)
+  - [h. HasRepeatedCharacters](#h-hasrepeatedcharacters)
 - [Int Extensions](#int-extensions)
   - [a. IsEven](#a-iseven)
   - [b. ToDouble](#b-todouble)
@@ -354,6 +355,45 @@ Dim lines As String() = text.SplitLines()
 ' lines[1] = World!
 ~~~
 [Go to top](#table-of-content)
+
+### h. HasRepeatedCharacters
+**This function is available in version 3.8 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ✔ |
+| .NET Core 3.1 | ✔ | ✔ |
+| .NET Framework 4.7.2 | ✔ | ✔ |
+| .NET Framework 4.5 | ❌ | ✔ |
+
+</details>
+
+The `HasRepeatedCharacters()` method allows you to know if a `string` has repeated characters. It returns a `bool` value.
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Extensions.StringExtensions.HasRepeatedCharacters()
+~~~
+
+This method doesn't take any argument.
+
+Here's an example of usage:
+
+C#
+~~~ cs
+bool r = "aabb".HasRepeatedCharacters();
+// r = true
+~~~
+VB
+~~~ vb
+Dim r As Boolean = "aabb".HasRepeatedCharacters()
+' r = true
+~~~
+[Go to top](#table-of-content)
+
 ## Int Extensions
 ### a. IsEven
 **This function is available in version 2.5 and higher.**
