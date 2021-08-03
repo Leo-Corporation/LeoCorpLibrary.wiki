@@ -20,6 +20,7 @@
     - [f. GetMouseCursorPositionWPF](#f-getmousecursorpositionwpf)
     - [g. UnixTimeToDateTime](#g-unixtimetodatetime)
     - [h. IsProcessRunning](#h-isprocessrunning)
+    - [i. LaunchUWPApp](#i-launchuwpapp)
   - [Properties](#properties)
   - [File System](#file-system-1)
     - [a. SystemDrive](#a-systemdrive)
@@ -776,6 +777,59 @@ If IsProcessRunning("cmd.exe") Then
     MessageBox.Show("You have a command prompt running.")
 End If
 ~~~
+[Go to top](#table-of-content)
+
+### i. LaunchUWPApp
+**This function is available in version 3.9 and higher.**
+
+<details>
+<summary>Compatibility</summary>
+
+| Framework | LeoCorpLibrary | LeoCorpLibrary.Core |
+| :-------: | :------------: | :-----------------: |
+| .NET 5 | ✔ | ❌ |
+| .NET Core 3.1 | ✔ | ❌ |
+| .NET Framework 4.7.2 | ✔ | ❌ |
+| .NET Framework 4.5 | ❌ | ❌ |
+
+</details>
+
+This method allows you to launch an UWP app from its ``PackageFamilyName`` and its ``Application Id``. You can find these informations by running in **Windows** Powershell (admin) the following command:
+
+~~~ powershell
+Get-AppxPackage | Select PackageFamilyName, InstallLocation
+~~~
+You can find the Application Id in the AppxManifest.xml file in
+~~~
+InstallLocation\AppxManifest.xml
+~~~
+This method isn't available in LeoCorpLibrary.Core. 
+
+It's in:
+~~~ cs
+LeoCorpLibrary.Env.LaunchUWPApp()
+~~~
+
+It has two arguments:
+
+| Value | Argument | Description |
+| :----: | :-------: | :---------: |
+| string | packageFamilyName | The PackageFamilyName property |
+| string | applicationID | The Application Id property in the UWP AppxManifest.xml file |
+
+Here's an example of usage:
+
+C#
+~~~ cs
+// Launch Minecraft UWP
+Env.LaunchUWPApp("Microsoft.MinecraftUWP_8wekyb3d8bbwe", "App"); // Launch
+~~~
+VB
+~~~ vb
+' Launch Minecraft UWP
+Env.LaunchUWPApp("Microsoft.MinecraftUWP_8wekyb3d8bbwe", "App") ' Launch
+~~~
+
 [Go to top](#table-of-content)
 ## Properties
 ## File System
