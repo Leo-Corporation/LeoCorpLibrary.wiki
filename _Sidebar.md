@@ -16,6 +16,7 @@
 * [Logger](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Logger)
 * [Mathematics functions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Mathematics-functions)
 * [Save a file](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Save-in-a-file)
+* [Units Conversions](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/Units-conversions)
 * [User Interface](https://github.com/Leo-Corporation/LeoCorpLibrary/wiki/User-Interface)
 
 
